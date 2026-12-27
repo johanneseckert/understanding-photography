@@ -113,6 +113,7 @@
       z-index: 2147482000;
       pointer-events: none;
     }
+    :host(:has([data-deck-active] .practice)) .tapzones { display: none; }
     .tapzone {
       flex: 1;
       pointer-events: auto;

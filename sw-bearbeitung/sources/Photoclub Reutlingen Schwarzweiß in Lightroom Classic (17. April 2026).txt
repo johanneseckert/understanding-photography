@@ -1,0 +1,9172 @@
+00:01 Äh, ich freue mich. Äh, vielen Dank für
+00:03 
+
+00:03 die Einladung und äh für die Möglichkeit
+00:05 
+
+00:05 hier zu sprechen. Und jetzt ähm habe ich
+00:07 
+
+00:07 mir so eine kleine ähm also ich habe
+00:09 
+
+00:09 keine Slides heute typischerweise, aber
+00:11 
+
+00:11 ich habe ganz viel Beispielbilder
+00:13 
+
+00:13 mitgebracht ähm die wir bearbeiten
+00:15 
+
+00:15 werden in Lightroom und ähm mal schauen,
+00:18 
+
+00:18 wie die sich so verhalten. Ähm, das
+00:21 
+
+00:21 allererste oder das aller äh womit ich
+00:24 
+
+00:24 gerne einsteigen möchte mit der Theorie
+00:26 
+
+00:26 ist ähm kurz ganz kurz nur ähm ein ganz
+00:30 
+
+00:30 prägnanten Beis ein ganz prägnantes
+00:32 
+
+00:32 Beispiel zu zeigen. Ich möchte jetzt
+00:33 
+
+00:33 besprechen, was passiert bei der
+00:35 
+
+00:35 Farbumwandlung. Ah, ja, genau. Gerne
+00:36 
+
+00:36 noch vor.
+00:39 
+
+00:39 Was passiert bei der Farbumwandlung von
+00:41 
+
+00:41 Farbe in schwarz-weiß? Hat jemand schon
+00:44 
+
+00:44 eine Ahnung, was passiert, wenn ich
+00:45 
+
+00:45 dieses Bild jetzt einfach nur
+00:48 
+
+00:48 einfach nur mit den aller, also mit dem
+00:51 
+
+00:51 allereinfachsten Knopf, es gibt ja
+00:52 
+
+00:52 diesen Knopf hier, schwarz-weiß. Was
+00:55 
+
+00:55 wird jetzt passieren, wenn ich dieses
+00:56 
+
+00:56 Bild in schwarz-weiß umwandle? Kann
+00:58 
+
+00:58 jemand vorstellen, worauf ich hinaus
+00:60 
+
+00:60 möchte?
+01:02 
+
+01:02 Sag, worauf hat jemand gesagt
+01:06 
+
+01:06 genau gerade rot und grün, ne? Jetzt
+01:09 
+
+01:09 einfach nur auf schwarz-weiß umwandle.
+01:13 
+
+01:13 ergeben ungefähr den gleichen
+01:14 
+
+01:14 Helligkeitston.
+01:17 
+
+01:17 Und da möchte ich ein bisschen drüber
+01:18 
+
+01:18 sprechen, was da eigentlich passiert.
+01:19 
+
+01:19 Ähm und äh ähm wie wird darüber gehen.
+01:22 
+
+01:22 Dazu habe ich zusammen mit äh KI ein
+01:25 
+
+01:25 Tool erstellt, eine kleine Webseite, die
+01:28 
+
+01:28 ähm bisschen interaktiv ist. Da können
+01:30 
+
+01:30 wir Farbwerte einstellen und sehen, wie
+01:31 
+
+01:31 die sich verhalten. Wir sehen so ein
+01:32 
+
+01:32 bisschen die Theorie dahinter. Ich teile
+01:34 
+
+01:34 dann auch gerne den Link äh dazu äh nach
+01:37 
+
+01:37 dem Vortrag, weil wie gesagt, ich habe
+01:39 
+
+01:39 so keine keine ähm keine Folien.
+01:44 
+
+01:44 Was passiert, wenn ein Farbild
+01:45 
+
+01:45 umgewandelt wird? Ähm, [räuspern]
+01:48 
+
+01:48 natürlich arbeiten wir vor allem in RAW
+01:50 
+
+01:50 mit einem größeren Farbumfang, aber
+01:52 
+
+01:52 tendenziell, also auch Sor, ich gehe
+01:54 
+
+01:54 noch mal auf dieses Bild hier,
+01:56 
+
+01:56 tendenziell
+01:59 
+
+01:59 wird ja das gesamt muss das gesamte
+02:01 
+
+02:01 Farbspektrum, das im Bild existiert oder
+02:03 
+
+02:03 so wie wir es wahrnehmen, umgewandelt
+02:05 
+
+02:05 werden auf Grautöne und da gibt es viel
+02:09 
+
+02:09 weniger Grautöne als Farb Abstufungen.
+02:12 
+
+02:12 Also, wenn wir in RAW fotografieren,
+02:14 
+
+02:14 gibt es Billionen von Farbmöglichkeiten
+02:17 
+
+02:17 und wenn wir dann das Bild in
+02:18 
+
+02:18 schwarz-weiß umwandeln, dann gibt's nur
+02:19 
+
+02:19 noch ein paar 1000 Grauabstufungen, die
+02:23 
+
+02:23 wir rechnerisch darstellen können. Also,
+02:25 
+
+02:25 wir reduzieren die Information auf
+02:29 
+
+02:29 Grauwerte und das sind immer weniger
+02:31 
+
+02:31 Informationen, als in der Farbe
+02:33 
+
+02:33 existiert und das ja irgendwie klar.
+02:34 
+
+02:34 Also und das haben wir jetzt auch gerade
+02:36 
+
+02:36 gesehen und da gibt es eine Formel, die
+02:39 
+
+02:39 angewendet wird. Also, wenn wir in
+02:40 
+
+02:40 Photoshop oder in Lightroom einfach nur
+02:43 
+
+02:43 ähm sagen, hier machen wir das Bild in
+02:45 
+
+02:45 schwarz-weiß, dann wird so eine
+02:46 
+
+02:46 Standardformel angewendet, die richtet
+02:48 
+
+02:48 sich danach, dass wir im Auge am
+02:51 
+
+02:51 empfindlichsten für Grüntöne sind, die
+02:53 
+
+02:53 wir besonders stark wahrnehmen. Ähm und
+02:56 
+
+02:56 diese diese Formel hier, da werden die
+02:58 
+
+02:58 Rot, Grün und Blau Werte aus dem
+03:01 
+
+03:01 Farbton, den ich äh äh der jeder jeden
+03:04 
+
+03:04 Pixel hat oder jedes Objekt hat, wird
+03:06 
+
+03:06 dann umgewandelt in ein Helligkeitston.
+03:08 
+
+03:08 Und nach dieser Formel sehr sehen wir
+03:11 
+
+03:11 hier 0,7 mal den Grünwert, 0,2 mal den
+03:15 
+
+03:15 Rotwert, 0,07 mal den Blauwert. Das hat
+03:18 
+
+03:18 vor allem damit zu tun, dass wir
+03:19 
+
+03:19 besonders stark auf grün reagieren.
+03:22 
+
+03:22 Unsere Augen sind besonders feinfühlig
+03:24 
+
+03:24 für Grüntöne. Ähm hat natürlich mit der
+03:27 
+
+03:27 mit der Entwicklung zu tun. Also es ist
+03:29 
+
+03:29 nicht einfach nur eine gleichmäßige
+03:32 
+
+03:32 Gewichtung. Ist nicht einfach nur da
+03:33 
+
+03:33 wird nicht nur der Farbwert gemittelt.
+03:36 
+
+03:36 Das führt dann dazu, dass es bestimmte,
+03:38 
+
+03:38 also das kann man dann also hier diesem
+03:39 
+
+03:39 Tool, wenn ihr das dann aus benutzen
+03:40 
+
+03:40 wollt, dann könnt ihr ein bisschen
+03:41 
+
+03:41 ausprobieren. Wenn ihr hier mal
+03:42 
+
+03:42 Farbwerte eingeben wollt, dann sieht
+03:44 
+
+03:44 man, welcher äh Grauwert daraus
+03:46 
+
+03:46 entsteht. nach dieser Standardformel und
+03:48 
+
+03:48 das ist auf diese Formel hat man sich
+03:50 
+
+03:50 geeinigt so in den
+03:51 
+
+03:51 Bildbearbeitungstools. Das ist so die
+03:53 
+
+03:53 Standardformel, um Farben oder um um
+03:56 
+
+03:56 Töne und Farbe auf Grau auf
+03:58 
+
+03:58 Helligkeitswerte umzuwandeln. Und das
+04:00 
+
+04:00 führt dann dazu, dass z.B. für diesen
+04:02 
+
+04:02 roten Helligkeitston
+04:04 
+
+04:04 ganz viele andere Helligkeitstöne gibt,
+04:07 
+
+04:07 sorry, Farbtöne gibt, die genau den
+04:09 
+
+04:09 gleichen Helligkeitston haben oder
+04:11 
+
+04:11 ziemlich genau den gleichen Helligkeit.
+04:13 
+
+04:13 Abweichung plus- 1 2 %. Aber wir sehen,
+04:16 
+
+04:16 dass genau dieses Rot muss nach dieser
+04:19 
+
+04:19 Formel einfach in die gleich wird in die
+04:22 
+
+04:22 gleichen Grautöne umgewandelt wie diese
+04:24 
+
+04:24 anderen Farbtöne hier. Und das können
+04:26 
+
+04:26 wir also das, ne, wenn ihr da, wenn ihr
+04:28 
+
+04:28 ein bisschen sie nachforschen wollt,
+04:29 
+
+04:29 kann man dann mal gelb einstellen und
+04:31 
+
+04:31 dann sehen wir das gleiche auch. Auch
+04:33 
+
+04:33 hierfür gibt es ganz viele Töne, die
+04:36 
+
+04:36 gleich sind. Je heller Ton wird, desto
+04:38 
+
+04:38 mehr Farben, also desto mehr gleicht
+04:40 
+
+04:40 sich es an natürlich, weil die
+04:41 
+
+04:41 Helligkeit der Farbe ja auch ähm ne,
+04:43 
+
+04:43 dann nähert sich dann weiß an und dann
+04:45 
+
+04:45 ist irgendwann alles weiß. Aber das ist
+04:47 
+
+04:47 so die diese Formel hier. Ähm äh wenn
+04:51 
+
+04:51 euch das interessiert eben, dass äh es
+04:52 
+
+04:52 automatisch umgerechnet wird, dass grün
+04:54 
+
+04:54 den größten Einfluss hat auf die
+04:55 
+
+04:55 Helligkeit äh auf den Helligkeitswert
+04:58 
+
+04:58 ähm später. Und was dann also passiert
+05:01 
+
+05:01 ähm in der Bildbearbeitung ist, dass die
+05:06 
+
+05:06 Bildbearbeitung erstmal standardmäßig
+05:08 
+
+05:08 diese Konvertierung macht, erstmal die
+05:11 
+
+05:11 Farben so umwandelt, wie sie nach der
+05:13 
+
+05:13 Formel existieren und wir haben dann
+05:15 
+
+05:15 aber in der Bildbearbeitung Einfluss da
+05:17 
+
+05:17 drauf, wie die Farben gewichtet werden.
+05:20 
+
+05:20 Und das ist eigentlich das ähm, was wir
+05:22 
+
+05:22 machen. Das ist das Spannende, was wir
+05:24 
+
+05:24 machen. Das ist, wenn wir den
+05:24 
+
+05:24 Farbmischer benutzen, dann stellen wir
+05:27 
+
+05:27 ein, welche Komponente, wie stark,
+05:29 
+
+05:29 welche Gewichtung, also wir verändern
+05:31 
+
+05:31 diese Formel und verändern damit die äh
+05:35 
+
+05:35 die Konvertierung
+05:37 
+
+05:37 in die Fahrbereiche. Und so können wir
+05:39 
+
+05:39 auf ganz viele unterschiedliche Art und
+05:41 
+
+05:41 Weisen Kontraste erzeugen, Helligkeiten
+05:43 
+
+05:43 erzeugen, Tiefen erzeugen, weil wir
+05:45 
+
+05:45 Einfluss nehmen, Einfluss nehmen auf
+05:47 
+
+05:47 diese Formel und bestimmen, wie diese
+05:51 
+
+05:51 Farben umgewandelt werden. Da gibt's
+05:53 
+
+05:53 ganz unterschiedliche Theorien. Da hat
+05:55 
+
+05:55 jedes Bearbeitungsprogramm auch seine
+05:57 
+
+05:57 eigenen Presets, ne? Wenn ihr das schon
+05:59 
+
+05:59 mal gesehen habt, ähm da gibt's die
+06:01 
+
+06:01 Profiles wie Adobe Land Adobe
+06:03 
+
+06:03 Landschaft, Adobe Portrait und da gibt
+06:05 
+
+06:05 es einfach unterschiedliche
+06:06 
+
+06:06 Gewichtungen, wie diese ähm Formel
+06:09 
+
+06:09 verwendet wird oder wie diese Formel
+06:11 
+
+06:11 verändert wird. Ähm wie das Einfluss
+06:12 
+
+06:12 nimmt auf die Umwandlung in
+06:13 
+
+06:13 schwarz-weiß. Da gibt es kein richtig
+06:16 
+
+06:16 und falsch und deswegen ist die
+06:18 
+
+06:18 Standardgewichtung auch einfach nur ein
+06:20 
+
+06:20 Ausgangspunkt und uns ob liegt es dann
+06:23 
+
+06:23 ähm zu bestimmen, welche Farbtöne wir
+06:26 
+
+06:26 haben wollen. Und das geht dann auch ähm
+06:29 
+
+06:29 ganz weit zurück. Wer wer wer noch
+06:31 
+
+06:31 gelernt hat, in der Schule, habe ich
+06:32 
+
+06:32 davon gehört. Äh die Zonentheorie von
+06:35 
+
+06:35 Ansel Adams, äh die äh die Aufteilung
+06:38 
+
+06:38 der Helligkeitswerte in diese ähm äh
+06:42 
+
+06:42 diese elf Zonen ähm das sind dann
+06:45 
+
+06:45 einfach Beschreibungen, also was so
+06:46 
+
+06:46 typischerweise vorkommt. Ähm den mit das
+06:49 
+
+06:49 mittlere Grau, äh nachdem die ähm
+06:52 
+
+06:52 Belichtungsmesser kalibriert werden, die
+06:53 
+
+06:53 gucken eben, was dieser wie hell dieser
+06:55 
+
+06:55 Grauton erscheint. Ähm, das hat mit der
+06:59 
+
+06:59 Bildbearbeitung so viel nichts zu tun,
+07:00 
+
+07:00 aber ich habe das jetzt in diesem Tool
+07:02 
+
+07:02 taucht das jetzt manchmal auf, wenn wir
+07:03 
+
+07:03 einfach sprechen, wir haben dieses
+07:04 
+
+07:04 Farbskala und es hilft, wenn wir
+07:05 
+
+07:05 überlegen, die so in verschiedene Zonen
+07:07 
+
+07:07 einzuteilen, dann kann man einfacher
+07:09 
+
+07:09 drüber sprechen, ähm ne, ganz dunkle
+07:11 
+
+07:11 Töne, äh fast schwarze Töne, tiefe
+07:14 
+
+07:14 Schatten bis hin zu ähm reinem Weiß oder
+07:17 
+
+07:17 fast Weiß. Natürlich ist das äh nur eine
+07:20 
+
+07:20 grobe Eingrenzung und keine äh in der
+07:22 
+
+07:22 Bildbearbeitung haben wir natürlich alle
+07:24 
+
+07:24 Farben ähm alle äh zur Verfügung.
+07:28 
+
+07:28 Wenn wir auch noch mal gucken, was in
+07:30 
+
+07:30 der analogen Farbfotografie oder in der
+07:32 
+
+07:32 analogen Fotografie möglich war, ähm mit
+07:35 
+
+07:35 den Farbfiltern oder der ähm den der
+07:38 
+
+07:38 natürlich wie die wie die äh äh
+07:42 
+
+07:42 Schwarz-Weiß Filme ja auch äh reagiert
+07:44 
+
+07:44 haben auf das Farbspektrum. Ähm, damals
+07:47 
+
+07:47 ähm konnte man ja oder hat man ja, also
+07:49 
+
+07:49 heute auch noch, wenn man ja ein Farb,
+07:52 
+
+07:52 sorry, ein Schwarz-Weiß Film auf
+07:53 
+
+07:53 schwarz-weiß Film äh fotografiert, dann
+07:56 
+
+07:56 entscheidet der Schwarz-Weiß Film, auf
+07:57 
+
+07:57 welche wie er auf die Farben reagiert,
+07:59 
+
+07:59 also auf die Wellenlänge des Lichts
+08:02 
+
+08:02 reagiert. Ähm und äh da gab's ja dann
+08:05 
+
+08:05 auch noch äh gibt's ja ganz viele
+08:06 
+
+08:06 unterschiedliche
+08:08 
+
+08:08 Schwarz-Weiß Filme, wie die dann
+08:09 
+
+08:09 reagieren und dann konnte man auch noch
+08:11 
+
+08:11 zusätzlich mit den Filtern arbeiten und
+08:14 
+
+08:14 die haben ähnlich, wie wir das heute in
+08:16 
+
+08:16 der Bildbearbeitung machen können. Also,
+08:17 
+
+08:17 wenn man in der Analogfotografie sich so
+08:19 
+
+08:19 ein Rotfilter vor die Kamera geschraubt
+08:21 
+
+08:21 hat, dann hat der Rotfilter weniger
+08:25 
+
+08:25 blaues Licht durchgelassen, sondern vor
+08:28 
+
+08:28 allem rot rote Wellenlängen, rot,
+08:30 
+
+08:30 orange, gelbe Wellenlängen wurden
+08:32 
+
+08:32 durchgelassen. Dadurch wurden sie heller
+08:33 
+
+08:33 entwickelt und blau, violette ähm aus
+08:37 
+
+08:37 dem Farbspektrum wurden weniger stark
+08:39 
+
+08:39 durchgelassen. Dann wurden sie dunkler,
+08:41 
+
+08:41 ne? Und so hat man dann häufig gerade in
+08:43 
+
+08:43 der Landschaftsfotografie mit dem
+08:44 
+
+08:44 Rotfilter schnell Kontraste erzeugen
+08:46 
+
+08:46 können. Das funktioniert heute nicht
+08:49 
+
+08:49 mehr so gut mit den Digitalkameras, weil
+08:51 
+
+08:51 die ähm äh Sensoren ähm alle
+08:55 
+
+08:55 Wellenlängen wahrnehmen und nicht nur
+08:57 
+
+08:57 ähm auf bestimmte Wellenlängen
+08:59 
+
+08:59 reagieren. Aber
+09:01 
+
+09:01 wir können trotzdem auch diese Filter,
+09:03 
+
+09:03 die gibt es weiter auch heute in der
+09:05 
+
+09:05 Bildbearbeitung gibt's die auch als
+09:07 
+
+09:07 Presets oft, die dann diese Filter
+09:09 
+
+09:09 simulieren, also die dann simulieren,
+09:11 
+
+09:11 als wäre das Bild aufgenommen worden mit
+09:13 
+
+09:13 einem Blaufilter oder einem Rotfilter.
+09:16 
+
+09:16 Aber so konnte man früher
+09:19 
+
+09:19 in der Belichtung, direkt auf dem Film
+09:21 
+
+09:21 ja auch entscheiden, wie die Farben
+09:24 
+
+09:24 umgewandelt wurden auf die ähm äh auf
+09:29 
+
+09:29 die einzelnen Krautöne. Und das hat der
+09:30 
+
+09:30 Filter entschieden, genauso wie die
+09:34 
+
+09:34 äh der schwarz-Weiß Film an sich selber,
+09:36 
+
+09:36 wie er reagiert hat. Das sind einfach
+09:38 
+
+09:38 nur Grundlagen, die heute in der
+09:40 
+
+09:40 Bildbearbeitung
+09:41 
+
+09:41 ähm immer wieder auftauchen, so als
+09:44 
+
+09:44 Begriffe, aber die heute in der
+09:46 
+
+09:46 digitalen Fotografie nicht mehr ähm so
+09:48 
+
+09:48 angewendet werden. Bitte saglos
+09:53 
+
+09:53 bei digitale Karten Rotfilter.
+09:55 
+
+09:55 Mhm.
+09:58 
+
+09:58 Also genau heute, wenn ich heute ein
+09:60 
+
+09:60 Rotfilter auf meine Kamera schraube,
+10:04 
+
+10:04 dann lässt die weniger,
+10:07 
+
+10:07 also weniger blaues Licht durch, aber
+10:11 
+
+10:11 der Pixel, der auf dem Sensor reagiert
+10:14 
+
+10:14 trotzdem auf alle Farb Spektrum.
+10:18 
+
+10:18 Genau. Also, der Effekt ist lange nicht
+10:20 
+
+10:20 so ausgeprägt.
+10:22 
+
+10:22 Also, man hat sogar noch mehr. Also ich
+10:24 
+
+10:24 würde ich würde sagen, man natürlich
+10:25 
+
+10:25 kann man, wenn man jetzt nur mit jetzt
+10:27 
+
+10:27 sagt, man möchte nicht Bilder
+10:28 
+
+10:28 bearbeiten, man macht alles nur in der
+10:29 
+
+10:29 Kamera, dann kann man mit Filtern
+10:31 
+
+10:31 arbeiten, aber heute hat man mit RAW in
+10:34 
+
+10:34 der RAW Fotografie und die die großen
+10:37 
+
+10:37 Farbräume, die die Kameras abbilden, äh
+10:40 
+
+10:40 in der Nachbearbeitung die gleichen,
+10:42 
+
+10:42 wenn ich sogar mehr Möglichkeiten als
+10:43 
+
+10:43 wie mit den Farbfiltern.
+10:44 
+
+10:44 Also heute hat das nicht mehr den
+10:46 
+
+10:46 gleichen Einfluss wie in der
+10:49 
+
+10:49 Schwarz-Weiß Filmfotografie.
+10:53 
+
+10:53 Genau. Ganz wichtig.
+11:04 
+
+11:04 Ähm,
+11:15 
+
+11:15 das ist kaputt. Okay, das scheint jetzt
+11:18 
+
+11:18 hier das mag scheinbar scheinbar das mag
+11:20 
+
+11:20 nicht, wenn der Ich habe hier noch noch
+11:22 
+
+11:22 ein Beispiel ähm mitgebracht. Äh, aber
+11:24 
+
+11:24 das ist jetzt leider komplett äh
+11:25 
+
+11:25 verschossen hier. Ähm, ich habe äh diese
+11:28 
+
+11:28 Zonen diese Zonen äh Theorie oder diese
+11:31 
+
+11:31 Zonenanalyse. Ich habe so ein Tool hier
+11:33 
+
+11:33 ähm entwickelt äh bei dem man sich
+11:35 
+
+11:35 anzeigen lassen kann, welche Farbwerte
+11:37 
+
+11:37 in so einem Bild existieren. Aber ich
+11:38 
+
+11:38 sehe schon, dass das ähm leider nicht
+11:40 
+
+11:40 gut funktioniert. Also, ich kann hier
+11:41 
+
+11:41 für verschiedene ähm Portraits den
+11:45 
+
+11:45 Kontrast einstellen und ich sehe das
+11:46 
+
+11:46 Histogramm und kann da dann die diese äh
+11:48 
+
+11:48 die Zonenaufteilung mit die
+11:50 
+
+11:50 Zonenaufteilung anzeigen lassen, aber
+11:51 
+
+11:51 leider funktioniert das hier auf dem
+11:52 
+
+11:52 Beamer eh nicht. Dann machen wir das
+11:54 
+
+11:54 nicht. Ähm, dann gibt's einen wichtigen
+11:56 
+
+11:56 Begriff in der schwarz-Weiß
+11:58 
+
+11:58 ähm Fotografie äh oder auch Bearbeitung
+12:02 
+
+12:02 High Key und Low Key.
+12:05 
+
+12:05 Jetzt
+12:06 
+
+12:06 da unten. Okay, ich mach ein bisschen,
+12:08 
+
+12:08 ich muss es ein bisschen kleiner machen.
+12:09 
+
+12:09 Hier unten sehen wir das Histogramm.
+12:12 
+
+12:12 Ich
+12:14 
+
+12:14 denke, jeder hat schon mal so ein
+12:14 
+
+12:14 Histogramm gesehen auf seinen eigenen
+12:16 
+
+12:16 Bildern und das Histogramm bild bildet
+12:18 
+
+12:18 als Diagramm ab, wie die Verteilung der
+12:20 
+
+12:20 ähm Farbwerte ähm ist im
+12:24 
+
+12:24 äh auf dem Bild von tiefen Tönen bis hin
+12:26 
+
+12:26 zu hellen Tönen. Hier sind jetzt einige
+12:28 
+
+12:28 äh hier farblich markiert, das sieht man
+12:30 
+
+12:30 kaum, aber farblich markiert sind hier
+12:31 
+
+12:31 diese Zonen nach Ansel Adams, diese
+12:33 
+
+12:33 hellen und dunklen Zonen. Ähm, wir sehen
+12:35 
+
+12:35 aber jetzt verschiedene Beispiele für
+12:37 
+
+12:37 zwei High Key Fotos und zwei [schnauben]
+12:39 
+
+12:39 Low Key Aufnahmen. Das beschreibt vor
+12:41 
+
+12:41 allem
+12:43 
+
+12:43 ähm wie die Lichtverteilung im Bild ist.
+12:47 
+
+12:47 Also wer ich das denke das ist euch den
+12:49 
+
+12:49 allermeisten auch klar, ne? Die ähm in
+12:52 
+
+12:52 der Hikey Fotografie haben wir vor allem
+12:53 
+
+12:53 helle Töne ähm von mittleren Tonen an
+12:56 
+
+12:56 aufwärts und in der Lowy Fotografie vor
+12:59 
+
+12:59 allem dunkle Töne. Und selbst bei Fotos,
+13:02 
+
+13:02 die vielleicht ähm wie so ein Bild
+13:05 
+
+13:05 schwierig zu definieren sind, ist das
+13:06 
+
+13:06 jetzt High Key oder low Key, kann man
+13:08 
+
+13:08 aber auch am Histogramm den technischen
+13:10 
+
+13:10 Begriff ablesen. wäre technisch eine
+13:12 
+
+13:12 lowy Fotografie, weil wir viel mehr äh
+13:14 
+
+13:14 Farben in den dunklen Bereichen haben
+13:16 
+
+13:16 oder viel mehr hell viel mehr Pixel in
+13:17 
+
+13:17 den dunklen
+13:19 
+
+13:19 ähm in den dunklen Bereichen haben, wie
+13:21 
+
+13:21 ihr hier sehen könnt. Also, das wäre äh
+13:23 
+
+13:23 rein technisch gesehen eine eine Low Key
+13:25 
+
+13:25 Aufnahme. Das heißt aber einfach nur,
+13:27 
+
+13:27 dass das Bild in eine bestimmte Richtung
+13:30 
+
+13:30 entwickelt wurde oder aufgenommen wurde,
+13:34 
+
+13:34 hell oder dunkel. Aber das sind
+13:36 
+
+13:36 Begriffe, die ähm äh die wichtig sind,
+13:40 
+
+13:40 wenn wir Schaßbilder besprechen.
+13:44 
+
+13:44 Und wie gesagt, wenn ihr wollt, könnt
+13:45 
+
+13:45 ihr dann nachher äh auch zu Hause mit
+13:47 
+
+13:47 dem ähm mit dem mit diesen Tools weiter
+13:50 
+
+13:50 ähm weiter rumspielen. Jetzt möchte ich
+13:53 
+
+13:53 noch mal über die Theorie ähm kurz,
+13:57 
+
+13:57 also wir haben wir haben über diese wir
+13:59 
+
+13:59 haben über diese Reduktion gesprochen
+14:01 
+
+14:01 von den Farbinformationen.
+14:04 
+
+14:04 Jetzt ist aber noch ein ganz anderer äh
+14:05 
+
+14:05 Punkt entscheidend. Dann möchte ich euch
+14:07 
+
+14:07 dieses Bild hier zeigen. Ich hab das
+14:10 
+
+14:10 auch schon mal gesehen.
+14:12 
+
+14:12 Und zwar ist ist es ganz ein ganz ganz
+14:16 
+
+14:16 wichtiger Aspekt ist auch noch, wie wir
+14:18 
+
+14:18 Helligkeiten wahrnehmen. Und zwar nehmen
+14:19 
+
+14:19 wir Helligkeiten, also den tatsächlichen
+14:22 
+
+14:22 Helligkeitswert
+14:24 
+
+14:24 immer in der Umgebung war. Das gilt auch
+14:26 
+
+14:26 für Farbfotografie, aber bei
+14:27 
+
+14:27 Schwarz-Wißfotografie ist es so viel
+14:29 
+
+14:29 stärker und so viel einfacher zu
+14:30 
+
+14:30 definieren. [schnauben] Ich wandel jetzt
+14:32 
+
+14:32 dieses Bild einfach mal in schwarz-weiß
+14:33 
+
+14:33 um,
+14:36 
+
+14:36 dann sehen gucken wir es uns mal in
+14:37 
+
+14:37 schwarz-weiß an.
+14:39 
+
+14:39 Teil wurde nicht gefunden.
+14:42 
+
+14:42 [räuspern]
+14:45 
+
+14:45 Das ist ja schade. Warte, gehen wir mal
+14:49 
+
+14:49 das andere Lightroom. Da habe ich es
+14:50 
+
+14:50 auch.
+14:52 
+
+14:52 [husten][räuspern]
+14:53 
+
+14:53 Das sehen wir. Ach so, da können wir
+14:54 
+
+14:54 aber die Werte nicht angucken.
+14:57 
+
+14:57 Äh lass mal eben
+15:00 
+
+15:00 Classic neu starten.
+15:03 
+
+15:03 Ach so, ich bin gern Entschuldigung, ich
+15:04 
+
+15:04 bin ja gar nicht verbunden mit meinem
+15:06 
+
+15:06 Heimnetzwerk. Entschuldigung.
+15:08 
+
+15:08 Äh, das ist zu Hause auf meinem Du nicht
+15:12 
+
+15:12 so wohl bei uns, dass du
+15:16 
+
+15:16 Chance.
+15:17 
+
+15:17 Genau, der hatte der hatte sich ja der
+15:19 
+
+15:19 muss die Bilder sind alle zu Hause bei
+15:20 
+
+15:20 mir auf dem Nass. Und jetzt schauen wir
+15:22 
+
+15:22 mal schnell.
+15:25 
+
+15:25 ob das hier funktioniert.
+15:29 
+
+15:29 Ups.
+15:42 
+
+15:42 Quatsch. Entschuldigung. Muss ich mir
+15:44 
+
+15:44 das Passwort raussuchen?
+15:48 
+
+15:48 Alles [gelächter]
+15:52 
+
+15:52 ihr werdet ihr ihr seht ihr seht's eh
+15:54 
+
+15:54 nicht
+15:56 
+
+15:56 right mit dem Nass verbinden. So, das
+15:59 
+
+15:59 hat wohl funktioniert.
+16:01 
+
+16:01 Jawohl, dann starten wir mal Lightroom
+16:03 
+
+16:03 Classic neu.
+16:07 
+
+16:07 Gucken, ob es funktioniert.
+16:12 
+
+16:12 Sonsten, ich habe die Dateien auch lokal
+16:13 
+
+16:13 alle noch mal. Ja, er sagt
+16:16 
+
+16:16 unten. Probieren wir mal
+16:19 
+
+16:19 das jetzt bearbeiten.
+16:24 
+
+16:24 Jawohl. Also, das ist jetzt einfach nur
+16:27 
+
+16:27 das Bild in schwarz-weiß umgewandelt.
+16:28 
+
+16:28 Und was ich jetzt zeigen kann, ist äh
+16:30 
+
+16:30 wenn ich hier mit meiner Maus drüber
+16:33 
+
+16:33 drüber gehe und hier die Seitenleiste
+16:35 
+
+16:35 anzeige, dann sehen wir ja rechts, ups,
+16:37 
+
+16:37 Entschuldigung, Entschuldigung, ich
+16:38 
+
+16:38 versuch es einzurichten. Hier seht
+16:40 
+
+16:40 rechts unter dem Histogramm seht ihr
+16:42 
+
+16:42 diesen Prozentwert, richtig? Das ist der
+16:44 
+
+16:44 rote, grüne und blaue Kanal. Der ist
+16:45 
+
+16:45 immer gleich, weil wir jetzt
+16:46 
+
+16:46 schwarz-weiß sind. Da, wo mein
+16:48 
+
+16:48 Mauszeiger jetzt ist, dieser Grauwert
+16:51 
+
+16:51 hat einen Helligkeitswert von 62%.
+16:55 
+
+16:55 Ihr glaubt mir nicht, dass dieser
+16:59 
+
+16:59 Grauwert auch 62% Helligkeit hat.
+17:03 
+
+17:03 Kann man sich nicht vorstellen.
+17:05 
+
+17:05 Also das gleiche gilt, das gleiche gilt
+17:08 
+
+17:08 hier drüben. Feld A und Feld B haben den
+17:11 
+
+17:11 gleichen Grauwert. Also Helligkeitswert
+17:16 
+
+17:16 in der Datei, also als in der
+17:17 
+
+17:17 Farbumwandlung, in der Bildbearbeitung
+17:19 
+
+17:19 haben diese beiden Felder den gleichen
+17:21 
+
+17:21 Helligkeitswert. A hier 47% und wenn ich
+17:25 
+
+17:25 mit der Maus zu B gehe auch 47%
+17:28 
+
+17:28 Helligkeit.
+17:31 
+
+17:31 Wenn ich das jetzt wenn ich das jetzt
+17:32 
+
+17:32 schnell irgendwie, ich mache das schnell
+17:33 
+
+17:33 in Photoshop auf.
+17:38 
+
+17:38 Äh, was machen wir hier? Photoshop.
+17:42 
+
+17:42 [räuspern]
+17:44 
+
+17:44 Vze die und
+17:48 
+
+17:48 wahrscheinlich Video, ne?
+17:49 
+
+17:49 Genau. Also, ich kann es euch kurz ich
+17:50 
+
+17:50 kann es auch kurz hier nachvollziehen,
+17:52 
+
+17:52 dass ihr das auch [räuspern] seht. Also,
+17:53 
+
+17:53 der wichtige Aspekt daran ist, während
+17:55 
+
+17:55 das jetzt hier lädt, der wichtige Aspekt
+17:57 
+
+17:57 daran ist, dass ihr versteht, dass die
+17:59 
+
+17:59 Wahrnehmung, also dass unser Auge uns äh
+18:02 
+
+18:02 trickst, ne, und dass es verschiedene
+18:06 
+
+18:06 ähm
+18:08 
+
+18:08 verschiedene Sachen gibt, die passieren
+18:09 
+
+18:09 können, die uns die Helligkeit, die uns
+18:11 
+
+18:11 trügen, die uns die genaue Helligkeit
+18:13 
+
+18:13 nur vorgaukeln. Also, wenn ich jetzt mal
+18:15 
+
+18:15 eine Auswahl nehme, ein Lasso, nee, ein
+18:19 
+
+18:19 nehme ich mal so hier so ein so ein
+18:20 
+
+18:20 Rechteck, kopiere das in Ebene. Müsste
+18:23 
+
+18:23 funktionieren. Jetzt habe ich das, seht
+18:24 
+
+18:24 ihr das? Ich habe es in der Hand das A.
+18:27 
+
+18:27 Und jetzt schiebe ich das A hier runter
+18:30 
+
+18:30 ins B und haben genau den gleichen
+18:32 
+
+18:32 Farbwert.
+18:34 
+
+18:34 Und wir sehen aber in im Kontext des
+18:37 
+
+18:37 Schattens, unser Auge erwartet, dass B
+18:40 
+
+18:40 heller sein muss, weil es im Schatten,
+18:42 
+
+18:42 weil wir dieses äh dieses äh dieses
+18:44 
+
+18:44 Muster sehen. Also unsere gelernte
+18:47 
+
+18:47 Wahrnehmung
+18:50 
+
+18:50 von Farbe über trifft oder überschreibt
+18:54 
+
+18:54 die technische
+18:56 
+
+18:56 Darstellung von Farbe, also von
+18:58 
+
+18:58 Helligkeitswerten.
+19:00 
+
+19:00 Das ist ganz wichtig zu verstehen, weil
+19:02 
+
+19:02 das auch wiederum heißt, egal welches
+19:04 
+
+19:04 Preset ihr anwendet oder Profil ihr
+19:06 
+
+19:06 anwendet, das Bild, der Inhalt des
+19:09 
+
+19:09 Bildes hat letztendlich überschreibt
+19:12 
+
+19:12 das, was wie ihr den Inhalt wahrnehmt,
+19:14 
+
+19:14 was ihr gelernt habt, ähm überschreibt
+19:17 
+
+19:17 den tatsächlichen Wert ähm oder hat mehr
+19:20 
+
+19:20 Einfluss darauf, wie die Helligkeit
+19:21 
+
+19:21 wahrgenommen wird.
+19:23 
+
+19:23 Deswegen egal welches welche welche
+19:25 
+
+19:25 Presets ihr anwendet oder Profile ihr
+19:27 
+
+19:27 anwendet, letztendlich müsst ihr immer
+19:29 
+
+19:29 in der Bildbearbeitung Entscheidungen
+19:31 
+
+19:31 treffen. Ihr werdet selten in was
+19:34 
+
+19:34 anwenden können und dann zufrieden sein.
+19:36 
+
+19:36 Also ihr könnt Glück haben, ne, und
+19:37 
+
+19:37 natürlich einfach ausprobieren,
+19:38 
+
+19:38 verschiedene Presets ausprobieren, aber
+19:39 
+
+19:39 es wird nicht ein Preset für alle Arten
+19:42 
+
+19:42 von Bildern von schwarz gerade
+19:44 
+
+19:44 schwarz-weißbilder gleich funktionieren.
+19:47 
+
+19:47 Ja, auch da ist wieder die der Mensch,
+19:49 
+
+19:49 der die Bildbearbeitung ganz
+19:51 
+
+19:51 entscheidend, nimmt Einfluss darauf, ähm
+19:55 
+
+19:55 weil wir dann entscheiden müssen, wir
+19:58 
+
+19:58 wissen ja, dass dieses Feld heller sein
+19:59 
+
+19:59 müsste und deswegen müssen wir das in
+20:00 
+
+20:00 der Bildbearbeitung dann z.B.
+20:02 
+
+20:02 ausgleichen. Das ist jetzt kein Problem,
+20:04 
+
+20:04 wenn oft wir schauen uns ja die Bilder
+20:06 
+
+20:06 alle an und wir analysieren ja die
+20:07 
+
+20:07 Pixelwerte auch nicht. Ich wollte euch
+20:09 
+
+20:09 nur noch mal zeigen auch, wie ähm wie
+20:13 
+
+20:13 unser Gehirn arbeitet, wie wir ähm mit
+20:15 
+
+20:15 den Farben mit den Farben umgehen.
+20:22 
+
+20:22 Alright, dann
+20:25 
+
+20:25 drücke ich mal, habe ich hier die
+20:26 
+
+20:26 Theorie fast durch. Was ich also der der
+20:29 
+
+20:29 wichtige Teil nach der ganzen Theorie
+20:31 
+
+20:31 ist das Wichtige für mich ähm wenn ich
+20:33 
+
+20:33 über Bildbearbeitung schwis nachdenke
+20:35 
+
+20:35 ist die Reduktion der Information.
+20:40 
+
+20:40 Das ist der wichtige Teil, dass wir viel
+20:42 
+
+20:42 Information haben. Wir haben gelernte
+20:44 
+
+20:44 Informationen. Wir denken, dass
+20:45 
+
+20:45 bestimmte Objekte bestimmte Helligkeit
+20:47 
+
+20:47 oder bestimmte Farben haben, bestimmte
+20:48 
+
+20:48 Helligkeiten haben. Wir reduzieren das
+20:50 
+
+20:50 aber auf einen begrenzten Bereich und
+20:52 
+
+20:52 wir nehmen Einfluss darauf, wie das dann
+20:54 
+
+20:54 umgewandelt wird, ne, mit dem mit den
+20:56 
+
+20:56 Tools, die wir die wir kennen, den
+20:58 
+
+20:58 Farbmischer, die Gradationskurve,
+21:01 
+
+21:01 wie nehmen wir Einfluss auf die
+21:02 
+
+21:02 Berechnung und das müssen wir machen,
+21:04 
+
+21:04 weil die Standardberechnung oder die
+21:05 
+
+21:05 Standard Umwandlung nie ausreicht oder
+21:09 
+
+21:09 selten ausreicht. Gerade wenn man Glück
+21:11 
+
+21:11 hat, passt's mal, aber man muss
+21:13 
+
+21:13 eigentlich immer Einfluss nehmen.
+21:20 
+
+21:20 So. Und gerade diese
+21:22 
+
+21:22 Reduktion
+21:25 
+
+21:25 der Information oder der
+21:28 
+
+21:28 der Teile in Bild. Jetzt zeige ich euch
+21:30 
+
+21:30 mal ein paar Beispiele, ähm an denen ich
+21:32 
+
+21:32 schwarz-weiß ähm einsetzen würde oder
+21:36 
+
+21:36 eingesetzt habe äh in meiner äh in
+21:39 
+
+21:39 meinen Bildern.
+21:42 
+
+21:42 Ähm das sind z.B. Bilder, die e
+21:46 
+
+21:46 wo die Farbe keinen Einfluss oder keine
+21:47 
+
+21:47 keine Rolle spielt. Das sind solche
+21:49 
+
+21:49 Bilder, das ist noch gar nicht
+21:50 
+
+21:50 schwarz-weiß, sieht auf dem Beamer sehr
+21:52 
+
+21:52 schwarz-weiß aus, aber das ist
+21:53 
+
+21:53 tatsächlich noch ein Farbild, ne? Aber
+21:55 
+
+21:55 wir sehen, dass es so wie es aus der
+21:56 
+
+21:56 Kamera kommt, da war eh nicht viel Farbe
+21:57 
+
+21:57 in der Szene. Das Bild würde ich sagen,
+21:59 
+
+21:59 funktioniert eh besser in schwarz-weiß,
+22:01 
+
+22:01 weil die Information äh die Farbe trägt
+22:03 
+
+22:03 eh keine Information für den Fall. Es
+22:05 
+
+22:05 gibt ganz viele Beispiele, wo ähm das
+22:09 
+
+22:09 Bild eh schon so oder die Szene eh schon
+22:11 
+
+22:11 so desaturiert ist, dass in schwarz-Weiß
+22:14 
+
+22:14 ähm äh das Bild wahrscheinlich mehr
+22:16 
+
+22:16 Ausdruck hat, mehr äh äh
+22:19 
+
+22:19 äh mehr gemacht werden kann
+22:21 
+
+22:21 gleichzeitig. ähm
+22:24 
+
+22:24 ist oft die Bildbearbeitung in
+22:26 
+
+22:26 schwarz-Weiß gerade in emotionalen
+22:29 
+
+22:29 Themen äh
+22:33 
+
+22:33 also bei bei Portraitfotografie oder bei
+22:36 
+
+22:36 Menschen, bei Szenen wie Hochzeiten oder
+22:38 
+
+22:38 so ist gerade die Schwarz-Weiß
+22:39 
+
+22:39 Fotografie eine Möglichkeit
+22:42 
+
+22:42 zu reduzieren auf die Emotion und den
+22:43 
+
+22:43 Inhalt, weil wir nicht mehr über die
+22:45 
+
+22:45 Farben nachdenken müssen und nicht mehr
+22:47 
+
+22:47 über äh nicht mehr abgelenkt werden von
+22:50 
+
+22:50 verschiedenen Elementen im Bild und wir
+22:52 
+
+22:52 so viel gezielter auf den Inhalt
+22:54 
+
+22:54 reagieren können. Ähm, also der der
+22:56 
+
+22:56 Inhalt spricht uns viel eher an, wenn
+22:58 
+
+22:58 wir nicht mehr über die Farbe nachdenken
+22:59 
+
+22:59 müssen, sondern uns rein auf die
+23:01 
+
+23:01 Emotionen beschränken können oder
+23:03 
+
+23:03 fokussieren können.
+23:06 
+
+23:06 Ein anderer Aspekt ähm
+23:10 
+
+23:10 äh der auch ganz praktisch ist in
+23:12 
+
+23:12 schwarz-weiß Fotografie ist, wenn die
+23:13 
+
+23:13 Farbe
+23:15 
+
+23:15 zu viel ist und die Farbe lenkt ab und
+23:17 
+
+23:17 die Farbe macht's schwierig. Also, wenn
+23:20 
+
+23:20 ihr das kennt, wenn ihr ähm
+23:22 
+
+23:22 Veranstaltungen fotografiert und dann
+23:24 
+
+23:24 ist da äh sind da Farben oder Lichter,
+23:28 
+
+23:28 die in allen möglichen Farben
+23:30 
+
+23:30 projizieren und man hat kein natürliches
+23:32 
+
+23:32 Licht, hier sind warme und kalte Lichter
+23:34 
+
+23:34 gleichzeitig an, dann hilft die
+23:36 
+
+23:36 Schwarz-Weiß Fotografie oder die
+23:37 
+
+23:37 Schwarz-Weißbearbeitung
+23:39 
+
+23:39 ähm das Bild auch wieder ins Gerade zu
+23:40 
+
+23:40 rücken, ne? Wir sehen dann nicht mehr,
+23:42 
+
+23:42 wir sind dann nicht mehr abgelenkt von
+23:44 
+
+23:44 dem tatsächlichen Weißabgleich oder von
+23:46 
+
+23:46 dem tatsächlichen
+23:48 
+
+23:48 Farb von der Farbtemperatur, sondern wir
+23:50 
+
+23:50 sehen auch wieder nur den Inhalt und
+23:52 
+
+23:52 nicht die komische Farbe, die Hauttöne.
+23:56 
+
+23:56 Wir glauben, dass das natürlich Hauttöne
+23:57 
+
+23:57 sind, äh wo das Farbild ähm es sehr
+24:00 
+
+24:00 schwierig macht, sich vorzustellen, ähm
+24:02 
+
+24:02 was hier eigentlich los ist.
+24:05 
+
+24:05 So ein Bild z.B. wäre sehr schwer zu
+24:07 
+
+24:07 arbeiten, sehr schwer irgendwie äh
+24:10 
+
+24:10 wieder gerade zu rücken und natürlich
+24:12 
+
+24:12 auch sehen zu lassen. Und da hilft die
+24:13 
+
+24:13 schwarzweiß Fotografie oder die
+24:16 
+
+24:16 Schwarz-weiß Bildbearbeitung auch, weil
+24:18 
+
+24:18 wir die Farbe, die hier ablenkt,
+24:20 
+
+24:20 komplett rausnehmen.
+24:26 
+
+24:26 Da wurde das wurde das Bildrauschen
+24:28 
+
+24:28 besprochen, habe ich gehört.
+24:30 
+
+24:30 Ja. Ja, würde ich auf jeden Fall würde
+24:33 
+
+24:33 ich auf jeden Fall auch entrauschen das
+24:34 
+
+24:34 Foto.
+24:36 
+
+24:36 Gibt's noch andere Fälle? Gibt jemand
+24:37 
+
+24:37 gibt jemand anderen, der der vielleicht
+24:40 
+
+24:40 sagt äh der Anwendungsfälle hat, Themen
+24:43 
+
+24:43 hat, wo er immer gerne Schwarz-Weiß
+24:44 
+
+24:44 bearbeitet
+24:46 
+
+24:46 oder schwarz-Weiß präsentiert?
+24:49 
+
+24:49 Architektur.
+24:50 
+
+24:50 Architektur.
+24:53 
+
+24:53 Genau. Formen. Also, wenn es dann um die
+24:54 
+
+24:54 Formen geht und die und die Struktur.
+24:57 
+
+24:57 Genau. Auch da spielt die Farbe dann
+24:59 
+
+24:59 keine Rolle.
+25:05 
+
+25:05 Ja, dann würde ich mal sagen, wir
+25:07 
+
+25:07 schauen uns mal ein paar schwarz-Weiß
+25:10 
+
+25:10 Bilder an und auf welche Methoden die
+25:12 
+
+25:12 bearbeitet wurden.
+25:15 
+
+25:15 Dafür wechsel ich in die Lightroom
+25:19 
+
+25:19 Community. Wer von euch kennt die
+25:23 
+
+25:23 Lightroom Community?
+25:25 
+
+25:25 Mal was von gehört? gar nichts.
+25:30 
+
+25:30 Also in der Cloud Version von Lightroom,
+25:33 
+
+25:33 die ihr ja auch alle Zugriff habt, gibt
+25:36 
+
+25:36 es die Lightroom Community und das ist
+25:38 
+
+25:38 ein Teil von der App. Also, ich bin
+25:40 
+
+25:40 jetzt hier nicht mehr in Lightroom
+25:41 
+
+25:41 Classic, ich bin in Lightroom
+25:44 
+
+25:44 nicht Classic, also in Lightroom und
+25:46 
+
+25:46 dann gibt es hier links die Lightroom
+25:49 
+
+25:49 Community. Die Lum Community ist ein
+25:51 
+
+25:51 öffentlicher Bereich, wo Fotografen ihre
+25:54 
+
+25:54 Bilder veröffentlichen und wir dürfen
+25:56 
+
+25:56 reinschauen, wie die Bilder bearbeitet
+25:58 
+
+25:58 wurden. Wir dürfen die Bilder liken, wir
+26:01 
+
+26:01 dürfen die vielleicht sogar auch weiter
+26:02 
+
+26:02 bearbeiten. Also, es gibt viele
+26:04 
+
+26:04 Fotografen, die da die ihre Bilder
+26:05 
+
+26:05 veröffentlichen und erlauben, dass
+26:07 
+
+26:07 andere Leute die auch bearbeiten. Ähm,
+26:10 
+
+26:10 so kann man äh auch Dinge ausprobieren
+26:12 
+
+26:12 und sich Inspiration holen. [räuspern]
+26:15 
+
+26:15 Also, wir sehen die Lightroom Community
+26:16 
+
+26:16 hier und hier sind alles das sind alles
+26:18 
+
+26:18 Bilder, die in den letzten Stunden,
+26:20 
+
+26:20 Tagen veröffentlicht wurden von
+26:23 
+
+26:23 Lightroom Nutzern. Und das Schöne ist,
+26:25 
+
+26:25 dass wir immer, wenn wir hier mit der
+26:27 
+
+26:27 Maus drüber gehen, seht ihr das? Wir
+26:29 
+
+26:29 sehen immer das vorherbild. Vielleicht
+26:32 
+
+26:32 finden wir irgendwas anderes hier, ne?
+26:33 
+
+26:33 Wir sehen immer, wie das Bild vorher
+26:34 
+
+26:34 aussah,
+26:36 
+
+26:36 das Original aussah, was da vorher drin
+26:39 
+
+26:39 war. Und das machen wir jetzt mal mit
+26:41 
+
+26:41 ein paar Schwarz-Weißbildern, weil ich
+26:43 
+
+26:43 finde das ganz interessant. Weil wir so
+26:46 
+
+26:46 ähm ganz viel lernen können äh wie
+26:48 
+
+26:48 Bilder
+26:50 
+
+26:50 äh welche Methoden es gibt, welche
+26:51 
+
+26:51 Möglichkeiten wir haben. Wir sehen jetzt
+26:53 
+
+26:53 also gleich z.B. bei diesem Bild hier
+26:57 
+
+26:57 sehen wir das vorher nachher. Jetzt rufe
+26:58 
+
+26:58 ich das mal auf, dann schauen wir uns
+27:00 
+
+27:00 mal an, was der Fotograf hier gemacht
+27:02 
+
+27:02 hat.
+27:04 
+
+27:04 Äh, kann ich
+27:07 
+
+27:07 Okay, ich kann wohl leider ich kann hier
+27:09 
+
+27:09 unten ist eine Reihe von anderen
+27:10 
+
+27:10 Bearbeitungen, von anderen ähm
+27:12 
+
+27:12 Benutzern, aber wir sehen hier die ganze
+27:14 
+
+27:14 Bearbeitungsreihe, was der äh wie das
+27:16 
+
+27:16 Bild bearbeitet wurde. Wir schauen uns
+27:17 
+
+27:17 mal das Original an, das unbeschnittene
+27:21 
+
+27:21 Original. Wir sehen also hier, dass der
+27:23 
+
+27:23 Fotograf erstmal Inhalte weggenommen
+27:25 
+
+27:25 hat, ne? Hat sich reduziert auf die
+27:27 
+
+27:27 wichtigen Elemente in dem Fall.
+27:30 
+
+27:30 Und der entscheidende Fall für die
+27:33 
+
+27:33 Bildbearbeitung
+27:34 
+
+27:34 äh findet hier statt. In diesem Fall hat
+27:37 
+
+27:37 der Nutzer ein Profil angewendet.
+27:40 
+
+27:40 Profil
+27:42 
+
+27:42 Black and White Nummer 5. Das merken wir
+27:45 
+
+27:45 uns mal. Das schauen wir uns nachher an
+27:46 
+
+27:46 auch an, wie das geht. Und dann noch mal
+27:50 
+
+27:50 ein bisschen mit äh Klarheit, Vignette,
+27:52 
+
+27:52 Schärfen und Farbe gespielt und dann
+27:56 
+
+27:56 Masken. Masken das Bild editiert. Wir
+27:58 
+
+27:58 haben hier noch mal ein paar Masken,
+28:00 
+
+28:00 z.B. die eine Hmaske. Habt ihr das
+28:02 
+
+28:02 gesehen? Wenn ich jetzt umschalte vorher
+28:04 
+
+28:04 ohne Harmaske
+28:06 
+
+28:06 mit Hmaske. Ich kann ich hier
+28:08 
+
+28:08 reinzoomen? Ja, kann ich.
+28:12 
+
+28:12 Kann ich auch. Kann ich auch. Ja, kann
+28:13 
+
+28:13 ich.
+28:16 
+
+28:16 Also hier, ups, hier hat der Fotograf
+28:18 
+
+28:18 noch mal zwischen vorher ohne Masken mit
+28:21 
+
+28:21 Masken eine Haarmaske angelegt, um die
+28:23 
+
+28:23 Haare zu äh erstmal hier auch noch
+28:26 
+
+28:26 entferne. Das ist so ein entfernen Tool
+28:27 
+
+28:27 dazwischen, ein paar Flecken im Gesicht
+28:29 
+
+28:29 entfernt, eine Haarmaske.
+28:32 
+
+28:32 Ähm und noch mal, ich denke die anderen
+28:35 
+
+28:35 Masken hier sind sehr, sehr fein. Aber
+28:37 
+
+28:37 hier z.B. ganz gezielt entschieden, noch
+28:39 
+
+28:39 mal dem Haar noch mal mehr Helligkeit zu
+28:41 
+
+28:41 geben und mehr ähm mehr Kontrast. Wenn
+28:45 
+
+28:45 wir reingucken, was wurde da eingestellt
+28:46 
+
+28:46 für die Haarmaske, einfach nur die
+28:48 
+
+28:48 Belichtung. Hier wurde die wurden die
+28:49 
+
+28:49 Haare einfach noch mal ein bisschen
+28:50 
+
+28:50 heller heller belichtet
+28:53 
+
+28:53 und dann natürlich großen Einfluss auf
+28:55 
+
+28:55 das Bild nimmt auch die Vignette.
+28:58 
+
+28:58 [räuspern]
+28:58 
+
+28:58 Bin ich jetzt ein bisschen stark, die
+28:60 
+
+28:60 Vignette
+29:03 
+
+29:03 das mal als ein Beispiel. Hier ist ein
+29:04 
+
+29:04 schönes Beispiel.
+29:07 
+
+29:07 Bearbeitung bis ganz vielen Fuge.
+29:11 
+
+29:11 Welch ist das hier oder das davor? Das
+29:13 
+
+29:13 davor.
+29:14 
+
+29:14 Bei dem Bild hier sehen wir äh äh schon
+29:17 
+
+29:17 eine ganz interessante Aufnahme, die mit
+29:19 
+
+29:19 Langzeitbelichtung oder kurz also etwas
+29:21 
+
+29:21 lange etwas längere Belichtung
+29:23 
+
+29:23 aufgenommen wurde.
+29:25 
+
+29:25 Dieses Bild wurde in Farbe bearbeitet.
+29:28 
+
+29:28 Also, wenn wir sehen, das Farbprofil ist
+29:30 
+
+29:30 weiterhin Farbe,
+29:33 
+
+29:33 dann wurden äh Helligkeitseinstellungen
+29:36 
+
+29:36 vorgenommen, schwarz. Und in dem Fall
+29:38 
+
+29:38 hat der Fotograf einfach die Sättigung
+29:41 
+
+29:41 auf - 100 gestellt.
+29:45 
+
+29:45 Und das ist auch okay. Wahrscheinlich,
+29:48 
+
+29:48 wenn ich das Bild jetzt exportieren
+29:49 
+
+29:49 würde, also sehr wahrscheinlich, das
+29:51 
+
+29:51 Bild ist weiterhin ein Farbild. Also,
+29:53 
+
+29:53 wenn ich das jetzt exportiere als JPEG
+29:55 
+
+29:55 oder als TIF, dann ist es weiter in RGB
+29:57 
+
+29:57 Bild, aber dem aber einfach alle Pixel
+29:59 
+
+29:59 die gleiche Farbe haben. Aber Sättigung
+30:02 
+
+30:02 - 100% ist auch eine Möglichkeit ein
+30:04 
+
+30:04 schwarz-weiß Bild zu erstellen. Die
+30:06 
+
+30:06 einfachste Möglichkeit ähm äh ist äh
+30:09 
+
+30:09 völlig völlig okay, völlig zulässig und
+30:12 
+
+30:12 in dem Fall dann auch wieder über Masken
+30:15 
+
+30:15 den Fokus wieder erhöht auf einzelne
+30:17 
+
+30:17 Bereiche. in dem Fall eine
+30:18 
+
+30:18 Hintergrundmaske, wenn ich wieder
+30:19 
+
+30:19 umschalte vor der Maske, wahrscheinlich
+30:21 
+
+30:21 diese Maske ist einfach eine
+30:22 
+
+30:22 Hintergrundmaske
+30:24 
+
+30:24 und dann noch mal ein paar Masken, in
+30:26 
+
+30:26 dem noch mal ein bisschen Kontrast
+30:27 
+
+30:27 hinzugefügt wurde ähm für einzelne
+30:30 
+
+30:30 Objekte.
+30:36 
+
+30:36 Hier haben wir [räuspern] ein Beispiel,
+30:39 
+
+30:39 was auch wieder ganz schön zeigt, wie
+30:41 
+
+30:41 die Umwandlung in einfach nur
+30:43 
+
+30:43 schwarz-weiß in dem Fall hat sogar sorry
+30:46 
+
+30:46 hat schon ganz schön funktioniert. Ich
+30:47 
+
+30:47 dachte, das wäre was anderes. Dies in
+30:49 
+
+30:49 dieser Aufnahme hier hat die Umwandlung
+30:50 
+
+30:50 in schwarz-Weiß schon äh finde ich
+30:52 
+
+30:52 einigermaßen guten Kontrast erzeugt.
+30:55 
+
+30:55 Also einfach nur indem man ein
+30:57 
+
+30:57 monochromes Profil angewendet hat. Ähm
+31:01 
+
+31:01 kommt schon was raus. wahrscheinlich äh
+31:02 
+
+31:02 das sieht sogar so aus, als wäre das ein
+31:04 
+
+31:04 Kameraprofil. Also das Bild wurde in Was
+31:07 
+
+31:07 ist das? Es war eine Nikon Z6. Das wurde
+31:10 
+
+31:10 wohl in der Kamera schon als
+31:11 
+
+31:11 schwarz-weiß ähm aufgenommen, denke ich.
+31:14 
+
+31:14 Meistes hier.
+31:16 
+
+31:16 Also dieses Profil wurde von der Kamera
+31:17 
+
+31:17 quasi schon äh schon angewendet. ein
+31:19 
+
+31:19 Kameraprofil und dann über einfach nur
+31:22 
+
+31:22 über Lichteinstellungen
+31:24 
+
+31:24 den Kontrast erhöht,
+31:27 
+
+31:27 ganz normale Einstellungen und in dem
+31:29 
+
+31:29 Fall
+31:31 
+
+31:31 dann am Schluss noch mal eine leichte
+31:36 
+
+31:36 Erhöhung des Lichts im oberen rechten
+31:40 
+
+31:40 Eck mit einer radialen Maske, die auch
+31:43 
+
+31:43 einfach nur Belichtung + 30% + 0,3
+31:48 
+
+31:48 Architektur Beispiel,
+31:51 
+
+31:51 dass [räuspern] man hier schön sieht,
+31:53 
+
+31:53 dass die Aufnahme vorher
+31:56 
+
+31:56 auch schon relativ monochrom
+31:59 
+
+31:59 herkommt
+32:02 
+
+32:02 und dann beim Konvertieren in
+32:04 
+
+32:04 schwarz-weiß auch nicht viel verliert,
+32:06 
+
+32:06 er eher gewinnt, aber dann auch noch ähm
+32:09 
+
+32:09 relativ flach ist und durch in dem Fall
+32:12 
+
+32:12 ähm Kontrasterhöhung
+32:14 
+
+32:14 hier äh Kontrast lichter runter, tiefen
+32:16 
+
+32:16 hoch, äh weiß hoch und schwarz runter
+32:19 
+
+32:19 durch Kontrasterhöhung. Also wir gehen
+32:20 
+
+32:20 wieder zurück auf den Standard
+32:22 
+
+32:22 Schwarz-Weißprofil. Das ist ein bisschen
+32:23 
+
+32:23 flach, ein bisschen wenig wenig starker
+32:25 
+
+32:25 Kontrast und dann einfach nur durch
+32:26 
+
+32:26 Kontrasterhöhung.
+32:30 
+
+32:30 Wahrscheinlich hier steht witzigerweise
+32:32 
+
+32:32 Dynamik + 14 und Sättigung -3. Da würde
+32:35 
+
+32:35 ich denken, dass wahrscheinlich der
+32:36 
+
+32:36 Nutzer ähm irgendein Preset angewendet
+32:38 
+
+32:38 hat, ähm das äh diese Werte da gesetzt
+32:41 
+
+32:41 hat.
+32:42 
+
+32:42 in dem Fall auch noch mal das entfernen
+32:44 
+
+32:44 Tool und dann ganz klassisch ähm wieder
+32:48 
+
+32:48 mit Masken das Licht äh gesteuert. Also
+32:50 
+
+32:50 hier äh sehen wir eine Maske, die dazu
+32:53 
+
+32:53 kommt, die Teile von der Architektur
+32:55 
+
+32:55 abdunkelt, sodass unser Fokus mehr auf
+32:58 
+
+32:58 diese
+32:59 
+
+32:59 äh Form und diese Form hier unten
+33:01 
+
+33:01 gelenkt wird, ne? Wir sehen hier eine
+33:03 
+
+33:03 Maske. Das sieht aus wie eine
+33:05 
+
+33:05 Objektmaske. Also, ich würde jetzt, ich
+33:06 
+
+33:06 kann jetzt nicht sagen, wie die erstellt
+33:08 
+
+33:08 wurde, aber wir sehen, dass die ähm es
+33:11 
+
+33:11 kann auch sein, dass der dass er die
+33:12 
+
+33:12 gemalt hat, diese Maske. Und äh diesen
+33:15 
+
+33:15 Bereich ähm
+33:19 
+
+33:19 hier steht, dass die Zahlen, die müssten
+33:22 
+
+33:22 das alles erhöht, ja, die haben den
+33:23 
+
+33:23 Kontrast erhöht. Ah ja, Dunst entfernen.
+33:25 
+
+33:25 Genau. Also durch Dunst entfernen ähm
+33:28 
+
+33:28 wurde der Teil dunkler,
+33:31 
+
+33:31 weil Dunstentfern äh vor allem auch nur
+33:33 
+
+33:33 in den Helligkeiten arbeitet, also nur
+33:35 
+
+33:35 im im Schwarz-Weißbereich.
+33:43 
+
+33:43 [räuspern][husten]
+33:44 
+
+33:44 Hier ist ein Beispiel, was ich ganz
+33:46 
+
+33:46 interessant finde, weil wenn wir uns das
+33:48 
+
+33:48 ganze original anschauen oder was? Ich
+33:50 
+
+33:50 gehe mal so
+33:53 
+
+33:53 genau bin ich hier auf
+33:56 
+
+33:56 so das war das war die Farbumwandlung
+33:58 
+
+33:58 die schwarz sorry die schwarz-weiß
+33:59 
+
+33:59 Umwandlung einfach wieder mit einer
+34:01 
+
+34:01 Standard schwarz-weiß Umwandlung aber
+34:04 
+
+34:04 vorher die Originalaufnahme sieht so
+34:07 
+
+34:07 aus.
+34:09 
+
+34:09 Hier auch finde ich eine interessante
+34:11 
+
+34:11 Entscheidung, die der Fotograf getroffen
+34:12 
+
+34:12 hat, die Reduktion die der Farben und
+34:15 
+
+34:15 die Reduktion des Inhalts auf vielleicht
+34:19 
+
+34:19 das Wesentliche oder auf das
+34:20 
+
+34:20 Interessante und hat eine sehr starke
+34:22 
+
+34:22 Komposition erzeugt durch das
+34:24 
+
+34:24 Zuschneiden und dann äh ja später auch
+34:27 
+
+34:27 über das Entfernen von den Objekten und
+34:30 
+
+34:30 dann wieder äh mit Masken, die wir
+34:33 
+
+34:33 allerdings nicht sehen, weil die
+34:34 
+
+34:34 wahrscheinlich woanders außerhalb von
+34:36 
+
+34:36 dem Bildbereich sind.
+34:39 
+
+34:39 Ähm, [räuspern]
+34:42 
+
+34:42 oh, ich dachte,
+34:45 
+
+34:45 okay. Okay, dann sprechen wir noch über
+34:52 
+
+34:52 dieses Bild hier, das jetzt nicht ganz
+34:53 
+
+34:53 schwarz-weiß, sondern eher ähm was ich
+34:55 
+
+34:55 da vor allem zeigen möchte, ist die äh
+34:57 
+
+34:57 die Möglichkeit, das Licht zu steuern
+34:60 
+
+34:60 mit Masken. Also, das ist jetzt keine
+35:01 
+
+35:01 schwarz-weiß Fotografie, aber das kann
+35:03 
+
+35:03 man auch mit schwarz-weiß machen. Ähm,
+35:05 
+
+35:05 wenn wir mal schauen, wie die
+35:06 
+
+35:06 Originalaufnahme aussieht, so wurde vor
+35:10 
+
+35:10 allem alleine durch Masken. Also, wenn
+35:12 
+
+35:12 wir hier hingehen, das ist die
+35:14 
+
+35:14 äh wir sehen die Belichtung wurde
+35:16 
+
+35:16 komplett runtergezogen. -5. Hei, das
+35:19 
+
+35:19 Bild wurde eigentlich komplett schwarz
+35:20 
+
+35:20 gemacht und dann noch mal mit ähm dem
+35:24 
+
+35:24 Fahrbischer auch noch mal auf schwarz
+35:25 
+
+35:25 gestellt. Wenn wir jetzt einfach nur
+35:28 
+
+35:28 dann schauen, wurde eine Maske erstellt
+35:30 
+
+35:30 für den Hintergrund hinter der Person.
+35:32 
+
+35:32 Das ist wahrscheinlich eine ähm
+35:36 
+
+35:36 eine radiale Maske mit einem
+35:38 
+
+35:38 Subtrahieren vom Subjekt, also vom
+35:39 
+
+35:39 Motiv. Und dann kann man diese ähm
+35:43 
+
+35:43 diesen äh diese Form erzeugen und dann
+35:46 
+
+35:46 wurde die Belichtung wieder hochgezogen.
+35:48 
+
+35:48 Was vorher
+35:50 
+
+35:50 5 war, ist jetzt + 4 hier + 10. Also
+35:54 
+
+35:54 einfach alles alles hochgezogen in dem
+35:55 
+
+35:55 Bereich für diese Maske. Und wenn wir
+35:58 
+
+35:58 weiterschauen, dann gibt's noch eine
+36:01 
+
+36:01 zweite Maske. Genau
+36:04 
+
+36:04 da. Wir sehen hier kein Vorschaubild,
+36:06 
+
+36:06 aber in dieser Maske wurde dann einfach
+36:07 
+
+36:07 nur noch mal das Licht wiederhergestellt
+36:09 
+
+36:09 für diesen Bereich und dann noch mal
+36:12 
+
+36:12 eine Maske, von der wir nicht sehen, was
+36:13 
+
+36:13 sie macht. Also was wir hier sehen ist,
+36:15 
+
+36:15 dass wir die Möglichkeit haben, das gilt
+36:17 
+
+36:17 für Schwarz-Weiß noch viel mehr, mit
+36:19 
+
+36:19 Masken mit Maskieren, dem Maskieren Tool
+36:22 
+
+36:22 ganz stark das Licht zu steuern, das
+36:25 
+
+36:25 Licht zu beeinflussen und das gilt
+36:27 
+
+36:27 natürlich bei der Schwarzweißfotografie
+36:29 
+
+36:29 noch mehr, weil wir dann nur mit Licht
+36:30 
+
+36:30 arbeiten, nur mit Helligkeiten arbeiten.
+36:36 
+
+36:36 Also bin ich eine ganz beeindruckende
+36:37 
+
+36:37 hier gab's noch eine andere möglich eine
+36:38 
+
+36:38 andere Variante von einem anderen User
+36:40 
+
+36:40 der dann so eine der dann die äh das ein
+36:43 
+
+36:43 bisschen weicher gemacht hat.
+36:47 
+
+36:47 Stimmt dann die bei Was? Stimmt dann die
+36:50 
+
+36:50 Reihenfolge im
+36:54 
+
+36:54 Was heißt?
+36:55 
+
+36:55 Kann normalerweise runter und z unten
+36:58 
+
+36:58 sitze oder du kannst die die Variationen
+37:01 
+
+37:01 machen in in die Maske wo oder
+37:07 
+
+37:07 auch no z.b. Maske separat. Ja,
+37:18 
+
+37:18 verschieben.
+37:21 
+
+37:21 Ich weiß nicht, was was meinst du mit
+37:22 
+
+37:22 verschieben mit die Reihenfolge ändern?
+37:24 
+
+37:24 Meinst du die Reihenfolge? Die
+37:26 
+
+37:26 Reihenfolge von Masken spielt keine
+37:28 
+
+37:28 Rolle.
+37:28 
+
+37:28 Ja, aber stimmt die denn Ding weiß du
+37:32 
+
+37:32 so hier. Ja, ich denke so wie sie hier
+37:33 
+
+37:33 angezeigt wie sie hier angezeigt werden,
+37:35 
+
+37:35 so hat der hat der Nutzer sie erstellt.
+37:37 
+
+37:37 Ja, die Reihe voll so.
+37:39 
+
+37:39 Ja. wie der Nutzer
+37:42 
+
+37:42 wie der Nutzer die die Reihenfolge
+37:44 
+
+37:44 gemacht hat.
+37:50 
+
+37:50 hier auch eine Aufnahme, die warum auch
+37:52 
+
+37:52 immer äh sehr extrem unterbelichtet war
+37:55 
+
+37:55 und ähm weil es ein in RAW war, ne,
+37:58 
+
+37:58 können wir da schnell und viel
+37:60 
+
+37:60 Informationen aus so einem RAW auch
+38:01 
+
+38:01 rausholen.
+38:03 
+
+38:03 Also jeder vor der Unterschied vor allem
+38:04 
+
+38:04 zwischen dem der ursprünglichen
+38:06 
+
+38:06 Belichtung und äh den Details. Also das
+38:10 
+
+38:10 Foto hat wahrscheinlich hätte man die
+38:12 
+
+38:12 den Hintergrund belichtet, wä es
+38:13 
+
+38:13 wahrscheinlich extrem verrauscht oder
+38:16 
+
+38:16 unklar geworden. Aber durch den Fokus
+38:18 
+
+38:18 auf das Objekt hier, durch die
+38:20 
+
+38:20 Bildbearbeitung, durch die Masken, ähm
+38:23 
+
+38:23 entsteht ein ein Bild, das aussieht wie
+38:26 
+
+38:26 eine Studioaufnahme, obwohl das eine,
+38:29 
+
+38:29 wir sehen hier nur sehr magere dunkle
+38:32 
+
+38:32 Außenaufnahme war. Wir sehen also hier,
+38:34 
+
+38:34 also hier so könnte man das Bild auch
+38:37 
+
+38:37 bearbeiten, ne? Das wäre die
+38:38 
+
+38:38 Bearbeitung, würde man jetzt einfach nur
+38:39 
+
+38:39 die Lichter wiederherstellen,
+38:41 
+
+38:41 aber aus irgendeinem sehr cleveren Grund
+38:44 
+
+38:44 hat der Fotograf vorher, ups, aus diesem
+38:46 
+
+38:46 Bild was ganz anderes rausholen können.
+38:51 
+
+38:51 [räuspern]
+38:52 
+
+38:52 Ich glaube, in diesem Beispiel sehen wir
+38:54 
+
+38:54 noch mal ein bisschen Light Painting.
+38:56 
+
+38:56 Guck mal eben in die Masken. Ja, genau.
+38:58 
+
+38:58 Also, wir gucken kurz auf die
+38:59 
+
+38:59 Originalaufnahme, ne? Klassische
+39:02 
+
+39:02 klassische Aufnahme. In dem Fall sogar
+39:04 
+
+39:04 eine Handyaahme von Pixel 7. ähm das
+39:07 
+
+39:07 einfach in schwarz-Wiß umgewandelt wurde
+39:09 
+
+39:09 mit dem Standard ähm schwarz-Weiß Profil
+39:11 
+
+39:11 fürs Google Pixel und dann am Kontrast
+39:14 
+
+39:14 äh gebastelt wurde. Das Spannende Funk
+39:18 
+
+39:18 passiert dann aber, wenn wir runtergehen
+39:20 
+
+39:20 auf hier Struktur und Klarheit. Wenn wir
+39:23 
+
+39:23 mal schauen, also das sind alle
+39:24 
+
+39:24 Einstellungen vor Struktur und Klarheit.
+39:28 
+
+39:28 Das sind ja zwei oder Dunst entfernen
+39:30 
+
+39:30 auch noch diese drei Regler, die sind ja
+39:32 
+
+39:32 in Lightroom Classic finden wir die ja
+39:34 
+
+39:34 in dem ersten Reiter
+39:38 
+
+39:38 hier unten unter Präsenz
+39:41 
+
+39:41 Struktur, Klarheit, Dunst entfernen und
+39:43 
+
+39:43 vor allem Struktur und Klarheit. Also
+39:45 
+
+39:45 ich gehe noch mal zurück. Vor Struktur
+39:46 
+
+39:46 und Klarheit, nach Struktur und
+39:48 
+
+39:48 Klarheit.
+39:50 
+
+39:50 Das ist die einzige Veränderung, die
+39:52 
+
+39:52 einzige die einzigen ähm Änderungen, die
+39:54 
+
+39:54 hier zwischen passiert sind. Das
+39:56 
+
+39:56 Interessante
+39:58 
+
+39:58 ist, gerade in schwarz-Weiß
+40:01 
+
+40:01 nehmen wir Kontraste stärker wahr, weil
+40:04 
+
+40:04 sie se geht ja nur um Helligkeiten, nur
+40:06 
+
+40:06 um Helligkeitswerte und gerade Struktur
+40:08 
+
+40:08 und Klarheit arbeiten nur in
+40:10 
+
+40:10 Kontrastbereichen, also nur in den
+40:12 
+
+40:12 Unterschieden zwischen hellerem und
+40:14 
+
+40:14 dunklerem Grau. Und das fällt bei
+40:16 
+
+40:16 Farbfotografie nicht so stark auf. Und
+40:18 
+
+40:18 bei schwarz-Wiß Bildbearbeitung sind
+40:21 
+
+40:21 Struktur und Klarheit zwei sehr starke
+40:25 
+
+40:25 äh also haben sehr starken Einfluss auf
+40:27 
+
+40:27 die Qualität und auf den ähm auf das
+40:30 
+
+40:30 Bild. Bitte, das war alles dazu sagler
+40:37 
+
+40:37 ein großes Risikohalt,
+40:40 
+
+40:40 aber auch dann, wenn sie noch mit
+40:42 
+
+40:42 gekoppelt werden, dann schnell bei den
+40:46 
+
+40:46 weißen Sachen
+40:50 
+
+40:50 schätzen
+40:53 
+
+40:53 und das ist
+40:57 
+
+40:57 wir sehen es hier, ne?
+40:59 
+
+40:59 Den meinst du hier, den Saum? Genau.
+41:02 
+
+41:02 Arbeitswierd
+41:05 
+
+41:05 das alles darf nicht über.
+41:09 
+
+41:09 Ja,
+41:14 
+
+41:14 also wir sehen auch, ich glaube, er hat
+41:15 
+
+41:15 nicht auch äh
+41:20 
+
+41:20 nicht.
+41:25 
+
+41:25 Nee. Okay.
+41:33 
+
+41:33 Ja, also das, also das stimmt natürlich,
+41:34 
+
+41:34 das stimmt für alle ähm für alle
+41:36 
+
+41:36 Features, die an Kontrast, also an
+41:39 
+
+41:39 Linien arbeiten, verschärfen ja auch
+41:41 
+
+41:41 ähm, dass wenn äh also, dass man das,
+41:44 
+
+41:44 dass man das auch so, also das oder
+41:46 
+
+41:46 sagen wir mal so, das funktioniert nur,
+41:48 
+
+41:48 weil eben Lightroom den Kontrast an
+41:50 
+
+41:50 diesen Kanten erhöht und den Kontrast
+41:52 
+
+41:52 erhöht an, also Schärfung auch das
+41:53 
+
+41:53 gleiche funktioniert nur, weil an
+41:57 
+
+41:57 Stellen in den Kontrast ist zwischen
+41:59 
+
+41:59 zwei hellen und dunklen Pixeln wird der
+42:01 
+
+42:01 Kontrast erhöht Und das führt dann
+42:03 
+
+42:03 schnell auch zu diesen Säumen. Ähm, aber
+42:06 
+
+42:06 nur so entsteht ja auch visuell, wenn
+42:08 
+
+42:08 wir weiter weggucken, die Abgrenzung.
+42:11 
+
+42:11 Und wenn man aber dann reinguckt, sieht
+42:12 
+
+42:12 man dann auch schnell die äh, wenn es zu
+42:15 
+
+42:15 stark ist. Aber im Prinzip arbeiten
+42:17 
+
+42:17 diese Regler die ganze Zeit. Also das
+42:19 
+
+42:19 ist der der diese Regler arbeiten nur in
+42:21 
+
+42:21 diesen Bereichen. Deswegen selbst selbst
+42:23 
+
+42:23 eine kleine Reglereinstellung kreiert
+42:25 
+
+42:25 diese Säume, nur die sieht man dann äh
+42:27 
+
+42:27 äh nicht nicht immer halt
+42:31 
+
+42:31 so aus und kann
+42:34 
+
+42:34 die verschließen.
+42:35 
+
+42:35 Ganz sicher.
+42:38 
+
+42:38 Ich finde, da kommt aber auch ganz oft
+42:40 
+
+42:40 die ähm spielt ja auch die Auflösung
+42:43 
+
+42:43 eine Rolle, also die Auflösung des
+42:44 
+
+42:44 Bildes in der Quelle. Also, wie viele
+42:46 
+
+42:46 Pixel hat jetzt Lightroom, mit denen er
+42:48 
+
+42:48 arbeiten kann, wie viele Pixel hat diese
+42:50 
+
+42:50 Konturkante und auch wie wie groß ich
+42:52 
+
+42:52 das Bild ausgeben möchte. Also, wenn ich
+42:54 
+
+42:54 das Bild jetzt auf Instagram poste, dann
+42:57 
+
+42:57 ne ist das hat es diese Größe und wenn
+42:59 
+
+42:59 ich es natürlich drucke, dann kann
+43:01 
+
+43:01 jemand mit der Nase ins Bild laufen und
+43:03 
+
+43:03 sieht dann die sieht dann die Säume. Das
+43:06 
+
+43:06 gilt ja beim Schärfen auch. ist ja auch
+43:08 
+
+43:08 äh wichtig, sich zu überlegen, wo das
+43:09 
+
+43:09 Bild äh wie das Bild dann rauskommt.
+43:13 
+
+43:13 Schauen wir uns noch kurz die Masken an,
+43:14 
+
+43:14 weil das ich wollte jetzt, also ich habe
+43:15 
+
+43:15 jetzt gesprochen über die Struktur und
+43:17 
+
+43:17 Klarheitregler, die ähm starken Einfluss
+43:19 
+
+43:19 haben auf diesen Mikrokontrast,
+43:21 
+
+43:21 also diesen Kontrast zwischen
+43:24 
+
+43:24 den Kanten, anders als der globale
+43:26 
+
+43:26 Kontrast.
+43:28 
+
+43:28 Und dann gibt's noch die Masken. Und das
+43:31 
+
+43:31 finde ich eine ganz äh ganz schöne
+43:34 
+
+43:34 Technik. Das seht ihr auch immer wieder
+43:35 
+
+43:35 in irgendwelchen Tutorials mit Light
+43:36 
+
+43:36 Painting oder Light Forming, dass man
+43:40 
+
+43:40 eben durch Masken, wenn jetzt hier mal
+43:42 
+
+43:42 so durchklicken, die verschiedenen
+43:43 
+
+43:43 Masken, seht ihr, wie da so
+43:45 
+
+43:45 Helligkeitsbereiche an und ausgehen, ne?
+43:48 
+
+43:48 So kann ich dann z.B. wie die Sonne hier
+43:49 
+
+43:49 hinten auf diesen Berghang fällt, dann
+43:52 
+
+43:52 hat der Fotograf hier eine Maske
+43:54 
+
+43:54 erstellt und den Bereich abgedunkelt,
+43:57 
+
+43:57 sodass wir vielleicht ein bisschen mehr
+43:59 
+
+43:59 auf diese vordere Kante gucken, also
+44:00 
+
+44:00 dass der Unterschied zwischen der Tiefe,
+44:04 
+
+44:04 also dem Vordergrund und dem Hintergrund
+44:05 
+
+44:05 des Bildes erhöht wird.
+44:10 
+
+44:10 Ja, genau. Also wahrscheinlich diese
+44:13 
+
+44:13 Maske, also ich ich sehe leider Ah, doch
+44:15 
+
+44:15 her,
+44:19 
+
+44:19 diese Maske sieht aus wie gepinselt.
+44:21 
+
+44:21 Seht ihr diese rote diese Maske? Diese
+44:23 
+
+44:23 Maske ist auch gepinselt.
+44:26 
+
+44:26 Also, da hat jemand
+44:28 
+
+44:28 Diese Maske hier ist auch gepinselt. Da
+44:30 
+
+44:30 macht er noch mal heller. Also, wir
+44:31 
+
+44:31 sehen quasi zwischen dieser Einstellung
+44:34 
+
+44:34 und dieser Einstellung hat der Fotograf
+44:37 
+
+44:37 hier ein bisschen reingepinselt und noch
+44:38 
+
+44:38 mal ein bisschen heller gemacht. Und
+44:40 
+
+44:40 dann noch mal zwei Masken hier. Diese
+44:43 
+
+44:43 Maske
+44:44 
+
+44:44 dunkelt ab noch mal. Ich denke, also der
+44:46 
+
+44:46 Fotograf wollte vor allem den vorderen
+44:48 
+
+44:48 Bereich ein bisschen rausarbeiten. Das
+44:50 
+
+44:50 ist natürlich ein bisschen schwierig.
+44:51 
+
+44:51 Man hätte vielleicht noch ein bisschen
+44:52 
+
+44:52 mehr dran arbeiten können, um diese
+44:53 
+
+44:53 Kante hier zu erhöhen. Aber wenn ich
+44:55 
+
+44:55 noch mal den Vergleich mache zwischen
+44:58 
+
+44:58 allen Masken, also Entschuldigung. Ich
+45:01 
+
+45:01 stell mal das Bild ein, so dass wir es
+45:04 
+
+45:04 Okay, dass wir es
+45:07 
+
+45:07 ja mach noch mal aufuch
+45:10 
+
+45:10 die Space Symbol und die
+45:13 
+
+45:13 Ja, das ist ein bisschen nervig. Ähm
+45:15 
+
+45:15 gehört so
+45:16 
+
+45:16 ja das, also das ist äh Wo warst du denn
+45:18 
+
+45:18 jetzt?
+45:22 
+
+45:22 War doch hier drin, oder?
+45:24 
+
+45:24 Kann ich mein B richtig hin?
+45:26 
+
+45:26 Ah, da ist es. Sorry. Genau. Also
+45:28 
+
+45:28 standardmäßig in diesem Tool, also in
+45:30 
+
+45:30 dieser Community, wenn ich einfach die
+45:32 
+
+45:32 Leertaste drücke, dann spielt auch, ich
+45:34 
+
+45:34 mache jetzt hier gar nichts, dann spielt
+45:35 
+
+45:35 ihr einfach
+45:36 
+
+45:36 durch Schritt für Schritt. Und ich mache
+45:39 
+
+45:39 jetzt immer, ich drücke jetzt immer die
+45:40 
+
+45:40 Leertaste, um das Bild zu bewegen und
+45:42 
+
+45:42 dabei mache ich immer Pause und
+45:44 
+
+45:44 abspielen. Deswegen äh hat ist jetzt
+45:46 
+
+45:46 immer dieses Icon da hochgekommen.
+45:48 
+
+45:48 Darf ich zur Community noch was fragen?
+45:50 
+
+45:50 Bitte. Äh, also wenn man jetzt Leitro
+45:53 
+
+45:53 Classic benutzt, so wie wahrscheinlich
+45:55 
+
+45:55 die meisten von uns, äh nutzt man das
+45:58 
+
+45:58 normale Nonclassic eigentlich so wie ich
+46:01 
+
+46:01 gar nicht. Was passiert mit einem Bild,
+46:03 
+
+46:03 wenn ich jetzt das
+46:04 
+
+46:04 in Anführungszeichen normale Lightroom
+46:07 
+
+46:07 verwende? Äh, wenn ich dann in Lightroom
+46:10 
+
+46:10 Classic wieder öffne, da sind ja die
+46:12 
+
+46:12 ganzen Änderungen dann im Katalog drin
+46:15 
+
+46:15 und es wird ja nicht irgendwie
+46:16 
+
+46:16 übertragen. Muss ich das irgendwie
+46:17 
+
+46:17 exportieren dann? Also, ich kann in die
+46:20 
+
+46:20 Community nur was veröffentlichen von
+46:23 
+
+46:23 dem
+46:25 
+
+46:25 nicht Classic Lightroom. Ja,
+46:27 
+
+46:27 deswegen ich muss mein Bild erstmal in
+46:29 
+
+46:29 das nicht Classic Lightroom bringen
+46:33 
+
+46:33 und dann kann ich es von dort
+46:34 
+
+46:34 veröffentlichen.
+46:35 
+
+46:35 Okay.
+46:35 
+
+46:35 Und wenn ich dann veröffentlicht habe,
+46:36 
+
+46:36 ist es getrennt. Also dann, wenn ich es
+46:38 
+
+46:38 dann weiterbearbeite, wird die
+46:39 
+
+46:39 Veröffentlichung nicht verändert. Das
+46:40 
+
+46:40 bleibt dann veröffentlicht
+46:42 
+
+46:42 und
+46:44 
+
+46:44 es gibt verschiedene Möglichkeiten,
+46:45 
+
+46:45 deine Bilder aus Lightroom Classic in
+46:47 
+
+46:47 Lightroom zu kriegen
+46:49 
+
+46:49 und wieder zurück
+46:50 
+
+46:50 und wieder wieder zurück auch ist dann
+46:52 
+
+46:52 über Sync. Also ich habe z.B. alle meine
+46:54 
+
+46:54 Alben, also alle meine Bilder sind
+46:56 
+
+46:56 gesynchronisiert zwischen dem nicht
+46:59 
+
+46:59 Classic und dem Classic. Ich kann also
+47:01 
+
+47:01 beide beide verwenden,
+47:02 
+
+47:02 okay?
+47:03 
+
+47:03 Weil ich ähm Syn, also ich
+47:05 
+
+47:05 synchronisiere meinen Katalog und damit
+47:07 
+
+47:07 taucht er auch im nicht Classic auf.
+47:09 
+
+47:09 Okay. Okay.
+47:11 
+
+47:11 Das ein Abend für sich. Ich dachte, wir
+47:12 
+
+47:12 hätten mal hatten mal drüber gesprochen,
+47:14 
+
+47:14 dachte ich vielleicht mal ähm wir über
+47:16 
+
+47:16 Lum Classic gesprochen haben, aber ich
+47:18 
+
+47:18 habe alle meine Bilder synchronisiert,
+47:19 
+
+47:19 sodass sie auch im
+47:22 
+
+47:22 nicht Classic auftauchen, was wir hier
+47:24 
+
+47:24 sehen.
+47:26 
+
+47:26 Frage, du hast gesagt, jeder kann, der
+47:28 
+
+47:28 da in dem Community drin ist, die Bilder
+47:30 
+
+47:30 manipulieren. Würde das dann auch
+47:32 
+
+47:32 wiederum zurück.
+47:34 
+
+47:34 Und man kann die nur manipulieren, wenn
+47:36 
+
+47:36 ich, also wenn ich jetzt ein Bild
+47:37 
+
+47:37 veröffentliche,
+47:38 
+
+47:38 kann ich sagen, ob ich erlauben möchte,
+47:40 
+
+47:40 dass jemand, dass das geremixt werden
+47:42 
+
+47:42 darf. Also, ich habe
+47:45 
+
+47:45 ich habe sage ich möchte ich das Bild
+47:47 
+
+47:47 einfach nur veröffentlichen und die
+47:48 
+
+47:48 Bearbeitungsschritte zeigen oder möchte
+47:49 
+
+47:49 ich auch erlauben, dass Leute das ähm
+47:51 
+
+47:51 weiterbearbeiten. Da habe ich, das darf
+47:53 
+
+47:53 ich entscheiden und die alles was in der
+47:56 
+
+47:56 Community passiert, geht nicht zurück in
+47:58 
+
+47:58 meinen Katalog. Das bleibt getrennt.
+48:00 
+
+48:00 Also, ich kann das Bild sogar aus meinem
+48:01 
+
+48:01 Katalog wieder löschen, wenn ich möchte.
+48:04 
+
+48:04 ähm wenn es sein muss,
+48:07 
+
+48:07 aber also wie wir sehen, es gibt einfach
+48:09 
+
+48:09 ganz viele ähm schöne Beispiele und
+48:12 
+
+48:12 Methoden äh wie wir
+48:15 
+
+48:15 Schwarz-Weißbearbeitung, also gerade in
+48:16 
+
+48:16 der Community, wenn ihr einfach nur nach
+48:18 
+
+48:18 Schwarz-Weiß sucht, ähm find es gibt
+48:20 
+
+48:20 sogar eine Kategorie, findet ihr auf
+48:22 
+
+48:22 jeden Fall viele
+48:24 
+
+48:24 ähm viele viele viele Beispiele.
+48:27 
+
+48:27 Ähm, hier vielleicht mal ein Beispiel,
+48:30 
+
+48:30 das nicht mit Masken funktioniert,
+48:32 
+
+48:32 sondern nur mit dem äh Farbmischer. Also
+48:35 
+
+48:35 hier haben wir das Bild so, also das
+48:37 
+
+48:37 hier ist die Originalaufnahme,
+48:39 
+
+48:39 relativ unspektakulär, flach, ganz
+48:43 
+
+48:43 normale Aufnahme mit Nikon deiner Nikon
+48:47 
+
+48:47 D500
+48:48 
+
+48:48 und das wurde einfach nur in
+48:50 
+
+48:50 schwarz-weiß konvertiert mit dem Adobe
+48:52 
+
+48:52 Monochrom
+48:53 
+
+48:53 Profil. Das ist das Standardprofil.
+48:55 
+
+48:55 Sehen wir gleich, wenn wir die
+48:56 
+
+48:56 Bearbeitung machen. Das ist immer das
+48:58 
+
+48:58 Standardprofil. Wenn ihr einfach nur den
+48:59 
+
+48:59 schwarz-Weiß Knopf andrückt, dann wird
+49:00 
+
+49:00 das Monochrompfil ähm ausgewählt.
+49:04 
+
+49:04 Ist einfach nur damit bearbeitet worden.
+49:06 
+
+49:06 Und dann wurde der Farbkontrast, also
+49:08 
+
+49:08 die Farb
+49:10 
+
+49:10 ähm äh Gestaltung über den Farbmischer
+49:14 
+
+49:14 gemacht. Wenn ich jetzt einfach mal hier
+49:15 
+
+49:15 unten hinklicke, jetzt sehen wir alle
+49:16 
+
+49:16 alle
+49:18 
+
+49:18 Farbeinstellungen. Das Bild war ja vor
+49:20 
+
+49:20 allem grüntönig, deswegen wird
+49:21 
+
+49:21 wahrscheinlich rot, orange, gelb keinen
+49:23 
+
+49:23 großen Einfluss nehmen. Aber der die
+49:26 
+
+49:26 Grüntöne wurden hier mit -67
+49:30 
+
+49:30 verdunkelt. Dadurch bleiben diese
+49:32 
+
+49:32 Weißtöne, diese hellen Töne hier stehen
+49:35 
+
+49:35 und äh blau und lila haben auch keinen
+49:38 
+
+49:38 Einfluss. Und dann noch mal äh das ist
+49:41 
+
+49:41 das Bild bevor Struktur und Klarheit und
+49:44 
+
+49:44 Dunst und das ist das Bild mit Struktur
+49:46 
+
+49:46 und Klarheit. Das ein bisschen subtiler
+49:48 
+
+49:48 als das vorher. Man sieht fast keinen
+49:51 
+
+49:51 Unterschied. Es wird ein bisschen
+49:52 
+
+49:52 schärfer. Und dann noch mal äh eine
+49:55 
+
+49:55 Vignette. Also diese letzte äh
+49:58 
+
+49:58 Lichtgebung oder Lichtformung auf den
+50:00 
+
+50:00 auf das Zentrum hin, dass hier der
+50:03 
+
+50:03 hellere Bereich ist, wurde einfach mit
+50:04 
+
+50:04 einer Vignette gelöst. Also hier
+50:06 
+
+50:06 Vignette vorher, Entschuldigung,
+50:08 
+
+50:08 Vignette vorher
+50:10 
+
+50:10 und Vennette nachher.
+50:18 
+
+50:18 Alright,
+50:20 
+
+50:20 also da könnt ihr euch gerne auch äh
+50:21 
+
+50:21 austoben. Würde mich natürlich freuen,
+50:23 
+
+50:23 wenn ihr auch, wenn ihr mal, wenn ihr da
+50:25 
+
+50:25 Spaß findet und auch Sachen
+50:26 
+
+50:26 veröffentlichen wollt. Ähm, da gibt's
+50:29 
+
+50:29 ganz ganz tolle ganz ganz tolle
+50:32 
+
+50:32 Inspirationen und äh Sachen, die man
+50:34 
+
+50:34 lernen kann. Ich finde es auch vor allem
+50:35 
+
+50:35 interessant zu sehen, wie die
+50:37 
+
+50:37 unbeschnittenen Originalbilder aussehen.
+50:39 
+
+50:39 Also, wenn man dann mal sieht, ähm wie
+50:41 
+
+50:41 der Fotograf wirklich die Aufnahme
+50:42 
+
+50:42 gesehen hat, ne? Wenn hier so ein Bild,
+50:44 
+
+50:44 das ist sogar im iPhone 13 aufgenommen,
+50:47 
+
+50:47 das hat überhaupt keine Schärfe. Das ist
+50:49 
+
+50:49 alles kompletter ähm so ganz äh
+50:53 
+
+50:53 verwaschen hier, ne? Das ist keine keine
+50:55 
+
+50:55 keine hochwertige Aufnahme, aber durch
+50:58 
+
+50:58 zuschneiden
+51:01 
+
+51:01 in schwarz-weiß konvertieren und dann
+51:02 
+
+51:02 Kontrast erhöhen.
+51:04 
+
+51:04 Bis hierhin sind wir schon mal hier und
+51:05 
+
+51:05 dann noch mal ein paar Masken unten das
+51:07 
+
+51:07 Licht abdunkeln, oben das in der Mitte
+51:11 
+
+51:11 abdun in der Mitte aufhellen und oben
+51:12 
+
+51:12 noch mal abdunkeln.
+51:15 
+
+51:15 Haben wir aus dem relativ langweiligen
+51:17 
+
+51:17 iPhone Bild eine ziemlich interessante
+51:22 
+
+51:22 Strukturaufnahme gemacht.
+51:32 
+
+51:32 Alright. Ähm, ich hatte noch ein
+51:35 
+
+51:35 Beispiel. Ich wollte noch ansprechen äh
+51:37 
+
+51:37 Monochrom ähm gucken, ob ich das schnell
+51:40 
+
+51:40 finde.
+51:41 
+
+51:41 Wo finde ich das dann? Wenn ich jetzt
+51:43 
+
+51:43 war, glaube ich, in der Schweiz-Weiß
+51:44 
+
+51:44 Kategorie. Also, ich gehe noch mal in
+51:46 
+
+51:46 die Community und da gibt es eine
+51:50 
+
+51:50 Hier unten gibt's glaube ich Themen. Ja,
+51:52 
+
+51:52 genau. Hier unten gibt's Themen und ein
+51:53 
+
+51:53 davon ist
+51:57 
+
+51:57 Ah, dachte eins von wäre schwarz-weiß.
+52:01 
+
+52:01 Ich kann hier auch suchen nach
+52:03 
+
+52:03 Begriffen.
+52:05 
+
+52:05 Ja, hier Kategorien schwarz-weiß. Da
+52:07 
+
+52:07 hatte ich ein Bild gesehen, ähm, also
+52:10 
+
+52:10 weil schwarz-Weiß, jetzt haben wir immer
+52:11 
+
+52:11 über schwarz und Weiß gesprochen, jetzt
+52:14 
+
+52:14 finde ich es auf die schnelle nicht,
+52:17 
+
+52:17 aber ich habe schon eins gesehen, dass
+52:19 
+
+52:19 die gleiche Qualität hatte. Also
+52:21 
+
+52:21 Monochrom ist ja auch eine Art von oder
+52:25 
+
+52:25 sagen wir andersum schwarzweiß ist auch
+52:26 
+
+52:26 eine Art von Monochrom, also
+52:27 
+
+52:27 Einfarbigkeit und das muss auch nicht
+52:29 
+
+52:29 immer schwarz sein, schwarz und weiß,
+52:31 
+
+52:31 ne? Also, wir können die gleiche
+52:32 
+
+52:32 Reduktion auch erzielen, wenn wir äh
+52:36 
+
+52:36 eine Farbtönung hinzugeben, eine
+52:37 
+
+52:37 einheitliche Farbtönung. Das ist dann
+52:39 
+
+52:39 vielleicht oft sowas wie so ein Sepiat
+52:41 
+
+52:41 Ton, so ein Braun Ton. Geht aber auch
+52:43 
+
+52:43 mit Blautönen. Also es muss nicht immer
+52:46 
+
+52:46 schwarz und weiß sein. Kommt natürlich
+52:47 
+
+52:47 drauf an. Wenn man jetzt bei Wettbewerb
+52:48 
+
+52:48 mitmacht mit schwarz-weiß Fotografie,
+52:50 
+
+52:50 dann muss es vielleicht schwarz-weiß
+52:51 
+
+52:51 sein. Aber man kann die gleichen Effekte
+52:53 
+
+52:53 auch erzeugen, wenn man den Bildern am
+52:55 
+
+52:55 Schluss oder während der Bearbeitung
+52:57 
+
+52:57 noch eine Farbtönung mitgibt. Dafür kann
+52:59 
+
+52:59 man natürlich nicht das Bild in
+53:00 
+
+53:00 schwarz-weiß umwandeln. Also dafür kann
+53:02 
+
+53:02 man jetzt nicht ein Schwarz-weiß Profil
+53:03 
+
+53:03 anwenden, weil diese Bilder bleiben
+53:05 
+
+53:05 schwarz-weiß. In dem Fall ähm wie wurde
+53:08 
+
+53:08 das hier erzeugt?
+53:12 
+
+53:12 Gucken wir mal. Die Originalaufnahme.
+53:13 
+
+53:13 Ach, guck mal, die Originalaufnahme war
+53:14 
+
+53:14 schon schwarz weiß. Und dann wurde dann
+53:17 
+
+53:17 wurde nur ein Farbton erzeugt, indem
+53:19 
+
+53:19 glaube ich die vor allem die
+53:21 
+
+53:21 Farbtemperatur genau die Farbtemperatur
+53:23 
+
+53:23 äh erwärmt wurde. Wenn wir jetzt mal
+53:26 
+
+53:26 woanders hingehen und so ein monochromes
+53:27 
+
+53:27 Bild finden. Ähm
+53:31 
+
+53:31 also es muss nicht immer schwarz sein.
+53:33 
+
+53:33 Natürlich muss es also eher weiß sein
+53:35 
+
+53:35 auf der anderen Seite, aber ob es
+53:37 
+
+53:37 schwarz oder vielleicht getönt ist, ist
+53:40 
+
+53:40 dann auch ähm auch ein gestalterisches
+53:43 
+
+53:43 Mittel. Ich hatte ein schönes Beispiel
+53:45 
+
+53:45 gefunden, dass ähm
+53:48 
+
+53:48 wo auch die Remixes äh in verschiedenen
+53:50 
+
+53:50 Farben waren, aber äh ich glaube, ihr
+53:53 
+
+53:53 versteht, was ich meine. Ähm oder auch
+53:55 
+
+53:55 Farbfokus, ne? Also, wenn man jetzt ähm
+53:58 
+
+53:58 ist ja auch so eine klassische
+53:59 
+
+53:59 Bearbeitung, alles andere in
+54:00 
+
+54:00 schwarz-weiß macht, aber dann z.B. wie
+54:03 
+
+54:03 eine Farbe stehen lässt, also alles
+54:05 
+
+54:05 schwarz-weiß macht außer ein Objekt. Ähm
+54:08 
+
+54:08 ist ja jetzt nicht unbedingt technisch
+54:10 
+
+54:10 gesehen eine schwarz-Weiß Fotografie,
+54:11 
+
+54:11 aber hat die ähnlichen. Wir haben, wir
+54:13 
+
+54:13 steuern hier auch unseren Fokus auf das
+54:16 
+
+54:16 Bild. für Steuern äh wo die Benutzer
+54:18 
+
+54:18 hinschauen.
+54:20 
+
+54:20 Ähm
+54:22 
+
+54:22 und oder hier auch noch mal ein
+54:23 
+
+54:23 Beispiel, vielleicht
+54:25 
+
+54:25 wurden da alle Farben rausgenommen,
+54:26 
+
+54:26 außer rot jetzt bei dem Rennwagen
+54:28 
+
+54:28 bei diesem bei diesem Rennwagen ist auch
+54:30 
+
+54:30 kein schönes Foto, deswegen, aber bei
+54:31 
+
+54:31 diesem Rennwagen ähm habe ich es
+54:33 
+
+54:33 gesehen, da war unten, also bis hierhin,
+54:37 
+
+54:37 hier unten ist eine Maske.
+54:40 
+
+54:40 Siehst du die? Diese Maske mit dem Auto
+54:43 
+
+54:43 da wurde, warte mal, hier bis hierhin.
+54:48 
+
+54:48 Nee, wo wie hatte das gemacht?
+54:50 
+
+54:50 Wo geht die Farbe weg? Hier im
+54:51 
+
+54:51 Farbmischer, glaube ich,
+54:54 
+
+54:54 rot erhöht. Ja, genau. Also dieses Bild
+54:56 
+
+54:56 besteht ja aus so rot und orangetönen
+54:59 
+
+54:59 und in dem Fall hat er über den
+55:01 
+
+55:01 Farbmischer
+55:03 
+
+55:03 das Rot erhöht und orange reduziert. Rot
+55:07 
+
+55:07 erhöht, das ist das Auto. Orange
+55:08 
+
+55:08 reduziert, das ist dann der
+55:10 
+
+55:10 Hintergrundbereich hier und dann noch
+55:12 
+
+55:12 mal gelb reduziert und damit
+55:14 
+
+55:14 entsteht,
+55:16 
+
+55:16 also das ist technisch kein schwarz-weiß
+55:17 
+
+55:17 Foto, weil es weiter ein Farbfoto ist.
+55:19 
+
+55:19 Ähm, aber über den Farbmischer wurden
+55:21 
+
+55:21 alle Farben reduziert, außer eine
+55:23 
+
+55:23 bestimmte Farbe. Und dann noch mal über
+55:24 
+
+55:24 die Maske wahrscheinlich noch mal ein
+55:25 
+
+55:25 bisschen Kontrast
+55:27 
+
+55:27 äh noch mal ein bisschen Helligkeit
+55:28 
+
+55:28 reingeholt.
+55:31 
+
+55:31 Hier hatte ich auch gerade noch mal ein
+55:32 
+
+55:32 Beispiel, das ist nicht wirklich
+55:34 
+
+55:34 schwarz-weiß. Jetzt gucken wir mal, was
+55:36 
+
+55:36 ist hier passiert? Die Aufnahme ist
+55:37 
+
+55:37 natürlich was Interessantes, sehr hell.
+55:40 
+
+55:40 Dann ein adaptives Farbprofil,
+55:43 
+
+55:43 Belichtung, Kontrast erhöht,
+55:46 
+
+55:46 schwarz-weiß runter.
+55:48 
+
+55:48 Dann was passiert hier? Sättigung noch
+55:50 
+
+55:50 mal erhöht,
+55:53 
+
+55:53 noch mehr Sättigung.
+55:55 
+
+55:55 Und hier passiert, ich guck mal eben,
+55:56 
+
+55:56 ja, hier passiert die Magie, glaube ich,
+55:57 
+
+55:57 auch im Farbmischer. Also, so sah das
+55:60 
+
+55:60 Bild aus, bevor dann in dem Farbmischer
+56:02 
+
+56:02 das Rot
+56:03 
+
+56:03 erhöht wurde. Gelb rausgenommen, ne?
+56:07 
+
+56:07 Seht man hier. Rot, gelb ist jetzt weg.
+56:09 
+
+56:09 Äh, gelbgrün ist weg, blau ist weg.
+56:14 
+
+56:14 Jetzt haben wir hier oben noch so ein
+56:15 
+
+56:15 orange. Dann hat er hier noch eine
+56:17 
+
+56:17 Farbkorrektur. Also, wie heißt es auf
+56:19 
+
+56:19 Deutsch? Color grading. So, heiß es auf
+56:21 
+
+56:21 Deutsch dieses Feature K Farbkorrektur
+56:24 
+
+56:24 mit den drei Kreisen.
+56:26 
+
+56:26 Farbkorrektur
+56:28 
+
+56:28 color grading auch auf Deutsch. Ja, also
+56:30 
+
+56:30 dadurch dann so ein leichten kühlen Ton
+56:32 
+
+56:32 erzeugt und dann noch mal Struktur,
+56:35 
+
+56:35 Klarheit, Dunst entfernen, eine
+56:36 
+
+56:36 Vignette, schärfen und äh
+56:40 
+
+56:40 Objektivkorrektur aktivieren. hat
+56:42 
+
+56:42 scheinbar die Objektivkorrektur,
+56:45 
+
+56:45 das war ein Objektiv, da hat wohl die
+56:46 
+
+56:46 Objektivkorrektur, die hier jetzt ganz
+56:47 
+
+56:47 am Ende angezeigt wird, viel Einfluss
+56:49 
+
+56:49 auf die Helligkeit genommen, aber in dem
+56:51 
+
+56:51 Fall auch keine Schwarz-weißaufnahme,
+56:53 
+
+56:53 sondern in Farb in reduzierter
+56:55 
+
+56:55 Farbeffekt erzeugt durch den
+56:56 
+
+56:56 Farbmischer,
+56:59 
+
+56:59 aber auf der
+57:09 
+
+57:09 Spiel
+57:11 
+
+57:11 äh das ganze führt, wenn das übertreibt
+57:15 
+
+57:15 in den Beispiel absolut nicht Himmel.
+57:20 
+
+57:20 Ja. Äh das heißt,
+57:23 
+
+57:23 wo man graver Hand
+57:26 
+
+57:26 Mhm.
+57:29 
+
+57:29 Ja. Muss man unheimlich aufpassen, dass
+57:32 
+
+57:32 nachher noch tatsächlich alles schon
+57:34 
+
+57:34 Bild raus raus raus. Ja, sonst erwecken
+57:39 
+
+57:39 ein blaues
+57:44 
+
+57:44 [gelächter]
+57:45 
+
+57:45 bis zum Anschlag auskosten.
+57:48 
+
+57:48 Ja,
+57:52 
+
+57:52 das gilt natürlich für für auch die
+57:54 
+
+57:54 Farbildbearbeitung, ne? Also für je
+57:55 
+
+57:55 besser, also je mehr man
+58:00 
+
+58:00 je je besser oder je näher das die
+58:02 
+
+58:02 Anfangsaufnahme ist am Ziel, desto
+58:05 
+
+58:05 weniger muss natürlich äh nachbearbeitet
+58:07 
+
+58:07 werden und nachgezogen werden. Das
+58:10 
+
+58:10 stimmt natürlich.
+58:14 
+
+58:14 Okay, ich würde sagen, ähm
+58:19 
+
+58:19 war das schön, das ist eine Seattle,
+58:21 
+
+58:21 eine Fähre aus Seattle, aber auch
+58:23 
+
+58:23 überhaupt nicht interessant. Ähm, hier
+58:25 
+
+58:25 wieder. Guck mal, gucken noch kurz in
+58:27 
+
+58:27 dieses Bild rein. Na, okay, nicht so
+58:29 
+
+58:29 spannend. Äh, ganz normale Aufnahme und
+58:32 
+
+58:32 dann, also hier wahrscheinlich beim
+58:34 
+
+58:34 Handy aufgenommen, lass mich raten.
+58:35 
+
+58:35 Nein, Canon EOS 80D
+58:39 
+
+58:39 und hier auch. Hier sprechen wir nachher
+58:40 
+
+58:40 noch mal drüber. Äh, hier ist ein
+58:42 
+
+58:42 interessanter Effekt mit der Punktkurve.
+58:44 
+
+58:44 Also, wir sehen das Bild vorher war
+58:47 
+
+58:47 schwarz im dunklen Bereich und dann die
+58:50 
+
+58:50 Punktkurve hat dazu geführt, dass es
+58:52 
+
+58:52 keine echten Schwarztöne mehr im Bild
+58:55 
+
+58:55 gibt. Da wurden also die Schwarzwerte
+58:57 
+
+58:57 angehoben. Das sieht man hier so ein
+58:58 
+
+58:58 bisschen an der Kurve. Das machen wir
+58:60 
+
+58:60 nachher auch mal zusammen in der
+59:01 
+
+59:01 Bildbearbeitung. Das ist ein ganz
+59:03 
+
+59:03 besonders ganz besonders einfaches und
+59:05 
+
+59:05 schönes Stilmittel in der Schwarz-Weiß
+59:07 
+
+59:07 Fotografie, weil wir auch beschreiben
+59:09 
+
+59:09 können ähm wie weit denn das Schwarz und
+59:12 
+
+59:12 das Weiß gehen darf. Gibt's dann
+59:14 
+
+59:14 überhaupt ein echtes Schwarz oder gibt
+59:17 
+
+59:17 es ein echtes Weiß im Bild? In dem Fall
+59:20 
+
+59:20 ähm wurde durch die so eine so eine
+59:22 
+
+59:22 Kurve in der Form äh das Schwarz
+59:24 
+
+59:24 angehoben und dadurch verschwindet
+59:27 
+
+59:27 diese Pixel hier unten ähm werden dann
+59:31 
+
+59:31 dunkelgrau in dem Fall.
+59:34 
+
+59:34 Ja, die Punktkur. Ja, also die
+59:36 
+
+59:36 Punktkurve ist eine parametrische, aber
+59:38 
+
+59:38 ja, ist das gleiche. ist hat den
+59:40 
+
+59:40 gleichen Effekt, ist nur eine andere ähm
+59:44 
+
+59:44 ist das gleiche. Ja, genau.
+59:47 
+
+59:47 Alright, dann würde ich im zweiten Teil
+59:50 
+
+59:50 äh machen wir ein bisschen
+59:50 
+
+59:50 Bildbearbeitung, aber ich würde sagen,
+59:51 
+
+59:51 wir machen kurz ein bisschen Pause,
+59:53 
+
+59:53 bisschen frische Luft, noch mal was
+59:54 
+
+59:54 trinken und dann bearbeiten wir ein paar
+59:55 
+
+59:55 Bilder zusammen. Okay, vielen Dank.
+60:08 
+
+60:08 Schön, dass ihr wieder sitzt. Vielen
+60:09 
+
+60:09 Dank. Ähm,
+60:11 
+
+60:11 jetzt im zweiten Teil mache ich jetzt äh
+60:14 
+
+60:14 zeige ich jetzt ein paar Funktionen zur
+60:16 
+
+60:16 Bildbearbeitung
+60:18 
+
+60:18 äh in Lightroom Classic.
+60:20 
+
+60:20 Ähm,
+60:22 
+
+60:22 die muss man nicht alle anwenden. Also,
+60:24 
+
+60:24 wir sehen gleich, es gibt mehrere Wege,
+60:26 
+
+60:26 die zum Schwarz-Weiß führen. Haben wir
+60:27 
+
+60:27 ja auch schon vorhin in der Community
+60:30 
+
+60:30 gesehen. Jetzt kann ich die zeigen, wo
+60:32 
+
+60:32 diese Funktionen äh liegen und wir
+60:35 
+
+60:35 bearbeiten mal ein paar Bilder und
+60:37 
+
+60:37 arbeiten uns mal ein bisschen vom
+60:39 
+
+60:39 einfachen zum komplizierten vor und
+60:42 
+
+60:42 machen dann auch am Schluss wirklich bis
+60:44 
+
+60:44 zum Maskieren und Blight Painting und
+60:47 
+
+60:47 formen so ein bisschen das Licht mit
+60:48 
+
+60:48 Masken und schauen uns das ein bisschen
+60:50 
+
+60:50 an, wie das funktioniert.
+60:53 
+
+60:53 [räuspern] Ähm, wie gesagt, wenn ihr
+60:54 
+
+60:54 jetzt, wenn ich jetzt vielleicht ein
+60:56 
+
+60:56 bisschen schnell zu schnell gehe oder
+60:58 
+
+60:58 was überspringe, ähm gerne bitte einfach
+61:01 
+
+61:01 noch mal nachfragen,
+61:03 
+
+61:03 wenn [räuspern] was nicht ganz klar ist.
+61:05 
+
+61:05 Äh, ich habe jetzt nicht unbedingt, ich
+61:07 
+
+61:07 habe jetzt nicht keine feste keine feste
+61:10 
+
+61:10 äh Reihenfolge, was wir bearbeiten. Wenn
+61:12 
+
+61:12 ihr irgendwas äh spezielles sehen wollt,
+61:14 
+
+61:14 ähm gehen wir vielleicht auch einfach in
+61:16 
+
+61:16 andere Bilder. Jetzt zeige ich einfach
+61:18 
+
+61:18 mal, ich gehe mal zu einem Bild, das
+61:20 
+
+61:20 mehr Farbe hat. Vielleicht ähm
+61:24 
+
+61:24 vielleicht hier mal bisschen blau und
+61:26 
+
+61:26 Grüntöne. Ähm
+61:29 
+
+61:29 zeige ich jetzt einfach mal ein paar der
+61:31 
+
+61:31 Herangehensweisen, die möglich sind.
+61:34 
+
+61:34 [räuspern]
+61:34 
+
+61:34 Gerade jetzt am Anfang zeige ich mal
+61:36 
+
+61:36 zwei zwei, drei verschiedene
+61:38 
+
+61:38 Möglichkeiten.
+61:40 
+
+61:40 Ist glaube ich ein Jpack hier. zwei,
+61:41 
+
+61:41 drei verschiedene Möglichkeiten Bilder
+61:43 
+
+61:43 zu bearbeiten, die komplementär sind in
+61:45 
+
+61:45 schwarz-Weiß und dann machen wir
+61:47 
+
+61:47 wirklich so schwarz-weißentwicklung mit
+61:49 
+
+61:49 dem Farbmischer z.B.
+61:50 
+
+61:50 Gehen wir mal gehen wir mal hier rein,
+61:53 
+
+61:53 vielleicht
+61:54 
+
+61:54 ähm
+61:57 
+
+61:57 So, wir bearbeiten dieses Bild in
+62:00 
+
+62:00 schwarz-weiß und
+62:03 
+
+62:03 nachher machen wir dann ein Portrait, wo
+62:05 
+
+62:05 wir dann mit Masken arbeiten. Und ich
+62:07 
+
+62:07 habe schon gesagt, das allereinfachste
+62:10 
+
+62:10 äh wie wir in schwarz-weiß in ein
+62:12 
+
+62:12 schwarz-weißbild erzeugen können, ist,
+62:14 
+
+62:14 wenn wir einfach die Sättigung auf - 100
+62:17 
+
+62:17 setzen. Und jetzt sind auch alle, wenn
+62:21 
+
+62:21 ich wieder das Histogramm anzeige, alle
+62:23 
+
+62:23 Farbwerte. Wenn wir jetzt hier gucken,
+62:25 
+
+62:25 da oben rechts,
+62:28 
+
+62:28 alle Farbwerte sind jetzt hier auch
+62:30 
+
+62:30 rausgenommen. Also, das ist ein
+62:32 
+
+62:32 ein ordentliches schwarz-weißbild. Wenn
+62:35 
+
+62:35 ich das exportiere, bleibt das auch
+62:37 
+
+62:37 schwarz-weiß. Das ist aber technisch
+62:39 
+
+62:39 gesehen hat dieses Bild weiterhin drei
+62:42 
+
+62:42 Kanäle, rot, grün und blau. Das ist
+62:45 
+
+62:45 anders, wenn wir ein Bild
+62:49 
+
+62:49 umwandeln in also mit einer schwarz-weiß
+62:52 
+
+62:52 Umwandlung.
+62:53 
+
+62:53 Das ist was wir dann dann als nächstes
+62:55 
+
+62:55 machen. Dann wird das Bild exportiert
+62:57 
+
+62:57 mit nur einem Farbkanal.
+62:60 
+
+62:60 Das ist z.B. ganz wichtig im Kopf, im
+63:02 
+
+63:02 Hinterkopf zu behalten, äh wenn man z.B.
+63:05 
+
+63:05 Bilder entwickeln möchte oder drucken
+63:06 
+
+63:06 möchte. Wenn ich jetzt dieses Bild so
+63:09 
+
+63:09 exportiere, egal ob JPEG, TIF oder PSD
+63:13 
+
+63:13 oder irgendwohin weitergebe, dann hat
+63:15 
+
+63:15 das Bild weiter drei Farbkanäle und das
+63:17 
+
+63:17 Bild wird dann als Farbild gedruckt und
+63:20 
+
+63:20 das kann dazu führen, dass je nachdem
+63:23 
+
+63:23 wie gut der Drucker ist und wie gut das
+63:24 
+
+63:24 alles eingestellt ist, dass das Bild
+63:26 
+
+63:26 dann nicht mehr schwarz-weiß, also dass
+63:27 
+
+63:27 das Schwarz schmutzig wird, weil das
+63:29 
+
+63:29 Schwarz wird nicht mit der schwarzen
+63:31 
+
+63:31 Tinte gedruckt oder in schwarz
+63:33 
+
+63:33 produziert, sondern aus verschiedenen
+63:34 
+
+63:34 Farben hergestellt.
+63:36 
+
+63:36 Das muss man muss man wissen. Äh
+63:39 
+
+63:39 deswegen ist diese Art der Umwandlung äh
+63:42 
+
+63:42 okay. Auch okay, wenn man das Bild
+63:43 
+
+63:43 digital veröffentlicht, kann man damit
+63:45 
+
+63:45 anfangen, das kann man machen. So
+63:46 
+
+63:46 Bildschirme äh können Grautöne
+63:50 
+
+63:50 ordentlich wiedergeben, aber ein Drucker
+63:52 
+
+63:52 oder eine Entwicklungs die mit mehreren
+63:54 
+
+63:54 Farben versucht Grautöne herzustellen,
+63:56 
+
+63:56 wird dort andere Ergebnisse erzielen.
+63:59 
+
+63:59 kommt, aber vielleicht auch, wenn man es
+64:00 
+
+64:00 jetzt sehr hochwertig irgendwie einem
+64:03 
+
+64:03 sehr guten Drucker oder Littografie
+64:04 
+
+64:04 druckt, die kriegt es vielleicht noch
+64:05 
+
+64:05 hin, aber das ähm muss man wissen. Das
+64:08 
+
+64:08 der große Unterschied ist, wenn ich
+64:10 
+
+64:10 wieder zurückgehe, ich mache aus wieder
+64:11 
+
+64:11 ein Farbild.
+64:14 
+
+64:14 Die nächste Möglichkeit ist für uns
+64:16 
+
+64:16 einfach den Schwarz-Weißknopf hier zu
+64:18 
+
+64:18 verwenden. Und jetzt haben wir achten
+64:21 
+
+64:21 wir mal hier auf das Profil. Da gibt's
+64:22 
+
+64:22 ja diese verschiedenen Farbprofile. Ma
+64:25 
+
+64:25 ich mal ein RAW auf. Das hier ist ein
+64:28 
+
+64:28 RAW.
+64:30 
+
+64:30 Und dann gibt's hier diese verschiedenen
+64:31 
+
+64:31 Farbrofile
+64:34 
+
+64:34 Adobe Farbe kräftig Portrait, dann
+64:37 
+
+64:37 gibt's Adobe Monochrom und es gibt seit
+64:40 
+
+64:40 einem Jahr oder so diese adaptiven
+64:42 
+
+64:42 Profile. Wenn ich jetzt einfach mal das
+64:44 
+
+64:44 ist weiterhin, das ist Adobi Farbe,
+64:46 
+
+64:46 vielleicht kommt das von eurer Kamera,
+64:47 
+
+64:47 dann ist es euer Kameraprofil und wenn
+64:49 
+
+64:49 ich auf schwarz-weiß umstelle, dann
+64:52 
+
+64:52 wendet Adobe Lightroom einfach das
+64:55 
+
+64:55 Monochrom Profil aus hier. Es kann sein,
+64:59 
+
+64:59 dass wenn ihr eine ein Bild geladen habt
+65:00 
+
+65:00 mit euren Kameraprofilen, das ist dann
+65:02 
+
+65:02 das nächste Kameraprofil auswählt. Aber
+65:04 
+
+65:04 ähm was es grundlegend macht, ist es
+65:06 
+
+65:06 wählt ein Profil aus, das Bild in
+65:08 
+
+65:08 schwarz-weiß umwandelt. Und in dem Fall
+65:11 
+
+65:11 ist es auch beim Export würde Lightroom
+65:14 
+
+65:14 das als tatsächliches Einalbild
+65:18 
+
+65:18 exportieren. Das heißt, dass jeder Pixel
+65:20 
+
+65:20 einfach nur noch einen Helligkeitswert
+65:21 
+
+65:21 hat und dann würde jeder Drucker einfach
+65:23 
+
+65:23 nur noch die schwarze Tinte verwenden,
+65:25 
+
+65:25 um das Bild ordentlich in schwarz und
+65:26 
+
+65:26 weiß auszudrucken. Ja. Ähm natürlich
+65:29 
+
+65:29 kommt es auch auf die Farbe vom Papier
+65:30 
+
+65:30 an, das Papier wirklich weiß ist, aber
+65:33 
+
+65:33 das ist jetzt ein ordentliches,
+65:34 
+
+65:34 technisch gesehen ein ordentliches
+65:36 
+
+65:36 Schwarz-weißbild, nur dass ihr den
+65:37 
+
+65:37 Unterschied auch wisst.
+65:39 
+
+65:39 Das Interessante ist aber, dass dieses
+65:42 
+
+65:42 diese Profile, wenn ich wieder
+65:44 
+
+65:44 zurückgehe, auch was ich am Anfang
+65:46 
+
+65:46 erklärt habe, ne, diese Profile
+65:51 
+
+65:51 haben sehr viel äh hier war das diese
+65:54 
+
+65:54 Profile haben alle eine sehr starke
+65:57 
+
+65:57 Meinung zu zur Formel, die angewendet
+66:01 
+
+66:01 wird. Also jedes Profil wird anders äh
+66:04 
+
+66:04 wird ein anderes Ergebnis erzeugen. Das
+66:06 
+
+66:06 Adobei Monochromp Profil ist äh generell
+66:09 
+
+66:09 ein guter Startpunkt,
+66:11 
+
+66:11 aber das ist nicht das einzige Profil,
+66:12 
+
+66:12 das in Lightroom schwarz-weiß Bilder
+66:14 
+
+66:14 erzeugen kann. Da gibt's eure
+66:16 
+
+66:16 Kameraprofile. Ähm, also wenn ihr in den
+66:19 
+
+66:19 Profilbrowser geht, da war ja dann äh
+66:23 
+
+66:23 der dieser Knopf hier rechts nebenend
+66:25 
+
+66:25 dran, der Profilbrowser, dann seht ihr
+66:28 
+
+66:28 alle Profile, die äh möglich sind. Und
+66:32 
+
+66:32 wie gesagt, manche davon, wenn ihr Fuji,
+66:34 
+
+66:34 wie heißt das auch bei Fuji? Chrom
+66:36 
+
+66:36 fotografiert oder äh so eure
+66:39 
+
+66:39 Kameraprofile habt, dann würden die da
+66:40 
+
+66:40 auch auftauchen. Und in dem Fall ist
+66:43 
+
+66:43 aber dieses Standard
+66:46 
+
+66:46 Adobe Monochrom Profil ausgewählt
+66:48 
+
+66:48 worden. Jetzt gehen wir mal jetzt gucken
+66:51 
+
+66:51 wir mal hier rein. Hier gibt's nämlich
+66:52 
+
+66:52 verschiedene Kategorien. Es gibt eine
+66:53 
+
+66:53 ganze Kategorie von Profilen, die nur
+66:55 
+
+66:55 schwarz-weiß Profile sind. 17 Profile an
+66:57 
+
+66:57 der Zahl.
+66:58 
+
+66:58 Und wenn ich einfach mal mit der Maus
+66:59 
+
+66:59 drüber fahre über die verschiedenen
+67:01 
+
+67:01 Profile,
+67:03 
+
+67:03 sehen wir, wie sich der Farb, also der
+67:04 
+
+67:04 Charakter des Bildes
+67:07 
+
+67:07 ändert, weil jedes Farbprofil
+67:10 
+
+67:10 andere eine andere Formel anwendet, wie
+67:13 
+
+67:13 die Farben umgewandelt werden. So ein
+67:15 
+
+67:15 bisschen auch wie Bilder in der
+67:18 
+
+67:18 Analogfotografie, ne?
+67:20 
+
+67:20 Und es ist völlig legitim
+67:23 
+
+67:23 auch mal auszuprobieren,
+67:26 
+
+67:26 welches Profil einem am besten gefällt.
+67:29 
+
+67:29 Diese Profile haben alle [räuspern]
+67:32 
+
+67:32 ähm schränken die Bearbeitung nicht ein.
+67:35 
+
+67:35 Äh das stimmt gar nicht, ne? Doch, diese
+67:37 
+
+67:37 Profile sollten die Bearbeitung später
+67:39 
+
+67:39 nicht einschränken. Ich sag schon mal
+67:41 
+
+67:41 vorab, es gibt Profile,
+67:44 
+
+67:44 die tatsächlich den Farbraum des Bildes
+67:46 
+
+67:46 auch begrenzen können. Also die dann
+67:48 
+
+67:48 sagen, dass das Profil sagt, dass dieses
+67:50 
+
+67:50 Bild kein schwarz haben kann, sondern
+67:52 
+
+67:52 nur dunkelgrau. Das kann ein Profil auch
+67:54 
+
+67:54 sagen. Also es kann es das Profil hat
+67:56 
+
+67:56 sehr viel Einfluss auf die spätere
+67:58 
+
+67:58 Bearbeitungsmöglichkeit, aber die
+67:59 
+
+67:59 Standardprofile gerade die bei Adobi
+68:02 
+
+68:02 mitgeliefert werden, ähm sind alle
+68:05 
+
+68:05 relativ sind alle offen und ähm
+68:07 
+
+68:07 schränken nicht so ein. Ich glaube, es
+68:08 
+
+68:08 gibt hier unter künstlerisch gibt's
+68:10 
+
+68:10 glaube ich auch ein schwarz-weiß Profil,
+68:12 
+
+68:12 ne? Weiß ich nicht, nostalgisch
+68:13 
+
+68:13 vielleicht. Es gibt Profile, aber diese
+68:15 
+
+68:15 Standardprofile, gerade diese Schaweis
+68:16 
+
+68:16 Profile, das sind alles äh nur Profile,
+68:19 
+
+68:19 die diese Formel diese Formel verändern.
+68:21 
+
+68:21 Und so kann man auch einfach mal
+68:22 
+
+68:22 ausprobieren und sich so ein bisschen
+68:24 
+
+68:24 nach Gusto für ein anderes Profil
+68:26 
+
+68:26 entscheiden. Das ist völlig in Ordnung.
+68:29 
+
+68:29 Und was es dann für jedes Profil gibt,
+68:31 
+
+68:31 ist ein Stärkeregler
+68:33 
+
+68:33 hier. Jedes Profil, was ich ausgewählt
+68:36 
+
+68:36 habe, ähm bei dem kann ich die
+68:39 
+
+68:39 Intensität des Profils erhöhen oder
+68:41 
+
+68:41 verringern.
+68:42 
+
+68:42 Das ist jetzt keine extreme Bearbeitung,
+68:45 
+
+68:45 aber oft beeinflusst es den Kontrast
+68:49 
+
+68:49 zwischen den Profilen. Manche Profile
+68:51 
+
+68:51 sind generell heller und dann wird es
+68:53 
+
+68:53 vielleicht auch wieder heller das Bild,
+68:54 
+
+68:54 wenn ich die Intensität erhöhe oder
+68:57 
+
+68:57 verringer.
+68:60 
+
+68:60 Also, das sind ähm
+69:03 
+
+69:03 das ist eine Möglichkeit, ohne viel
+69:06 
+
+69:06 nachzudenken, einfach ein bisschen
+69:07 
+
+69:07 Inspiration zu finden. Ist ein bisschen
+69:08 
+
+69:08 wie Presets auch. Ähm, aber Profile ähm
+69:11 
+
+69:11 haben ein bisschen mehr Einfluss als
+69:13 
+
+69:13 Presets. So, jetzt habe ich z.B.
+69:18 
+
+69:18 ich einfach mal ein Prof im Profil aus,
+69:20 
+
+69:20 äh, dass das mir passt. Ähm,
+69:24 
+
+69:24 äh mit dem ich arbeiten kann. So, und
+69:26 
+
+69:26 jetzt können wir hier weiterarbeiten.
+69:29 
+
+69:29 Was es auch gibt, ist ähm das weiß ich
+69:33 
+
+69:33 habe ich für mich, ich mache nicht, ich
+69:34 
+
+69:34 mache nicht so viel in schwarz-weiß. Es
+69:36 
+
+69:36 gibt auch habe ich habe ich in viele
+69:38 
+
+69:38 Tutorials gesehen. Es gibt Leute, die
+69:39 
+
+69:39 sagen, man soll das Bild erst in schwarz
+69:41 
+
+69:41 erst in Farbe bearbeiten und dann
+69:43 
+
+69:43 umwandeln. Und das stimmt tendenziell
+69:45 
+
+69:45 auch. Also die wie die Farbe bearbeitet
+69:47 
+
+69:47 wurde, hat natürlich Einfluss darauf,
+69:49 
+
+69:49 wie das Schwarz-Weißbild aussieht. Also
+69:51 
+
+69:51 es lohnt sich auch sicherlich, wenn das
+69:53 
+
+69:53 Bild arg für verdunk irgendwie schief
+69:56 
+
+69:56 ist oder z.B. ein Farb äh äh äh äh die
+69:60 
+
+70:00 Farbtemperatur nicht stimmt oder so. Das
+70:02 
+
+70:02 Bild vorher mal glatt zu bügeln und
+70:04 
+
+70:04 gerade zu machen, das macht einfach nur
+70:07 
+
+70:07 die Umwandlung schneller oder bei der
+70:09 
+
+70:09 Umwandlung hat man vielleicht schneller
+70:10 
+
+70:10 ein Ergebnis. Ich habe aber die gleich,
+70:11 
+
+70:11 also die Reihenfolge spielt aber keine
+70:13 
+
+70:13 Rolle. So ob ich das Bild erst in Farbe
+70:15 
+
+70:15 bearbeite und dann umwandle, ist mehr
+70:17 
+
+70:17 mein persönlicher Geschmack. Technisch
+70:19 
+
+70:19 für Lightroom macht es keinen
+70:20 
+
+70:20 Unterschied. Also ihr habt die gleichen
+70:22 
+
+70:22 Möglichkeiten auch im Nachhinein die
+70:25 
+
+70:25 Farbregler zu verwenden. Also in diesem
+70:27 
+
+70:27 Schwarz-Weißbild
+70:29 
+
+70:29 habe ich weiterhin den
+70:32 
+
+70:32 die Farbtemperatur kann ich einstellen.
+70:35 
+
+70:35 Es bleibt ein schwarz-weißbild, aber
+70:36 
+
+70:36 seht ihr, wenn ich die Farbtemperatur
+70:38 
+
+70:38 verändere, verändere ich auch die
+70:40 
+
+70:40 Konstruktion, wie das Bild übersetzt
+70:44 
+
+70:44 wird.
+70:47 
+
+70:47 Und natürlich wäre das in Farbe total äh
+70:50 
+
+70:50 mies, ne? Das ist alles hier zu kalt und
+70:53 
+
+70:53 zu zu nicht nicht richtig oder zu warm.
+70:56 
+
+70:56 Aber in schwarz-weiß spielt das fast
+70:57 
+
+70:57 keine Rolle. Das heißt, es kann
+70:59 
+
+70:59 hilfreich sein, wenn ihr ein bisschen
+71:01 
+
+71:01 einfach ein bisschen ausprobieren wollt
+71:02 
+
+71:02 und euch nicht so viele Gedanken machen
+71:03 
+
+71:03 wollt oder ein bisschen nicht wisst, wo
+71:05 
+
+71:05 ihr anfangen sollt und mal ein bisschen
+71:07 
+
+71:07 wer nach dem Gefühl und nach dem
+71:08 
+
+71:08 Ergebnis geht, kann man mit dem
+71:09 
+
+71:09 Farbtemperaturregler viel Einfluss
+71:12 
+
+71:12 nehmen auf die Komposition der
+71:15 
+
+71:15 Farbwerte.
+71:20 
+
+71:20 Gleiche gilt auch für Tönung auch.
+71:22 
+
+71:22 Ihr seht, wie die Farben sich so
+71:23 
+
+71:23 überschlagen irgendwie so ein bisschen
+71:26 
+
+71:26 seine Stirn wird irgendwie so so heller
+71:28 
+
+71:28 und dunkler. Also, wenn man so den
+71:30 
+
+71:30 Verlauf sieht, sieht das aus, als wäre
+71:31 
+
+71:31 das Bild irgendwie kaputt, aber ähm
+71:33 
+
+71:33 keine Sorge, das Bild ist in Ordnung.
+71:35 
+
+71:35 Also, da ist kein da ist kein Farbabriss
+71:37 
+
+71:37 da. Das ist nur die Art und Weise, wie
+71:38 
+
+71:38 sich die Farben verändern.
+71:41 
+
+71:41 Also, das ist
+71:43 
+
+71:43 äh schon mal ganz interessant. Was man
+71:45 
+
+71:45 hier allerdings sieht, hier ist
+71:46 
+
+71:46 allerdings eine Art äh äh Farbabress.
+71:49 
+
+71:49 Das ist, glaube ich, technisch, wenn ich
+71:50 
+
+71:50 jetzt mal auf Farbe umstelle,
+71:52 
+
+71:52 sorry,
+71:54 
+
+71:54 auf Farbeumstelle. Ah, doch. Ja, guck
+71:55 
+
+71:55 mal, da würde ich sagen, dass die
+71:57 
+
+71:57 Schwarz-Weißbearbeitung ähm einen zu
+71:60 
+
+71:60 krassen Schritt nimmt von dem Dealerton
+72:05 
+
+72:05 hier zu dem nächstgelegenen
+72:09 
+
+72:09 braun Ton hier. Das wäre nicht so schön.
+72:13 
+
+72:13 Kann man auch so schnell nicht
+72:14 
+
+72:14 ausgleichen. Da würde ich äh in dem Fall
+72:15 
+
+72:15 z.B. mit dem
+72:17 
+
+72:17 ähm Farbtemperaturregler so lange
+72:20 
+
+72:20 spielen, bis ich die äh bis diese
+72:22 
+
+72:22 Überschläge weg sind.
+72:27 
+
+72:27 Ich habe weiter äh ähm Zugang natürlich
+72:30 
+
+72:30 auf die Tonwerte, die vor allem die
+72:32 
+
+72:32 Helligkeit betreffen natürlich. Da habe
+72:33 
+
+72:33 ich natürlich ähm äh den größten
+72:35 
+
+72:35 Einfluss. Und wenn wir jetzt mal ein
+72:37 
+
+72:37 bisschen ein bisschen technisch gucken,
+72:40 
+
+72:40 äh so hier das Histogramm s so eine
+72:42 
+
+72:42 schöne Verteilung. Wir sehen, es gibt
+72:44 
+
+72:44 ein paar schöne dunkle Töne hier, vor
+72:47 
+
+72:47 allem im Jackett, dann eine gute
+72:50 
+
+72:50 Verteilung in den Mitteltönen und ein
+72:51 
+
+72:51 paar helle Töne. Wir sehen ähm es gibt
+72:56 
+
+72:56 kein Problem in dem Fall, in dem noch
+72:59 
+
+72:59 Fall noch nicht. Es gibt keine beißen
+73:00 
+
+73:00 Töne, die abgerissen sind oder schwarzen
+73:02 
+
+73:02 Töne, die abgerissen sind. Wenn ich
+73:03 
+
+73:03 jetzt die Belichtung erhöhe, ne, dann
+73:05 
+
+73:05 kennen wir das ja dann, wenn ich die
+73:07 
+
+73:07 auch noch diese äh
+73:10 
+
+73:10 Clipping Indicator einschalte,
+73:14 
+
+73:14 da, ne, dann reißt hier die der Farbton
+73:17 
+
+73:17 ab. Hier ist jetzt wäre jetzt das Bild
+73:19 
+
+73:19 zu hell und wäre purweiß, aber alles
+73:20 
+
+73:20 hier hier ist tatsächlich Farbzeichnung
+73:23 
+
+73:23 da, 97 98% sehr hell, aber es ist nicht
+73:26 
+
+73:26 pur weiß. Also das hier ist immer noch
+73:28 
+
+73:28 Farbe da. Wenn ich hier im Histogramm
+73:31 
+
+73:31 die Indikatoren einschalte, dann kriege
+73:33 
+
+73:33 ich diese Warnung auf dem Bild und weiß,
+73:36 
+
+73:36 dass hier das Weiß ausbrechen würde. So,
+73:38 
+
+73:38 jetzt gehe ich wieder zurück auf so eine
+73:40 
+
+73:40 mittlere Belichtung. Was man gerne
+73:42 
+
+73:42 machen kann, wenn man schwarz-weiß
+73:44 
+
+73:44 belichtet, ist zu gucken, dass möglichst
+73:46 
+
+73:46 viel, also kommt bisschen drauf an, was
+73:47 
+
+73:47 wo man hin möchte, was man wie man
+73:48 
+
+73:48 bearbeiten möchte. Wenn man jetzt ähm
+73:51 
+
+73:51 möglichst viel von dem Bereich des
+73:54 
+
+73:54 schwarzen und weißen aus nutzen oder aus
+73:58 
+
+73:58 reizen möchte, dann kann man mit dem
+73:59 
+
+73:59 Schwarz und dem Weißregler den
+74:01 
+
+74:01 sogenannten Weißpunkt und den
+74:02 
+
+74:02 Schwarzpunkt setzen. Also, wir gucken
+74:04 
+
+74:04 mal nur den Weiß und den Schwarzregler
+74:06 
+
+74:06 an. Und wenn ich die ziehe, dann seht
+74:08 
+
+74:08 ihr oben im Histogramm
+74:10 
+
+74:10 schlagen da oben die weißen Töne aus und
+74:13 
+
+74:13 irgendwann hier reißen auch die weißen
+74:15 
+
+74:15 Töne ab. Seht ihr? Da, wo es rot wird im
+74:17 
+
+74:17 Bild, reißen wieder die weißen Töne ab.
+74:18 
+
+74:18 Und so kann ich sagen, wie viel weiß
+74:20 
+
+74:20 möchte ich in meinem Bild haben? Die
+74:22 
+
+74:22 mittleren Töne bleiben tendenziell
+74:24 
+
+74:24 weniger betroffen, weil ich nur den die
+74:27 
+
+74:27 hellen Bereiche heller mache. Und das
+74:29 
+
+74:29 Ziel sollte sein natürlich, also wie
+74:33 
+
+74:33 immer auch, dass es keine abgerissenen
+74:35 
+
+74:35 Bereiche gibt, keine pur weißen
+74:37 
+
+74:37 Bereiche. Kommt aber auch ein bisschen
+74:38 
+
+74:38 drauf an, ne? Gibt natürlich Fotografie,
+74:40 
+
+74:40 wo das wo das völlig in Ordnung ist. Und
+74:42 
+
+74:42 dann gibt's einen kleinen Trick. Wenn
+74:43 
+
+74:43 ich die Alttaste drücke, während ich
+74:45 
+
+74:45 diesen Regler halte, sehe ich eine
+74:48 
+
+74:48 schwarz-weiß, also eine Vorschau, ne?
+74:50 
+
+74:50 Ich habe jetzt den Regler in der Hand
+74:51 
+
+74:51 und drücke währenddessen die Alt Taste
+74:54 
+
+74:54 und während ich den Regler bellege, dann
+74:56 
+
+74:56 sehe ich hier visuell auch, das sind die
+74:58 
+
+74:58 Bereiche, die die hier äh äh rot sind,
+75:02 
+
+75:02 also die ausreißen. Das heißt, wenn ich
+75:04 
+
+75:04 jetzt ein Weißpunkt setzen möchte, dann
+75:05 
+
+75:05 kann ich auch mit dem Regler, also auch
+75:07 
+
+75:07 wenn ich diese Indikatoren aushabe im
+75:09 
+
+75:09 Histogramm, dann kann ich, wenn ich den
+75:11 
+
+75:11 Weißregler nehme und die Alttaste dabei
+75:14 
+
+75:14 drücke, dann kann ich einfach mal so
+75:15 
+
+75:15 ganz grob einfach mal so, aha, hier
+75:16 
+
+75:16 kommt ein bisschen weiß rein und dann
+75:17 
+
+75:17 gehe ich wieder zurück. gerade bevor das
+75:19 
+
+75:19 Weiß erscheint. Das gleiche mache ich
+75:22 
+
+75:22 mit dem Schwarz. Dann hier ist jetzt
+75:23 
+
+75:23 echtes pures Schwarz. Das ist vielleicht
+75:25 
+
+75:25 mehr akzeptabel als pures Weiß, aber
+75:27 
+
+75:27 sagen wir mal, ich mache jetzt hier
+75:28 
+
+75:28 soweit, bis gerade mal so ein bisschen
+75:30 
+
+75:30 schwarz erscheint. So und jetzt weiß
+75:32 
+
+75:32 ich, ohne dass ich jetzt ne, mein
+75:34 
+
+75:34 Bildschirm ist vielleicht nicht
+75:35 
+
+75:35 kalibriert oder es ist gerade sehr hell
+75:37 
+
+75:37 irgendwie immer, ich kann jetzt nicht
+75:39 
+
+75:39 genau sagen, wie die Farben hier sind.
+75:41 
+
+75:41 Ist das jetzt hier pures Weiß oder
+75:42 
+
+75:42 nicht? Aber dadurch, dass ich vorher den
+75:44 
+
+75:44 Weißpunkt und den Schwarzpunkt gesetzt
+75:47 
+
+75:47 habe, weiß ich, dass kein ähm kein
+75:51 
+
+75:51 Farbton weiß abgerissen ist und nur ein
+75:54 
+
+75:54 nur ein ganz kleines bisschen schwarz
+75:57 
+
+75:57 ist hier unten angerissen.
+75:59 
+
+75:59 Was bedeutet das Dreieck links? Wenn das
+76:04 
+
+76:04 auch leuchtet?
+76:05 
+
+76:05 Ah ja, das habe ich vielleicht im
+76:06 
+
+76:06 Histogramm.
+76:07 
+
+76:07 Ja.
+76:07 
+
+76:07 Ja. Okay, das sind Einstellungen, also
+76:10 
+
+76:10 die kann ich anschalten. Wie nennt
+76:12 
+
+76:12 Leitung die Tiefenbeschneidung anzeigen
+76:16 
+
+76:16 und äh Lichterbeschneidung anzeigen. Ich
+76:19 
+
+76:19 kann die anklicken, dann sind die
+76:21 
+
+76:21 aktiviert. Wie? Dann sind die so hell.
+76:24 
+
+76:24 Und während die angeklickt sind, sehe
+76:27 
+
+76:27 ich auf meinem Bild blaue den blauen
+76:29 
+
+76:29 Overlay oder den
+76:32 
+
+76:32 weiß hier schwarz. Also, wenn ich extrem
+76:34 
+
+76:34 mache, dann kann ich jetzt sehen, dass
+76:36 
+
+76:36 da, wo es weiß, äh wo es rot ist,
+76:40 
+
+76:40 wäre pur weiß. Wenn ich das jetzt
+76:42 
+
+76:42 belichte, wäre das die Farbe vom Papier
+76:45 
+
+76:45 und unten, wo es blau ist, ist pur
+76:47 
+
+76:47 schwarz.
+76:49 
+
+76:49 Und tendenziell
+76:52 
+
+76:52 ist immer gewünscht, dass ein bisschen
+76:53 
+
+76:53 Zeichnung, dass Zeichnungen da sind,
+76:55 
+
+76:55 dass ähm dass wir nicht äh ähm weiß
+76:58 
+
+76:58 drucken
+76:60 
+
+76:60 und ne tendenziell gibt ja auch gibt ja
+77:02 
+
+77:02 auch Bilder. Also, wir haben
+77:03 
+
+77:03 Schwarzpunkt und Weißpunkt setzen und
+77:06 
+
+77:06 wie gesagt, die ähm Slider, die die
+77:08 
+
+77:08 Regler für Struktur, Klarheit und Dunst
+77:10 
+
+77:10 entfernen haben in der Schwarz-Weiß
+77:13 
+
+77:13 Fotografie ähm den besonders starken
+77:15 
+
+77:15 Effekt, weil wir besonders stark
+77:16 
+
+77:16 Kontraste wahrnehmen können, wenn es
+77:18 
+
+77:18 eben nur um Helligkeiten geht. Also
+77:19 
+
+77:19 gerade Struktur, Klarheit, Dunst
+77:22 
+
+77:22 entfernen, ähm können ganz nünstliche
+77:24 
+
+77:24 Tools sein, aber wie wir wie wir gesagt
+77:25 
+
+77:25 haben, ähm immer mit Vorsicht zu
+77:28 
+
+77:28 genießen, ähm bis es zum
+77:31 
+
+77:31 Abriss kommt. Wir sehen jetzt hier unten
+77:34 
+
+77:34 äh Dynamik und Sättigung sind gar nicht
+77:36 
+
+77:36 mehr verfügbar, weil wir ja ein
+77:38 
+
+77:38 tatsächliches Schwarz-Weißprofil
+77:39 
+
+77:39 angewendet haben. Also dieses Profil ähm
+77:42 
+
+77:42 äh erlaubt uns gar nicht äh äh Sättigung
+77:46 
+
+77:46 und Dynamik zu setzen. Also die macht
+77:50 
+
+77:50 macht macht dann keinen Sinn mehr mit
+77:51 
+
+77:51 dem Profil.
+77:54 
+
+77:54 Alright, dann ich würde mal vielleicht
+77:56 
+
+77:56 mal ein anderes Beginn. mal hier
+77:57 
+
+77:57 reingehen. Hier haben wir eine klare
+77:58 
+
+77:58 Farbe. Jetzt möchte ich den das nächste
+77:60 
+
+77:60 Tool zeigen.
+78:02 
+
+78:02 Ich beschneid mal eben ein bisschen
+78:03 
+
+78:03 rein.
+78:06 
+
+78:06 Bisschen mehr
+78:09 
+
+78:09 das Bild
+78:11 
+
+78:11 rein. Ich mache auch gerne vielleicht
+78:13 
+
+78:13 mal so eine so eine so eine leichte
+78:16 
+
+78:16 leichten so so eine Standard
+78:19 
+
+78:19 Standardbearbeitung in Farbe und dann
+78:20 
+
+78:20 wandel ich das auch einfach in
+78:22 
+
+78:22 schwarz-weiß um mit einem
+78:23 
+
+78:23 Monochromprofil. Ähm, jetzt bleiben wir
+78:25 
+
+78:25 aber einfach mal bei dem Standard
+78:26 
+
+78:26 Monochromp Profil. Ich habe jetzt nicht
+78:28 
+
+78:28 ein anderes Profil ausgewählt. Das ist
+78:30 
+
+78:30 einfach nur die Standardübersetzung, so
+78:32 
+
+78:32 wie wir es auch besprochen haben. Jetzt
+78:35 
+
+78:35 kann ich trotzdem weiter mit dem Farb
+78:37 
+
+78:37 mit der Farbtemperatur spielen, aber was
+78:38 
+
+78:38 ich euch jetzt zeigen wollte, ist das
+78:39 
+
+78:39 nächste ist der Farbmischer. Und der
+78:42 
+
+78:42 Farbmischer hat sich jetzt umgestellt
+78:44 
+
+78:44 auf schwarz-Weißmischer.
+78:47 
+
+78:47 Also, das Profil hat jetzt ein echtes
+78:49 
+
+78:49 Schwarz-Weißbild gemacht und deswegen
+78:50 
+
+78:50 haben wir jetzt auch nicht mehr äh ähm
+78:52 
+
+78:52 Sättigung
+78:54 
+
+78:54 Helligkeit, was ist äh Farbton
+78:57 
+
+78:57 Sättigung, Helligkeit, sondern wir haben
+78:59 
+
+78:59 jetzt nur noch schwarz-weiß
+79:02 
+
+79:02 ähm schwarz-weiß Mischer. Und was der
+79:05 
+
+79:05 macht ist, der stellt für die
+79:08 
+
+79:08 verschiedenen Farbereiche
+79:10 
+
+79:10 für sind es 8? 1 2 3 4 5 6 7 8
+79:14 
+
+79:14 Farbereiche des Farbkreises kann ich
+79:15 
+
+79:15 jetzt die Helligkeit genauer bestimmen.
+79:20 
+
+79:20 Wenn wir uns erinnern, dieser Wagen
+79:22 
+
+79:22 hier, der war vorher so blau
+79:25 
+
+79:25 und das möchte ich gerne noch noch mal
+79:27 
+
+79:27 wieder ein bisschen mehr rausstellen
+79:28 
+
+79:28 hier in der Fotografie, weil das sonst
+79:29 
+
+79:29 ein bisschen flach ist und deswegen kann
+79:31 
+
+79:31 ich jetzt den Blau Regler nehmen
+79:35 
+
+79:35 und dunkler machen oder heller machen.
+79:38 
+
+79:38 Und jetzt werden alle Blautöne
+79:40 
+
+79:40 entsprechend eingestellt.
+79:47 
+
+79:47 Ähm
+79:50 
+
+79:50 das auch.
+79:53 
+
+79:53 Ja, geht auch.
+79:56 
+
+79:56 Bildschirm.
+79:58 
+
+79:58 Oh, ja, mache ich. Ich habe nur
+79:59 
+
+79:59 reingezoomt, deswegen sehen wir den
+80:00 
+
+80:00 roten Rahmen nicht. Ja, ich teile den
+80:02 
+
+80:02 Bildschirm noch. Wenn ich jetzt aber
+80:04 
+
+80:04 nicht weiß, welcher Farbton das Bild
+80:06 
+
+80:06 vorher hatte, ne? Ich habe das jetzt in
+80:07 
+
+80:07 schwarz-weiß umgewandelt. Dann kann ich
+80:09 
+
+80:09 jetzt hier wild wie wild einfach
+80:10 
+
+80:10 irgendwelche Regler drehen und äh hoffen
+80:12 
+
+80:12 und gucken, dass da irgendwas erscheint
+80:14 
+
+80:14 und irgendwas sich was verändert,
+80:15 
+
+80:15 vielleicht irgendwelche ähm
+80:17 
+
+80:17 Helligkeitstöe.
+80:19 
+
+80:19 Und dafür gibt's hier im Farbmischer ein
+80:20 
+
+80:20 kleines Tool, was man gerne übersieht.
+80:26 
+
+80:26 Das heißt hier schwarzweischmiss zwar
+80:29 
+
+80:29 schwarzweiß Mischung durchziehen im Foto
+80:31 
+
+80:31 anpassen. Wenn ich jetzt also nicht
+80:33 
+
+80:33 genau, ich möchte mich jetzt nicht genau
+80:34 
+
+80:34 drum kümmern, welcher Farbton das jetzt
+80:36 
+
+80:36 genau war. kann ich dieses Tool
+80:38 
+
+80:38 aktivieren. Jetzt kann ich mit meiner
+80:40 
+
+80:40 Maus hier übers Bild gehen und seht ihr,
+80:43 
+
+80:43 wie rechts im Farbmischer
+80:46 
+
+80:46 da so eine so eine Markierung erscheint.
+80:48 
+
+80:48 Wir sehen
+80:50 
+
+80:50 versuchen mal noch mal mal reinzuzoomen.
+80:57 
+
+80:57 Sehen wir das nebeneinander.
+80:60 
+
+80:60 Ups,
+81:01 
+
+81:01 wenn ich jetzt reinzoome. So, also ich
+81:03 
+
+81:03 habe dieses dieses kleine Tool hier
+81:04 
+
+81:04 aktiviert und damit kann ich jetzt, wenn
+81:06 
+
+81:06 ich mit der Maus über das Bild gehe,
+81:08 
+
+81:08 sehe ich jetzt immer hier so ein kleines
+81:09 
+
+81:09 Highlight, ne? Ihr seht da, hier sind
+81:11 
+
+81:11 orange und hier sind Blautöne. Also, da
+81:13 
+
+81:13 wird immer der Regler quasi
+81:14 
+
+81:14 hervorgehoben. Wenn ich jetzt mit der
+81:16 
+
+81:16 Maus klicke und ziehe, also ich habe
+81:18 
+
+81:18 jetzt geklickt mit der Maus und jetzt
+81:20 
+
+81:20 klicke ich, ziehe ich mit meiner Maus
+81:21 
+
+81:21 nach oben
+81:23 
+
+81:23 oder nach unten und so wird dieser
+81:25 
+
+81:25 Farbereich für mich visuell, also ich
+81:28 
+
+81:28 habe meine meine ich gucke auf das Bild,
+81:30 
+
+81:30 ich gucke nicht auf die Regler, ich
+81:31 
+
+81:31 gucke auf die auf das Bild und ziehe
+81:33 
+
+81:33 dann dort die Regler hoch und runter, so
+81:35 
+
+81:35 wie ich das möchte. kann so den den
+81:37 
+
+81:37 Helligkeitswert einstellen. Und was das
+81:40 
+
+81:40 Schöne dabei ist, seht ihr, wie sich
+81:42 
+
+81:42 lila ein bisschen mitbewegt.
+81:45 
+
+81:45 Ups, ups, ups, Entschuldigung. Also ich
+81:47 
+
+81:47 gehe hier rein, wenn ich hier den
+81:49 
+
+81:49 Blauwert hatte
+81:51 
+
+81:51 und runter, seht ihr, wie lila auch ein
+81:53 
+
+81:53 bisschen mitgeht,
+81:55 
+
+81:55 weil anders als wenn ich den Regler
+81:57 
+
+81:57 schiebe
+81:58 
+
+81:58 schaut sich Lightroom an, welche
+81:59 
+
+81:59 Farbkomposition hier ist, weil es ist ja
+82:01 
+
+82:01 nicht pures Blau, das war das da ist
+82:03 
+
+82:03 noch ein bisschen lila drin, also da ist
+82:04 
+
+82:04 ein bisschen was von dem Rotspektrum mit
+82:06 
+
+82:06 drin. Und durch diesen
+82:08 
+
+82:08 Regler auf dem Bild habe ich tatsächlich
+82:10 
+
+82:10 mehr Einfluss oder ähm ich verhindere
+82:15 
+
+82:15 damit auch das Problem, was wir vorhin
+82:17 
+
+82:17 besprochen haben, wenn ich jetzt z.B.
+82:19 
+
+82:19 zwei Farbwerte, also nur einen
+82:20 
+
+82:20 Farbregler mache, dann kann es zu
+82:22 
+
+82:22 solchen Abrissen kommen. Weiß nicht, ob
+82:24 
+
+82:24 ich das jetzt produzieren kann, aber
+82:26 
+
+82:26 vielleicht hier. Wir sehen hier diese
+82:27 
+
+82:27 Wir sehen hier solche Abrisse. So, weil
+82:30 
+
+82:30 das ist wahrscheinlich hier oben genau
+82:31 
+
+82:31 das weiß nicht gelb, rot. Na, das wird
+82:34 
+
+82:34 das wird's jetzt nicht gewesen sein,
+82:36 
+
+82:36 aber ähm dadurch, dass ich wenn ich
+82:38 
+
+82:38 jetzt den Mauszeige wieder nehme auf dem
+82:39 
+
+82:39 Bild, ne, passiert trotzdem. Aber mein
+82:42 
+
+82:42 Punkt ist, dadurch, dass mehrere
+82:43 
+
+82:43 Farbregler Verhältnis
+82:46 
+
+82:46 äh äh bewegt werden, habe ich eine einen
+82:48 
+
+82:48 besseren Einfluss. Also mein mein
+82:52 
+
+82:52 ich stelle tatsächlich alle Farben ein,
+82:54 
+
+82:54 die sich auf diesem Objekt oder auf
+82:56 
+
+82:56 diesem Bild befinden und nicht nur äh
+82:59 
+
+82:59 das, was ich denke, was im Regler ist.
+82:60 
+
+83:00 in dem Fall gelb und gelb und orange für
+83:04 
+
+83:04 die Rückwand. Also, wenn ich hier auf
+83:05 
+
+83:05 der Rückwand bin und so kann ich den
+83:06 
+
+83:06 Kontrast erhöhen zwischen der Wand, die
+83:09 
+
+83:09 ziehe ich ein bisschen hoch, gelb und
+83:10 
+
+83:10 orange. Und den Wagen, den habe ich hier
+83:12 
+
+83:12 mit blau runtergezogen. Zieh ich
+83:13 
+
+83:13 vielleicht wieder ein bisschen hoch,
+83:14 
+
+83:14 damit wir ein bisschen Zeichnung haben,
+83:16 
+
+83:16 damit wir ein bisschen mehr Detail
+83:17 
+
+83:17 sehen. So,
+83:20 
+
+83:20 jetzt kam vorhin direkt die Frage, ob
+83:22 
+
+83:22 ich das auch in der Maske machen kann.
+83:25 
+
+83:25 Ähm, ja, kann ich. Da läuft aber ein
+83:28 
+
+83:28 bisschen anders.
+83:30 
+
+83:30 Äh, wir gucken mal eben
+83:33 
+
+83:33 dieses Bild rein. Wenn ich eine Maske
+83:35 
+
+83:35 mache, sprechen über Masken auch gleich
+83:37 
+
+83:37 noch mal getrennt. Ich mache jetzt mal
+83:39 
+
+83:39 eine Motivmaske
+83:42 
+
+83:42 für das Motiv, ne? Ihr seht, der Elefant
+83:43 
+
+83:43 wurde ausgewählt. Das ist die
+83:45 
+
+83:45 Motivmaske. Hier gibt es keinen, also
+83:47 
+
+83:47 diesen
+83:49 
+
+83:49 äh Farbmischer. Acho, Entschuldigung,
+83:51 
+
+83:51 ich bin ja gar nicht im Farb, ich habe
+83:52 
+
+83:52 noch ein Farbild, schwarz-weißbild Maske
+83:55 
+
+83:55 über das Objekt. Hier gibt es keinen
+83:58 
+
+83:58 Farbmischer in einer Maske, aber es gibt
+84:01 
+
+84:01 die Punktfarbe und die hat tendenziell
+84:03 
+
+84:03 die gleiche die gleiche Auswirkung. Sie
+84:05 
+
+84:05 ist sogar noch flexibler und hat mehr
+84:07 
+
+84:07 Funktionen, mehr Möglichkeiten. Ich kann
+84:09 
+
+84:09 jetzt mit der Punktfarbe das gleiche
+84:11 
+
+84:11 Ergebnis erzielen. Ich kann jetzt sagen,
+84:12 
+
+84:12 ich möchte diese Farbe von dem Elefanten
+84:13 
+
+84:13 auswählen.
+84:16 
+
+84:16 Äh, der ist nicht gesättigt genug. Oh,
+84:21 
+
+84:21 warte, geht das gar nicht mit
+84:22 
+
+84:22 Schwarz-weißbildern?
+84:23 
+
+84:23 Das wäre mir jetzt neu, das wusste ich
+84:25 
+
+84:25 nicht.
+84:27 
+
+84:27 Er sagt, hier kann keine Farbe
+84:28 
+
+84:28 aufgenommen worden. Bitte wähle einen
+84:29 
+
+84:29 gesättigteren Bereich. Er zeigt mir da
+84:32 
+
+84:32 rechts so eine Vorschau an, dass es so
+84:34 
+
+84:34 eine Braunton wäre.
+84:37 
+
+84:37 Wenn ich da klicke, um die Farbe
+84:38 
+
+84:38 aufzunehmen, sagt er mir, er kann das
+84:39 
+
+84:39 nicht.
+84:40 
+
+84:40 Ah, das mir neu. Wenn ich jetzt als
+84:42 
+
+84:42 Farbild mache, also ich weiß als
+84:43 
+
+84:43 Farbild,
+84:44 
+
+84:44 ich das da probiere,
+84:47 
+
+84:47 dann kann ich den Farbton auswählen und
+84:49 
+
+84:49 kann ihn jetzt ähm die Farb
+84:54 
+
+84:54 Richtung bestimmen, also röer oder
+84:56 
+
+84:56 gelber oder eben auch die Helligkeit von
+85:00 
+
+85:00 diesem Farbton bestimmen,
+85:03 
+
+85:03 dass der jetzt, wenn das Bild schon in
+85:05 
+
+85:05 schwarz-weiß war, das nicht machen
+85:07 
+
+85:07 möchte, finde ich jetzt schockierend.
+85:09 
+
+85:09 Ich habe das jetzt Oh, sieht tack gar
+85:11 
+
+85:11 nicht mehr auf.
+85:14 
+
+85:14 Ja, das ein bisschen schwieriger.
+85:19 
+
+85:19 Also dadurch, dass ich ja, also
+85:21 
+
+85:21 vielleicht ist es ja auch, ich habe ja
+85:23 
+
+85:23 hier keine F, also ich meine, ich habe
+85:24 
+
+85:24 jetzt hier eine Maske gemacht über ein
+85:26 
+
+85:26 Objekt, dann kann ich ja auch über
+85:27 
+
+85:27 andere Regler, also ich kann ja auch
+85:28 
+
+85:28 über die Belichtung ähm über die
+85:31 
+
+85:31 Belichtung jetzt die Farbe einstellen.
+85:34 
+
+85:34 Also über maskieren,
+85:37 
+
+85:37 ähm es gibt ja auch Farbmasken,
+85:41 
+
+85:41 also ich kann ja eine Kann ich das
+85:42 
+
+85:42 machen? Kann ich Farbmasken anlegen auf
+85:43 
+
+85:43 dem schwarz-weißbild? Ja, also ich habe
+85:45 
+
+85:45 hier einen Farbereich ausgewählt.
+85:48 
+
+85:48 So, jetzt habe ich hier so diesen
+85:49 
+
+85:49 braunen Farbereich ausgewählt und den
+85:52 
+
+85:52 kann ich jetzt auch so verändern. Äh,
+85:54 
+
+85:54 ich bin schockiert, dass der Farbmisch
+85:57 
+
+85:57 die Punktfarbe nicht funktioniert,
+85:59 
+
+85:59 während das Bildschwarz-weiß ist.
+86:01 
+
+86:01 Trotzdem
+86:03 
+
+86:03 bitte waszeich.
+86:08 
+
+86:08 Ja, bin ich bei dir. Also, aber
+86:10 
+
+86:10 tendenziell, also die Frage war ja, geht
+86:11 
+
+86:11 das auch im Maskieren? Äh tendenziell
+86:13 
+
+86:13 schon, ich sag das vor allem, weil ähm
+86:15 
+
+86:15 das ein großes ähm ein großes Thema war.
+86:18 
+
+86:18 ähm weil wir ja äh ganz lange haben äh
+86:21 
+
+86:21 unsere User danach gefragt, doch bitte
+86:23 
+
+86:23 den Farbmischer ins Maskieren
+86:26 
+
+86:26 einzufügen. Und jetzt haben wir die
+86:27 
+
+86:27 Punktfarbe ins Maskieren eingefügt und
+86:29 
+
+86:29 damit ähm äh äh kann ich arbeiten.
+86:36 
+
+86:36 Ja, also ich habe jetzt hier lass mal
+86:39 
+
+86:39 gucken, ob das auch um schwarz-weiß
+86:40 
+
+86:40 geht.
+86:42 
+
+86:42 Äh ich mach das Bild erstmal wieder
+86:43 
+
+86:43 konvertiere ich in schwarz-weiß. gehe
+86:45 
+
+86:45 ich ins Maskieren
+86:47 
+
+86:47 und dann gibt es hier diese
+86:49 
+
+86:49 verschiedenen Arten von Masken
+86:53 
+
+86:53 und da unten gibt's die Bereichs
+86:54 
+
+86:54 Bereichsmaske, da gibt's zwei oder drei
+86:57 
+
+86:57 Masken.
+86:58 
+
+86:58 Da gibt's die Farbereichsmaske.
+87:01 
+
+87:01 Ich die anlege
+87:03 
+
+87:03 und fragt der jetzt nach hier klicke auf
+87:04 
+
+87:04 eine beliebige Stelle, um Farben
+87:08 
+
+87:08 so zu testen. Weiß nicht, was das heißt,
+87:09 
+
+87:09 aber jetzt fragt er mich. Also, er sagt
+87:11 
+
+87:11 jetzt, welche Farbe möchte ich denn
+87:12 
+
+87:12 aufnehmen? Welche Farbe möchte ich
+87:14 
+
+87:14 maskieren? Und dann mache ich immer
+87:16 
+
+87:16 gerne so ein kleines Rechteck, weil das
+87:17 
+
+87:17 dann nicht nur genau den Pixel macht,
+87:19 
+
+87:19 sondern jetzt so eine gemittelte Farbe
+87:20 
+
+87:20 über diese Töne.
+87:23 
+
+87:23 Und jetzt äh sind diese braunen Töne
+87:26 
+
+87:26 hier ausgewählt. Die tauchen natürlich
+87:27 
+
+87:27 auch hier überall im Hintergrund auf.
+87:30 
+
+87:30 Das kann ich dann
+87:32 
+
+87:32 im Maske gibt's diesen Regler
+87:35 
+
+87:35 eingrenzen. Dann kann ich den Farbereich
+87:37 
+
+87:37 weiter eingrenzen. Also genau die Farbe,
+87:39 
+
+87:39 die ich ausgewählt habe oder doch auch
+87:41 
+
+87:41 äh Farben nebenan. Jetzt kann ich genau
+87:44 
+
+87:44 die Farbe auswählen von dem Elefanten
+87:47 
+
+87:47 und ich kann natürlich jetzt auch noch
+87:49 
+
+87:49 hier mit subtrahieren arbeiten und dann
+87:51 
+
+87:51 die Sachen hier rausnehmen und das Öchen
+87:53 
+
+87:53 hier mit reinnehmen. In dem Fall weiß
+87:56 
+
+87:56 ich jetzt nicht, in dem Fall würde ich
+87:57 
+
+87:57 glaube ich eher mit einer Objektmaske
+87:58 
+
+87:58 arbeiten als mit einer Farbmaske, aber
+88:00 
+
+88:00 theoretisch geht das auch. Also
+88:01 
+
+88:01 Farbereich
+88:03 
+
+88:03 Farbereichsmasken gehen auch in
+88:05 
+
+88:05 Schwarz-Weiß Bildern und der selektiert
+88:08 
+
+88:08 auf der Grundlage des Farbfotos, nicht
+88:10 
+
+88:10 des Helligkeits. Es gibt aber auch wie
+88:14 
+
+88:14 gerade eben schon einmal erwähnt die den
+88:17 
+
+88:17 Lominanzbereich, den ich auswählen kann.
+88:19 
+
+88:19 Jetzt sind wir schon tief im Maskieren
+88:20 
+
+88:20 drin, aber jetzt werden wir schon drüber
+88:22 
+
+88:22 sprechen. Der der Lominanzbereich ist
+88:24 
+
+88:24 auch ein, also es ist dann schon höchste
+88:27 
+
+88:27 Qualität vom Maskieren. Ich kann auch
+88:29 
+
+88:29 eine Luminanzmaske anlegen und in dem
+88:31 
+
+88:31 Fall fragt ihr mich: "Hey, welchen
+88:32 
+
+88:32 Helligkeitsbereich möchtest du
+88:34 
+
+88:34 auswählen?" Jetzt kann ich auch hier
+88:36 
+
+88:36 z.B., Wenn ich den alles dieses dieses
+88:40 
+
+88:40 dieses nebelige, das helle, also wenn
+88:41 
+
+88:41 ich jetzt auch hier so ein Rechteck
+88:42 
+
+88:42 ziehe, sage ich möchte jetzt diesen
+88:44 
+
+88:44 Helligkeitsbereich auswählen.
+88:47 
+
+88:47 Hat er hier zeigt ihr mir jetzt visuell
+88:49 
+
+88:49 an, was das ist. Also alles von ganz
+88:51 
+
+88:51 weiß, von ganz hell bis so. Ich kann es
+88:54 
+
+88:54 auch noch justieren, wie viel also wie
+88:57 
+
+88:57 wie die wie die äh äh wie heißt das?
+89:00 
+
+89:00 Feather, also wie die wie weich die
+89:03 
+
+89:03 Kante ist von meinem ausgewählten
+89:05 
+
+89:05 Farbereich. Und dann kann ich den
+89:07 
+
+89:07 Farbereich, den ich jetzt maskiert habe,
+89:10 
+
+89:10 einzeln bearbeiten. Jetzt kann ich z.
+89:11 
+
+89:11 St. die Helligkeit, seht ihr, die
+89:13 
+
+89:13 Helligkeit einstellen von nur diesem
+89:16 
+
+89:16 Farbereich,
+89:18 
+
+89:18 also Entschuldigung, nur von diesem
+89:19 
+
+89:19 Helligkeitsbereich.
+89:22 
+
+89:22 Was natürlich auch ein, also muss man ar
+89:23 
+
+89:23 aufpassen. Ihr seht ja hier, das ist
+89:24 
+
+89:24 quasi hier. Hier wird's mathematisch äh,
+89:28 
+
+89:28 also es ist quasi invertiert, also
+89:29 
+
+89:29 mathematisch äh sind wir haben wir uns
+89:32 
+
+89:32 überschlagen äh von der Helligkeit äh
+89:34 
+
+89:34 her. Wir sind also dunkler als die
+89:35 
+
+89:35 Umgebung geworden, aber hier kann man
+89:37 
+
+89:37 auch so ein paar Prozente rausholen, ähm
+89:39 
+
+89:39 reinholen.
+89:42 
+
+89:42 So eine Luminanzmaske finde ich ist aber
+89:44 
+
+89:44 schon, also da muss man wirklich äh ja,
+89:47 
+
+89:47 da muss man sich muss man vorsichtig mit
+89:49 
+
+89:49 arbeiten und sich gut mit auskennen, die
+89:50 
+
+89:50 auch gezielt gut einzusetzen. Ähm man
+89:54 
+
+89:54 kann sonst auch viel viel schon
+89:55 
+
+89:55 erreichen über die ähm anderen
+89:57 
+
+89:57 Helligkeitsregler, ne? Über die Lichter
+89:59 
+
+89:59 z.B. Also die die Lichter, die ja auch
+90:02 
+
+90:02 schon die äh die hellen Bereiche z.B.
+90:05 
+
+90:05 einstellen.
+90:11 
+
+90:11 Jetzt kom jetzt sind wir kurz maskieren
+90:13 
+
+90:13 gegangen.
+90:14 
+
+90:14 Okay, wir haben über den Farbmischer
+90:16 
+
+90:16 gesprochen. Das war eigentlich das äh
+90:17 
+
+90:17 das Wichtige. Jetzt äh wollte ich euch
+90:19 
+
+90:19 noch sagen, wir haben vorhin über die
+90:20 
+
+90:20 Wahrnehmung gesprochen von Helligkeiten.
+90:23 
+
+90:23 Ähm wenn wir jetzt noch mal zu einem
+90:25 
+
+90:25 Bild gehen hier, das vielleicht ein
+90:26 
+
+90:26 bisschen weiß hat oder sehr hell ist.
+90:31 
+
+90:31 Jetzt ähm
+90:34 
+
+90:34 ist es ganz gucken wir jetzt gucken wir
+90:36 
+
+90:36 hier auf dem Bildschirm, gucken uns das
+90:38 
+
+90:38 Bild an und es wird vielleicht später
+90:40 
+
+90:40 auf weißem Papier gedruckt mit einem
+90:42 
+
+90:42 weißen Passu
+90:44 
+
+90:44 und
+90:45 
+
+90:45 das hat einen ganz großen Einfluss
+90:47 
+
+90:47 darauf, wie wir die Helligkeit hier in
+90:49 
+
+90:49 dem Bild wahrnehmen. Und dann gibt es
+90:50 
+
+90:50 eine ganz wichtige Einstellung, die ihr
+90:53 
+
+90:53 mit der ihr spielen müsst in Lightroom,
+90:54 
+
+90:54 je nachdem wie ihr eure Bilder anschauen
+90:56 
+
+90:56 wollt. Ich habe mit der rechten
+90:57 
+
+90:57 Maustaste hier auf die Hintergrundfarbe
+90:59 
+
+90:59 geklickt.
+91:00 
+
+91:00 und kann jetzt hier einstellen, wie
+91:03 
+
+91:03 möchte ich mir dieses Bild anzeigen
+91:04 
+
+91:04 lassen, also auf welche in welcher Art
+91:07 
+
+91:07 von Umgebung. Ich kann es auf weiß
+91:09 
+
+91:09 stellen
+91:11 
+
+91:11 und wir sehen plötzlich, wie dunkel,
+91:13 
+
+91:13 also wie grau das plötzlich geworden
+91:14 
+
+91:14 ist, ne? was vorher sehr hell und weiß
+91:17 
+
+91:17 erschien und jetzt, wenn ich weiß, ich
+91:18 
+
+91:18 will das als Passpart entwickeln, dann
+91:21 
+
+91:21 kann ich hier jetzt viel eher auch
+91:22 
+
+91:22 diesen Randbereich, ich möchte gerade
+91:23 
+
+91:23 noch ein bisschen Zeichnung hier im
+91:26 
+
+91:26 Hintergrund haben. Also natürlich ist
+91:27 
+
+91:27 das seinem Gesicht viel zu hell, aber
+91:29 
+
+91:29 mein Punkt ist jetzt hier, ich will euch
+91:31 
+
+91:31 zeigen, äh, dass ich jetzt einschätzen
+91:33 
+
+91:33 kann, weil wenn ich das nämlich hier auf
+91:36 
+
+91:36 dunkelgrau stelle
+91:38 
+
+91:38 oder noch auf schwarz, dann sieht das
+91:40 
+
+91:40 schon fast weiß aus hier.
+91:43 
+
+91:43 Aber je nachdem, ne, wenn ihr dann jetzt
+91:45 
+
+91:45 auch ein schwarzes Passu oder irgendwie
+91:46 
+
+91:46 das Bild anders entwickelt oder wenn ihr
+91:48 
+
+91:48 gerade Lowy Fotografie macht im
+91:50 
+
+91:50 dunkleren Bereich, dann ist es sehr
+91:51 
+
+91:51 interessant, sich das Bild auch auf
+91:54 
+
+91:54 schwarz, wenn ihr jetzt auch auf dem
+91:54 
+
+91:54 schwarzen Untergrund das Bild ausstellen
+91:56 
+
+91:56 wollt, dann könnt ihr das hier schnell
+91:58 
+
+91:58 simulieren, habt die Wahl zwischen
+91:60 
+
+91:60 verschiedenen Grautönen. Oft ist der
+92:02 
+
+92:02 Mittelgrau einfach auch natürlich ein
+92:03 
+
+92:03 guter Mittelweg. Ähm, aber wie gesagt,
+92:06 
+
+92:06 wir unsere Wahrnehmung der Helligkeit
+92:09 
+
+92:09 ist extrem davon beeinflusst, wie in
+92:11 
+
+92:11 welchem Umfang Umfeld, welche Umgebung
+92:13 
+
+92:13 das Bild dargestellt wird.
+92:14 
+
+92:14 In welchen Bereich hast du geklickt,
+92:16 
+
+92:16 bitte? Welchen
+92:17 
+
+92:17 außerhalb des Bildes?
+92:21 
+
+92:21 Genau, also das Genau, also da, wo das
+92:24 
+
+92:24 Bild, wo das Bild angezeigt wird, da
+92:27 
+
+92:27 außerhalb rechts geklickt weiß, gibt's
+92:30 
+
+92:30 auch in Photoshop auch außerhalb des
+92:32 
+
+92:32 Bildes. Rechts klicken kann man
+92:34 
+
+92:34 einstellen. Im Photoshop kann man sogar
+92:36 
+
+92:36 pink, also eine eigene Farbe einstellen,
+92:39 
+
+92:39 äh wenn man will.
+92:41 
+
+92:41 Wenn wir jetzt gerade schon mal hier
+92:43 
+
+92:43 sind,
+92:45 
+
+92:45 ich mal auf schwarz gestellt, weil jetzt
+92:47 
+
+92:47 äh möchte ich über die Gradationskurve
+92:49 
+
+92:49 sprechen.
+92:53 
+
+92:53 Ah, nee, noch was anderes, bevor wir das
+92:54 
+
+92:54 machen. Ähm,
+92:58 
+
+92:58 Gradationskurve ist dann schon so next
+93:01 
+
+93:01 level. Auch noch ein anderer ähm Punkt,
+93:03 
+
+93:03 um so zu gucken, äh wie sich das Bild
+93:06 
+
+93:06 entwickelt hat, ist äh ihr kennt ja hier
+93:09 
+
+93:09 den vorher nachher, ne, diese diese
+93:12 
+
+93:12 Seiten, diese äh diese Ansicht
+93:16 
+
+93:16 ähm vorher nachher
+93:18 
+
+93:18 zu [räuspern] gucken, wie sich das Bild
+93:19 
+
+93:19 entwickelt hat.
+93:21 
+
+93:21 Jetzt hat ihr natürlich in vorher nimmt
+93:23 
+
+93:23 ihr jetzt wie das Bild halt aus der
+93:24 
+
+93:24 Kamera rauskam, jetzt ist es noch Farbe.
+93:26 
+
+93:26 Ich möchte aber vielleicht wissen, wie
+93:29 
+
+93:29 das Bild sich in der
+93:30 
+
+93:30 Schwarz-Weißentwicklung
+93:31 
+
+93:31 entwickelt hat, also als ich mein erstes
+93:33 
+
+93:33 Profil ausgewählt habe,
+93:36 
+
+93:36 wie es da wie es damals aussah.
+93:38 
+
+93:38 Und jetzt es gibt die Möglichkeit
+93:41 
+
+93:41 in Lightroom
+93:44 
+
+93:44 ähm gibt's ja auf der wenn ich hier auf
+93:46 
+
+93:46 der linken Seite die das Menü oder das
+93:49 
+
+93:49 das Panel aufklappe, gibt's ja das
+93:52 
+
+93:52 Protokoll. Das Protokoll führt ja
+93:54 
+
+93:54 Protokoll über jede Bearbeitung, die ich
+93:56 
+
+93:56 an dem Bild gemacht habe, ne? Über die
+93:59 
+
+93:59 über die über die ganze ganze
+94:01 
+
+94:01 Bearbeitung hinweg. Und eins von diesen
+94:03 
+
+94:03 Bearbeitungsschritten
+94:05 
+
+94:05 war der Schritt, wo ich das Bild in
+94:07 
+
+94:07 Schwarz-weiß umgewandelt habe. Der
+94:09 
+
+94:09 letzte Schritt, also der Schritt, an dem
+94:11 
+
+94:11 ich wo ich das Bild zum ersten Mal in
+94:12 
+
+94:12 schwarz-weiß umgewandelt habe. Das hier
+94:14 
+
+94:14 war dann dieser dieser Zustand wieder,
+94:16 
+
+94:16 der jetzt rechts angezeigt wird als
+94:17 
+
+94:17 Vorschau. Jetzt kann ich hier klicken,
+94:19 
+
+94:19 also auf diesem Protokollschritt,
+94:22 
+
+94:22 wo ich das Bild umgewandelt habe, wenn
+94:24 
+
+94:24 ich schwarz weiß, ne? Wir haben es ja
+94:25 
+
+94:25 ein paar mal umgewandelt, aber das
+94:26 
+
+94:26 letzte Mal, wo ich es umgewandelt habe,
+94:28 
+
+94:28 kann ich jetzt hier mit der rechten
+94:29 
+
+94:29 Maustaste klicken und sagen, diesen
+94:31 
+
+94:31 Protokollschritt
+94:33 
+
+94:33 zeigt mir diese Bearbeitung als den
+94:35 
+
+94:35 vorherzustand an.
+94:38 
+
+94:38 Und jetzt kann ich gezielter, das kann
+94:40 
+
+94:40 ich mit jedem Schritt machen. Jetzt kann
+94:42 
+
+94:42 ich gezielter vergleichen, wie sah das
+94:44 
+
+94:44 Bild aus, als ich es einfach nur in
+94:46 
+
+94:46 schwarz-weiß umgewandelt habe und dann
+94:48 
+
+94:48 als ich meine ähm meine manuelle
+94:51 
+
+94:51 Bearbeitung gemacht habe. So könnt ihr,
+94:53 
+
+94:53 wenn ihr jetzt dann irgendwie merkt, ah,
+94:55 
+
+94:55 jetzt habt ihr mitm Farbmischer
+94:56 
+
+94:56 rumgespielt und dann wollt ihr mal
+94:58 
+
+94:58 gucken, wie sah das Bild vor dem
+94:59 
+
+94:59 Farbmischer aus, dann werdet ihr den,
+95:02 
+
+95:02 also wenn wir noch zu dem anderen Bild
+95:03 
+
+95:03 gehen, hier findet ihr auch im Protokoll
+95:10 
+
+95:10 die ganzen Tonwertkorrekturen hier. Und
+95:13 
+
+95:13 jetzt gehen wir mal dahin, wo wir zum
+95:14 
+
+95:14 letzten Mal mit dem Tonwert äh äh
+95:16 
+
+95:16 gespielt haben. Machen den
+95:18 
+
+95:18 Protokollschritt als vorher. Und jetzt
+95:21 
+
+95:21 kann ich vergleichen. Das war jetzt, das
+95:23 
+
+95:23 ist jetzt ein Vergleich, wie das Bild
+95:26 
+
+95:26 aussieht ohne meine Farbmischerkorrektur
+95:29 
+
+95:29 und mit meiner Farbmischerkorrektur,
+95:31 
+
+95:31 also mit der aktuellen. Rechts ist die
+95:32 
+
+95:32 aktuelle Bearbeitung
+95:35 
+
+95:35 und links war bevor ich mit dem äh
+95:37 
+
+95:37 schwarz-Weiß gearbeitet habe. Also, wenn
+95:39 
+
+95:39 ihr verschiedene Dinge ausprobiert und
+95:42 
+
+95:42 ne verschiedene Methoden ausp, dann
+95:44 
+
+95:44 könnt ihr so vergleichen, war es mal
+95:46 
+
+95:46 besser vorher oder ist es jetzt besser?
+95:51 
+
+95:51 Also, dieser dieser Modus
+95:54 
+
+95:54 ähm dieser Vergleichsmodus ist hier
+95:57 
+
+95:57 unten in der Toolbar zwischen du kannst
+95:59 
+
+95:59 umschalten zwischen der Lupenansicht,
+96:01 
+
+96:01 dass es das aktuelle Bild ist und der,
+96:05 
+
+96:05 wie heißt das hier? Vergleichsansicht
+96:07 
+
+96:07 wahrscheinlich
+96:11 
+
+96:11 zwischen vorher und nachher Ansicht. Und
+96:14 
+
+96:14 wenn du die ausgewählt hast, dann siehst
+96:15 
+
+96:15 du immer vorher nachher, also das
+96:17 
+
+96:17 aktuelle und links das vorher und dann
+96:18 
+
+96:18 kannst du wieder umschalten hier. Ich
+96:19 
+
+96:19 glaube Y ist der Nee, D ist Develop,
+96:24 
+
+96:24 also entwickeln und der vorher nachher,
+96:26 
+
+96:26 also hat keinen Keyboard, aber so da
+96:29 
+
+96:29 schalte ich um. Kann ich auch
+96:31 
+
+96:31 umschalten, ob ich es ähm
+96:33 
+
+96:33 so so vergleichen möchte. Also, man kann
+96:35 
+
+96:35 auch einstellen, wie man sich das Bild
+96:37 
+
+96:37 angucken möchte. Man kann z.B. So eine
+96:41 
+
+96:41 äh das kann manchmal hilfreich sein, äh
+96:44 
+
+96:44 die Pixel so direkt miteinander zu
+96:45 
+
+96:45 vergleichen. Ähm oder oben und unten
+96:47 
+
+96:47 getrennt, je nachdem was euch besser
+96:49 
+
+96:49 passt. So getrennt oder so
+96:51 
+
+96:51 nebeneinander.
+96:57 
+
+96:57 Alr, dann
+97:01 
+
+97:01 guck auf die Uhr. Ich mache noch zwei
+97:02 
+
+97:02 noch zwei Features und dann vielleicht
+97:04 
+
+97:04 je nachdem, wenn jemand noch eine Frage
+97:05 
+
+97:05 hat. Ähm, ich würde jetzt gerne noch mal
+97:07 
+
+97:07 die Kadationskurve ansprechen und dann
+97:10 
+
+97:10 noch mal kurz über das Light Painting
+97:11 
+
+97:11 oder dieses dieses Painting mit dem mit
+97:13 
+
+97:13 dem, was wir da auf der Land Landschaft
+97:15 
+
+97:15 Landschaftsbild gesehen haben
+97:16 
+
+97:16 [schnauben] machen. Jetzt die
+97:18 
+
+97:18 Gradationskurve
+97:20 
+
+97:20 ist ist eigentlich also ist der ähm
+97:27 
+
+97:27 es gibt viel es gibt viel Wissen und
+97:30 
+
+97:30 Unwissen und und falsches Wissen über
+97:32 
+
+97:32 Dekadationskurve,
+97:34 
+
+97:34 aber äh vielleicht zum schnellen
+97:36 
+
+97:36 Verständnis, wenn ihr an den Reglern
+97:38 
+
+97:38 arbeitet hier, Lichter, Tiefen, weiß und
+97:40 
+
+97:40 schwarz, dann verändert ihr
+97:44 
+
+97:44 den Kontrastbereich, also die die
+97:46 
+
+97:46 Trennung zwischen Hellig keit und dunkel
+97:48 
+
+97:48 äh Dunkelheit in diesen einzelnen
+97:50 
+
+97:50 Bereichen, in den hellen Bereichen, in
+97:51 
+
+97:51 den dunklen Bereichen. Das gleiche macht
+97:53 
+
+97:53 die Gradationskurve auch.
+97:56 
+
+97:56 Es ist einfach eine andere Art und Weise
+97:60 
+
+97:60 die Sachen darzustellen und das was ihr
+98:02 
+
+98:02 in der Katationskurve machen könnt ist
+98:04 
+
+98:04 immer viel genauer und detaillierter und
+98:05 
+
+98:05 ihr habt vollen Zugang, vollen Zugriff
+98:07 
+
+98:07 auf auf die gesamte Tonwert, auf den
+98:09 
+
+98:09 gesamten Tonwert, wo die Regler oben ähm
+98:13 
+
+98:13 begrenzt sind, sodass man auch keine
+98:15 
+
+98:15 keine schlimmen Fehler begehen kann,
+98:16 
+
+98:16 weil man kann in der Gradationskurve
+98:17 
+
+98:17 auch viel ähm viel missbauen, viel äh
+98:21 
+
+98:21 viel umstellen und
+98:24 
+
+98:24 was ja so typisch kennt in der
+98:25 
+
+98:25 Gradationskurve kann ich diese Kurve,
+98:28 
+
+98:28 die nominal quasi einfach von unten
+98:31 
+
+98:31 links nach oben rechts geht. Das ist wie
+98:33 
+
+98:33 auch wie eine Art Diagramm. Also der der
+98:37 
+
+98:37 Wert hier unten ist äh Dunkelheit und
+98:39 
+
+98:39 Helligkeit und das gleiche gilt von hier
+98:41 
+
+98:41 auch Dunkelheit und Helligkeit. Und dann
+98:43 
+
+98:43 kann ich, wenn ich jetzt z.B. eine
+98:44 
+
+98:44 S-Kurve mache, wie ihr das kennt, schon
+98:46 
+
+98:46 oft gesehen habt, dann erhöhe ich quasi
+98:48 
+
+98:48 auch nur den Kontrast und das ist genau
+98:50 
+
+98:50 das gleiche, was der Kontrastregler auch
+98:52 
+
+98:52 machen würde.
+98:54 
+
+98:54 Der hat dann vielleicht ein bisschen
+98:56 
+
+98:56 anderen Algorithmus, der würde
+98:58 
+
+98:58 vielleicht die Punkte ein bisschen
+98:59 
+
+98:59 anders setzen, aber das ist ähm
+99:02 
+
+99:02 klassischerweise was Kontrast
+99:04 
+
+99:04 Kontrasterhöhung macht, eine S-Kurve,
+99:06 
+
+99:06 ne? Ich sage, ich möchte die schwarzen
+99:08 
+
+99:08 Bereiche nach unten ziehen, schwerzer
+99:10 
+
+99:10 machen und die helleren Bereiche nach
+99:12 
+
+99:12 oben ziehen, heller machen. Ganz
+99:14 
+
+99:14 klassische Kontrasteinstellung.
+99:17 
+
+99:17 Ja.
+99:34 
+
+99:34 Hier ist mittler Kontrast. starker
+99:36 
+
+99:36 Kontrast, kann man sogar sich anzeigen
+99:38 
+
+99:38 lassen. Ähm jetzt den Punkt, den ich
+99:41 
+
+99:41 vorhin ansprechen wollte mit dem ähm
+99:43 
+
+99:43 also, weil wir ja nur mit Farbwerten
+99:44 
+
+99:44 arbeiten, das geht, sorry, weil wir nur
+99:46 
+
+99:46 mit Helligkeitswerten arbeiten. Was ich
+99:48 
+
+99:48 hier zeige, kann man auch machen mit
+99:49 
+
+99:49 einem Farbild, aber es kommt besonders
+99:51 
+
+99:51 stark rüber bei Schwarz-weiß Fotografie
+99:53 
+
+99:53 und das ist die ähm die Kurve anzuheben.
+99:56 
+
+99:56 Ich kann nämlich tatsächlich auch den
+99:58 
+
+99:58 unteren Punkt nehmen äh und verschieben.
+100:01 
+
+100:01 Das vergisst man vielleicht manchmal
+100:02 
+
+100:02 oder weiß man weiß man nicht unbedingt.
+100:04 
+
+100:04 Ups. Wenn ich den Punkt nehme, ich nehme
+100:07 
+
+100:07 den jetzt einfach mal und hochschiebe,
+100:10 
+
+100:10 seht ihr, wie einfach alles, was vorher
+100:13 
+
+100:13 schwarz war,
+100:16 
+
+100:16 grau werden muss. Es gibt einfach kein
+100:18 
+
+100:18 pures Schwarz mehr. Und das gleiche kann
+100:20 
+
+100:20 ich von der anderen Seite machen, von
+100:21 
+
+100:21 oben und hol das Weiß runter. Ne, ihr
+100:23 
+
+100:23 seht auch im Histogramm, das Histogramm
+100:25 
+
+100:25 wird wie so zusammengequetscht, wieso
+100:27 
+
+100:27 zusammengeschoben.
+100:29 
+
+100:29 So verringere ich sogar technisch den
+100:31 
+
+100:31 Kontrast, weil ich die Kurve flacher
+100:32 
+
+100:32 mache. Aber das Spannende, das Schöne
+100:35 
+
+100:35 ist, wenn man das gezielt einsetzt,
+100:38 
+
+100:38 ne? Ich kann ja mal, ich mach's mal
+100:41 
+
+100:41 mach mal ganz deutlich. Wir machen mal
+100:43 
+
+100:43 was, wo wo es viel schwarz gibt. So,
+100:46 
+
+100:46 sein sein sein Anzug ist jetzt sehr
+100:48 
+
+100:48 schwarz und wir machen was, wo es viel
+100:49 
+
+100:49 weiß gibt. So, hier bricht weiß aus, ne?
+100:52 
+
+100:52 Wenn wir auch gucken, da bricht das weiß
+100:54 
+
+100:54 aus. Wenn ich jetzt die Gradationskurve
+100:56 
+
+100:56 nehme und ich setze mir hier mal so ein
+100:58 
+
+100:58 paar Kontrollpunkte, die fix sind, also
+101:01 
+
+101:01 diese Punkte auf der Kurve habe ich
+101:03 
+
+101:03 jetzt gesetzt, festgesetzt, habe
+101:04 
+
+101:04 reingeklickt und wenn ich jetzt den
+101:06 
+
+101:06 Punkt hier unten anhebe,
+101:09 
+
+101:09 dann wird aus diesem Schwarz hier ein
+101:12 
+
+101:12 Dunkelgrau, während die mittleren Töne
+101:14 
+
+101:14 gleich bleiben. Also, die habe ich nicht
+101:16 
+
+101:16 verändert tendenziell, also nicht so
+101:18 
+
+101:18 stark, ne? der versucht natürlich die
+101:20 
+
+101:20 Kurve schön rund zu machen gleich mal,
+101:22 
+
+101:22 aber so habe ich das haben wir vorhin
+101:23 
+
+101:23 gesehen, diesen äh schwarzton angehoben.
+101:26 
+
+101:26 Wenn ich jetzt wieder mir die
+101:27 
+
+101:27 Bildvorschau auf
+101:31 
+
+101:31 auf schwarz stelle, sehen wir, was da
+101:34 
+
+101:34 passiert. Wir haben kein pures Schwarz
+101:36 
+
+101:36 mehr in dem Bild, sondern haben jetzt so
+101:38 
+
+101:38 ein dunkles Grau. Das ist jetzt sehr
+101:40 
+
+101:40 extrem, das kommt ganz auf den Geschmack
+101:42 
+
+101:42 an, aber hier kann man so ein bisschen
+101:43 
+
+101:43 spielen und das anheben. Das kann man
+101:46 
+
+101:46 mit den anderen Reglern nicht machen.
+101:47 
+
+101:47 Das ist also Teil der Gradationskurve,
+101:50 
+
+101:50 den man nicht über die Regler ähm
+101:52 
+
+101:52 erzielen kann, sondern es geht nur über
+101:54 
+
+101:54 die Gradationskurve.
+101:59 
+
+101:59 Ja, weiß hochziehen, schwarz
+102:02 
+
+102:02 runterziehen. Was ist da der
+102:03 
+
+102:03 Unterschied?
+102:08 
+
+102:08 Ähm, ich versuch's gleich noch mal zu
+102:09 
+
+102:09 erklären. Okay, ich mer ich merke mir
+102:10 
+
+102:10 die Frage. Okay, ich versuch's gleich
+102:11 
+
+102:11 noch mal zu erklären. Ich will noch noch
+102:13 
+
+102:13 zum nur zeigen zum Abschluss auf der
+102:15 
+
+102:15 anderen Seite. Wenn ich jetzt den
+102:16 
+
+102:16 Weißpunkt nehme und runterziehe, damit
+102:20 
+
+102:20 bestimme ich, dass es in dem Bild kein
+102:22 
+
+102:22 pures Weiß mehr geben kann. Also, wenn
+102:23 
+
+102:23 ich jetzt auf mir das Bild auf weiß
+102:24 
+
+102:24 anschaue, dann ist der hellste Teil von
+102:26 
+
+102:26 dem Bild äh nicht mehr weiß.
+102:30 
+
+102:30 Und so kann ich mir z.B. auch, also wenn
+102:32 
+
+102:32 man es jetzt mal super extrem macht,
+102:34 
+
+102:34 kann ich mir das Bild so beschneiden.
+102:36 
+
+102:36 Das ist jetzt ist sehr sehr stilistisch
+102:39 
+
+102:39 äh sehr [schnauben] äh sehr intensiv,
+102:42 
+
+102:42 aber so kann ich, wenn ich mir das z.B.
+102:43 
+
+102:43 auch als Preset speichere, kann ich das
+102:46 
+
+102:46 Preset anwenden und habe z.B. egal wie
+102:47 
+
+102:47 meine Helligkeit oder meine Bilder
+102:49 
+
+102:49 bearbeitet sind, immer sichergestellt,
+102:50 
+
+102:50 dass z.B. Wenn ich eine Bilderie
+102:52 
+
+102:52 entwickle, wo ich sicherstellen will,
+102:54 
+
+102:54 dass mein Schwarz immer 80% schwarz ist
+102:56 
+
+102:56 und nicht 100% schwarz, kann ich über
+102:58 
+
+102:58 die Kadationskurve, wenn ich die
+102:59 
+
+102:59 anwende, über mehrere Bilder alle meine
+103:01 
+
+103:01 Bilder gleich den den Schwarzpunkt
+103:02 
+
+103:02 gleich aussehen lassen.
+103:06 
+
+103:06 Die Frage vorhin,
+103:09 
+
+103:09 die Frage kam zu den ähm zu den Reglern.
+103:15 
+
+103:15 Ähm,
+103:19 
+
+103:19 ich gehe mal wieder so eine so eine
+103:20 
+
+103:20 mittlere Bearbeitung. So, jetzt haben
+103:21 
+
+103:21 wir das Histogramm ist relativ
+103:23 
+
+103:23 gleichmäßig verteilt. Deine Frage war,
+103:27 
+
+103:27 was der Unterschied ist zwischen den
+103:28 
+
+103:28 Reglern und dem Gradationskurve. Kannst
+103:31 
+
+103:31 du es noch mal sagen?
+103:35 
+
+103:35 Ja.
+103:37 
+
+103:37 Ja.
+103:43 
+
+103:43 Ja. Ja. Okay. Okay. Also diese vier
+103:46 
+
+103:46 Regler, Tiefen, sorry, Lichter. Guck
+103:49 
+
+103:49 mal, seht ihr das? Wenn ich mit der Maus
+103:51 
+
+103:51 drüber fahre hier, achte mal aufs
+103:55 
+
+103:55 Histogramm da oben. Im Histogramm wird
+103:57 
+
+103:57 dieser Bereich
+103:59 
+
+103:59 äh angezeigt. Dann gehe ich ins Weiß,
+104:02 
+
+104:02 ist der Bereich nebenend dran. Also, das
+104:04 
+
+104:04 sind die das ist der weiße Bereich, das
+104:06 
+
+104:06 ist der Lichter Bereich. Dann haben wir
+104:08 
+
+104:08 den tiefen Bereich, den Schwarzbereich
+104:10 
+
+104:10 ganz außen da. Der ist ganz klein, ne?
+104:13 
+
+104:13 Der ist verdeckt. Seht ihr das? Der ist
+104:14 
+
+104:14 da links. Aber ich habe keinen Zugang
+104:17 
+
+104:17 zum äh mittleren Bereich
+104:20 
+
+104:20 äh zwischen Lichter und Tiefen. Zwischen
+104:24 
+
+104:24 den beiden ist dieser ganze mittlere
+104:26 
+
+104:26 Bereich hier.
+104:28 
+
+104:28 Der der Bereich, den greifen die Regler
+104:31 
+
+104:31 nicht an. Also, wenn ich die Lichter
+104:32 
+
+104:32 verschiebe, dann werden die Farbwerte,
+104:34 
+
+104:34 die in diesem Bereich da sind, in die
+104:36 
+
+104:36 eine Richtung geschoben oder in die
+104:37 
+
+104:37 andere Richtung geschoben und alle
+104:38 
+
+104:38 anderen, die Regler, die Werte drumherum
+104:40 
+
+104:40 müssen sich, damit alles harmonisch
+104:42 
+
+104:42 bleibt mitbewegen. Aber ich habe keinen
+104:44 
+
+104:44 direkten Zugang zum mittleren
+104:47 
+
+104:47 der Kontrastregler
+104:49 
+
+104:49 ähm geht über das ganze Bild, über den
+104:51 
+
+104:51 ganzen Fachbereich.
+104:53 
+
+104:53 Ich kann mit Lichter und Tiefen auch ein
+104:55 
+
+104:55 bisschen den Kontrast erhöhen, ne? Ich
+104:56 
+
+104:56 kann natürlich die Lichter heller machen
+104:58 
+
+104:58 und die das Weiße heller machen und die
+105:01 
+
+105:01 Tiefen dunkler machen und das Schwarz
+105:03 
+
+105:03 dunkler machen. So habe ich auch den
+105:04 
+
+105:04 Kontrast erhöht,
+105:06 
+
+105:06 aber auf eine andere Art und Weise
+105:08 
+
+105:08 gezielter, nur in bestimmten Bereichen
+105:10 
+
+105:10 und dann muss ich einfach alles, was so
+105:11 
+
+105:11 nebend dran ist, so ein bisschen
+105:12 
+
+105:12 mitbewegen.
+105:14 
+
+105:14 Aber der Kontrastregler
+105:17 
+
+105:17 macht das, was ich manuell hier als
+105:19 
+
+105:19 Kurve machen kann. Der Kontrasregler
+105:21 
+
+105:21 macht das hier. Der Kontrasregler geht
+105:22 
+
+105:22 über alle Tonwerte.
+105:25 
+
+105:25 äh nicht nur bestimmte Bereiche und
+105:28 
+
+105:28 symmetrisch von der Mitte verschiebt er
+105:30 
+
+105:30 sie in die eine Richtung, wenn sie
+105:31 
+
+105:31 heller, in die andere Richtung werden
+105:32 
+
+105:32 sie dunkler.
+105:48 
+
+105:48 bei mit der mit der Kurve
+105:52 
+
+105:52 links
+106:00 
+
+106:00 also du meinst das was ich über die über
+106:01 
+
+106:01 die Kurve mache hier
+106:03 
+
+106:03 ja
+106:03 
+
+106:03 kann ich auch über die über die Regler
+106:05 
+
+106:05 machen.
+106:06 
+
+106:06 Ja.
+106:06 
+
+106:06 Ja. Tendenziell ja. Also aber es sind es
+106:09 
+
+106:09 sind verschiedene Art und Weisen, wie
+106:10 
+
+106:10 die Farben oder wie die Ton die Tonwerte
+106:14 
+
+106:14 angegriffen werden
+106:16 
+
+106:16 tendenziell.
+106:19 
+
+106:19 Ja, ist schwer. Also, die
+106:20 
+
+106:20 Gradationskurve, mit der kann ich ganz
+106:23 
+
+106:23 gezielt auch Bereiche, also nur
+106:24 
+
+106:24 bestimmte Bereiche
+106:26 
+
+106:26 äh äh an
+106:29 
+
+106:29 anpassen, die äh die ich mit den Reglern
+106:32 
+
+106:32 nicht, also ich kann mit der
+106:33 
+
+106:33 Katationskurve mehr Entscheidungen
+106:34 
+
+106:34 treffen ähm über die Breite meiner
+106:37 
+
+106:37 meiner Anpassung.
+106:39 
+
+106:39 [schnauben]
+106:42 
+
+106:42 Ähm, ne, ich kann dur auch das Bild
+106:43 
+
+106:43 invertieren, wenn ich jetzt sage, alles
+106:45 
+
+106:45 was hell ist wird alles was schwarz ist
+106:48 
+
+106:48 wird weiß und alles, was weiß ist, wird
+106:49 
+
+106:49 schwarz und dann habe ich das Bild ja
+106:51 
+
+106:51 die Farbwerte invertiert. Deswegen in
+106:53 
+
+106:53 die in dieser Gradationskurve äh da muss
+106:55 
+
+106:55 man ein bisschen vorsichtig sein, weil
+106:57 
+
+106:57 wenn man z.B. auch ähm sowas hier macht.
+106:59 
+
+106:59 Ich mache ich gehe hier hoch und dann
+106:60 
+
+106:60 gehe ich hier runter und dann gehe ich
+107:01 
+
+107:01 wieder da hoch. Ja, dann kriege ich auch
+107:04 
+
+107:04 schöne grafische Spieler rein, aber
+107:06 
+
+107:06 damit kann ich mathematisch un äh oder
+107:09 
+
+107:09 fotografisch äh unwirkliche oder
+107:12 
+
+107:12 unwahrscheinliche äh Farben erzeugen.
+107:23 
+
+107:23 Ja, also du kannst mehr du kannst mehr
+107:25 
+
+107:25 dunklen Töne schwärzer machen.
+107:31 
+
+107:31 Na ja, schwarz. Also, wenn die hier
+107:32 
+
+107:32 unten ist, ist 0% Helligkeit ist 0.
+107:40 
+
+107:40 So wie schwarzen.
+107:41 
+
+107:41 Ich kann mehr von den dunkel grauen
+107:44 
+
+107:44 Tönen schwarz machen.
+107:49 
+
+107:49 [schnauben]
+107:51 
+
+107:51 Ja,
+107:54 
+
+107:54 also es geht andersrum. Ich kann ich
+107:58 
+
+107:58 kann ich kann so ein so ein so ein
+108:00 
+
+108:00 Histogramm haben. Sowas schon mal
+108:02 
+
+108:02 gesehen?
+108:04 
+
+108:04 Also ich kann hellere Bereiche heller
+108:06 
+
+108:06 machen. Es bringt natürlich jetzt
+108:08 
+
+108:08 nichts, weil das kein ähm kein äh Beamer
+108:12 
+
+108:12 ist, der die Helligkeiten abbilden kann.
+108:15 
+
+108:15 Aber in die andere Richtung gibt's das.
+108:17 
+
+108:17 Also, es gibt hellere Bereiche als weiß.
+108:26 
+
+108:26 Ja, aber es ist dann nur nee an, also
+108:27 
+
+108:27 das ist jetzt das war jetzt hier, das
+108:28 
+
+108:28 war jetzt HDR, das ist dann, wenn wenn
+108:31 
+
+108:31 helleres Weiß als Weiß produziert wird,
+108:34 
+
+108:34 was du meinst, also wenn ich jetzt hier
+108:35 
+
+108:35 die Kurve hier oben hinchiebe, dann wird
+108:39 
+
+108:39 Ach so, du willst die du willst die Ecke
+108:40 
+
+108:40 nach links schieben.
+108:43 
+
+108:43 Genau. Ja, dann dann werden dann werden
+108:45 
+
+108:45 mehr Pixel werden pur weiß. Das ist ein
+108:49 
+
+108:49 bisschen äh wie auch der hier dieser
+108:52 
+
+108:52 Weißregler arbeitet, der macht auch mehr
+108:56 
+
+108:56 Töne weiß, ne? Der so, aber der hat
+108:59 
+
+108:59 gewisse Grenzen. Der der würde auch der
+109:00 
+
+109:00 zieht auch andere Werte mit und mit der
+109:03 
+
+109:03 Gradationskurve gibt's keinen so da
+109:06 
+
+109:06 genau siehst du da.
+109:10 
+
+109:10 Ja.
+109:13 
+
+109:13 Ja, genau. Also, man sieht ja auch am
+109:15 
+
+109:15 Histogramm kann man sich ein bisschen
+109:16 
+
+109:16 vorstellen, wenn ich jetzt die das Weiß
+109:19 
+
+109:19 ähm nach links ziehe, seht ihr, wie das
+109:20 
+
+109:20 Histogramm quasi wie so aufgefressen
+109:22 
+
+109:22 wird. Wieso? Das wird quasi einfach so
+109:24 
+
+109:24 verdeckt, ne? Das Histogramm schiebt
+109:25 
+
+109:25 sich so da hinten rein.
+109:29 
+
+109:29 Genau, das geht schon. und der, aber die
+109:31 
+
+109:31 Regler würden es immer so machen, dass
+109:33 
+
+109:33 es ähm
+109:35 
+
+109:35 äh äh in Harmonie bleibt oder das äh äh
+109:39 
+
+109:39 nebenstehende Werte mitgehen.
+109:42 
+
+109:42 Also über die Kadationskurve, wie
+109:44 
+
+109:44 gesagt, wird viel es ist ist sehr
+109:46 
+
+109:46 technisch, ist sehr mathematisch. Ähm
+109:52 
+
+109:52 tendenziell kommt ihr aber mit den
+109:54 
+
+109:54 Lichter mit diesen diesen Helligkeits
+109:56 
+
+109:56 mit diesen Reglern hier auch sehr weit
+109:57 
+
+109:57 oder weit genug würde ich sagen. So. Ich
+110:01 
+
+110:01 ich will nur vielleicht,
+110:03 
+
+110:03 weil das interessant ist noch mal
+110:04 
+
+110:04 eingehen auf das auf das Maskieren und
+110:07 
+
+110:07 die ähm die Möglichkeiten beim Maskieren
+110:10 
+
+110:10 mit Helligkeit zu arbeiten und dann sind
+110:11 
+
+110:11 wir durch. Ja, dann rauchen uns wirklich
+110:14 
+
+110:14 die Köpfe. Also, wenn ich jetzt ähm in
+110:17 
+
+110:17 der Bildbearbeitung
+110:19 
+
+110:19 hier wieder ein schwarz-weißbild draus
+110:20 
+
+110:20 mache, nehmen wir mal ein schönes
+110:22 
+
+110:22 Profil, wo ein bisschen Kontrast da ist,
+110:26 
+
+110:26 ein guten Ausgangspunkt
+110:29 
+
+110:29 vielleicht
+110:32 
+
+110:32 irgendwas. Ja, vielleicht so. Wie
+110:34 
+
+110:34 gesagt, ich habe jetzt nicht weiß jetzt
+110:35 
+
+110:35 nicht, ob jetzt nicht noch noch nicht
+110:36 
+
+110:36 vorbereitet, ob das Bild das beste Bild
+110:38 
+
+110:38 dafür ist. Was ich zeigen will, ist,
+110:39 
+
+110:39 dass ich jetzt über die ähm über die
+110:43 
+
+110:43 Maskieren
+110:45 
+
+110:45 die Maskenfunktion jetzt auch äh ganz
+110:48 
+
+110:48 gezielt mit Licht arbeiten kann. Warte,
+110:50 
+
+110:50 ich zeig's mal, ich zeig's mal auf einem
+110:51 
+
+110:51 Portrait. bin ich ein bisschen
+110:52 
+
+110:52 einfacher. Äh da sind mehr Sachen zu
+110:55 
+
+110:55 sehen. So, jetzt machen wir hier draußen
+110:57 
+
+110:57 schwarz-weißbild und jetzt sagen wir,
+110:58 
+
+110:58 wir wollen vielleicht mal den Kontrast
+110:60 
+
+110:60 erhöhen. So, aber jetzt wollen wir noch
+111:01 
+
+111:01 mal ein bisschen mehr an dem Licht
+111:03 
+
+111:03 arbeiten und vielleicht noch ein
+111:05 
+
+111:05 bisschen mehr ähm hier die Helligkeiten
+111:08 
+
+111:08 rausarbeiten auf diesen ähm äh auf
+111:11 
+
+111:11 diesen Figuren. Und jetzt kann ich
+111:13 
+
+111:13 gezielt
+111:15 
+
+111:15 in der Farbfotografie auch ähm z.B. das
+111:18 
+
+111:18 Motiv auswählen, eine Motivmaske
+111:20 
+
+111:20 erstellen und jetzt da gezielt die
+111:22 
+
+111:22 Belichtung erhöhen und verringern,
+111:24 
+
+111:24 gezielt für den Vordergrund, Hintergrund
+111:26 
+
+111:26 kennen wir ja alles schon. Das gleiche
+111:27 
+
+111:27 für den Hintergrund. Wenn ich den
+111:29 
+
+111:29 Hintergrund ein bisschen absenken
+111:31 
+
+111:31 möchte, kann ich einfach die Helligkeit
+111:34 
+
+111:34 hinten reduzieren. Was ich immer gerne
+111:35 
+
+111:35 mache, ist also auch mit den dem
+111:37 
+
+111:37 Weißpunkt zu arbeiten, nur für die
+111:40 
+
+111:40 in dem Fall die Hintergrundmaske,
+111:42 
+
+111:42 dass ein bisschen mehr bisschen mehr das
+111:45 
+
+111:45 äh auf den Vordergrund erscheint. was
+111:48 
+
+111:48 ganz ganz typisch ähm verwendet wird,
+111:51 
+
+111:51 das, wenn ihr das noch aus dem der
+111:53 
+
+111:53 Dunkelkammer kennt mit Abwedeln und was
+111:57 
+
+111:57 ist das andere? nachbelichten.
+111:59 
+
+111:59 Nachbelichten und abwählen ist äh mit
+112:02 
+
+112:02 einem Pinsel jetzt ähm die die Lichter
+112:06 
+
+112:06 an bestimmten Stellen zu erhöhen. Dafür
+112:09 
+
+112:09 nehmt ihr erstellt ihr eine neue
+112:10 
+
+112:10 Pinselmaske,
+112:13 
+
+112:13 stellt sicher, dass ihr einen weichen
+112:16 
+
+112:16 einen weichen Pinsel habt, also der viel
+112:18 
+
+112:18 Übergang hat, ne? Also kein keinen
+112:20 
+
+112:20 harten Pinsel, sondern ein Pinsel mit
+112:21 
+
+112:21 einer weichen Kante. Könnt die Größe
+112:23 
+
+112:23 einfach mit dem Scrollrad an eurer Maus
+112:25 
+
+112:25 einstellen und dann ganz gezielt einfach
+112:28 
+
+112:28 mal ein bisschen die Belichtung erhöhen.
+112:32 
+
+112:32 Wir sehen jetzt noch nichts, weil ich ja
+112:33 
+
+112:33 noch nichts gemalt habe. Die Belichtung
+112:34 
+
+112:34 erhöhen oder die die weiß den
+112:36 
+
+112:36 Weißbereich erhöhen und jetzt überall,
+112:38 
+
+112:38 wo ich hinmale
+112:41 
+
+112:41 wird jetzt an der Stelle das Bild leicht
+112:44 
+
+112:44 heller gemacht.
+112:46 
+
+112:46 Und so kann ich jetzt ganz gezielt
+112:50 
+
+112:50 an einigen Punkten Akzente setzen. Z.B.
+112:53 
+
+112:53 so ihr Gesicht noch mal ein bisschen
+112:55 
+
+112:55 aufhellen. W noch mal vergleichen. Ohne
+112:58 
+
+112:58 Masken, mit Maske ganz anderes Bild.
+113:02 
+
+113:02 Wenn wir noch mal vergleichen, nur die
+113:04 
+
+113:04 Helligkeitsmaske, also die diese Light,
+113:07 
+
+113:07 ups, Light Painting Maske, die letzte
+113:09 
+
+113:09 ohne die Maske, mit der Maske
+113:12 
+
+113:12 ohne mit
+113:17 
+
+113:17 dann auch gerne in der Landschafts
+113:19 
+
+113:19 Fotografie oder in der ganz oft in der
+113:21 
+
+113:21 Schwarz-Weiß Entwicklung für z.B. den
+113:25 
+
+113:25 Himmel oder so. Ganz oft, wenn ich jetzt
+113:27 
+
+113:27 den Himmel auswähle,
+113:29 
+
+113:29 wir Himmelmaske gemacht, dann mache ich
+113:31 
+
+113:31 den Himmel dunkler. Einfach die
+113:32 
+
+113:32 Belichtung runterziehen.
+113:34 
+
+113:34 Einfach. Jetzt kann ich aber gerne auch
+113:37 
+
+113:37 so ein Effekt erzielen, wie man was war
+113:39 
+
+113:39 das früher so ein Farbverlaufsfilter,
+113:41 
+
+113:41 wie hieß der? So ein n diese diese
+113:43 
+
+113:43 Graufilter, diesen Farbverlaufsfilter,
+113:45 
+
+113:45 den man diesen Grauverlaufsfilter, wenn
+113:48 
+
+113:48 ich den simulieren möchte, kann ich
+113:49 
+
+113:49 jetzt z.B. In meiner Himmelmaske
+113:52 
+
+113:52 subtrahiere ich jetzt einen linearen
+113:55 
+
+113:55 Verlauf.
+113:57 
+
+113:57 Ich habe also diese Maske, die den
+113:58 
+
+113:58 Himmel ausgewählt hat. Jetzt mache ich
+113:59 
+
+113:59 eine neue Maske mit einem linearen, ups,
+114:02 
+
+114:02 andersrum. Man kann jetzt genau
+114:04 
+
+114:04 bestimmen, wie der Übergang ist, wie
+114:08 
+
+114:08 weit ich den nach unten ziehen möchte.
+114:10 
+
+114:10 Und ich kann aber sicherstellen,
+114:11 
+
+114:11 dadurch, dass die Maske
+114:14 
+
+114:14 vorher nur der Himmel ist und dann
+114:16 
+
+114:16 subtrahiert die der lineare Verlauf, ist
+114:19 
+
+114:19 die ganze Bearbeitung, also das das
+114:20 
+
+114:20 Ergebnis davon ist diese Maske hier im
+114:22 
+
+114:22 Himmel ähm äh kann ich jetzt gezielt
+114:25 
+
+114:25 einstellen.
+114:28 
+
+114:28 [schnauben]
+114:29 
+
+114:29 Dann kann ich auch immer gerne, immer
+114:32 
+
+114:32 gerne gemacht wird,
+114:34 
+
+114:34 sind äh
+114:37 
+
+114:37 ne, so Verlaufsmasken, also haben wir
+114:39 
+
+114:39 auch gerade schon gesehen. Wenn ich
+114:41 
+
+114:41 jetzt das Bild, das Licht hier lenken
+114:44 
+
+114:44 möchte, machen wir mal schnell ein
+114:45 
+
+114:45 bisschen bisschen mehr Bearbeitung. Ich
+114:47 
+
+114:47 finde vielleicht die Komposition ist mir
+114:49 
+
+114:49 ganz recht. Also, ich möchte, dass diese
+114:50 
+
+114:50 Komposition so bleibt, aber hier unten
+114:51 
+
+114:51 ist zu viel äh zu nim nimmt zu viel Raum
+114:55 
+
+114:55 ein, zu viel Aufmerksamkeit ein. die die
+114:57 
+
+114:57 Komposition ist äh vielleicht so
+114:59 
+
+114:59 gewollt. Das kann ich aber auch einfach
+115:01 
+
+115:01 mit einem linearen Verlauf den hier
+115:04 
+
+115:04 aufziehen und dann gezielt an der Stelle
+115:07 
+
+115:07 die Helligkeit wegnehmen und schon ist
+115:10 
+
+115:10 unser Fokus gerichtet auf den oberen
+115:13 
+
+115:13 Teil von dem Bild und nicht mehr auf den
+115:14 
+
+115:14 unteren Teil.
+115:18 
+
+115:18 Und ganz gezielt, wenn wir noch mal auf
+115:19 
+
+115:19 das Bild gehen, könnte ich jetzt z.B.
+115:22 
+
+115:22 auch mit so einer Maske
+115:25 
+
+115:25 mit dem Pinsel
+115:27 
+
+115:27 über bestimmte Bereiche malen
+115:31 
+
+115:31 und dann auch die erhöhen, um vielleicht
+115:34 
+
+115:34 ein bisschen den
+115:36 
+
+115:36 die
+115:39 
+
+115:39 Helligkeit der Sonne, die die
+115:41 
+
+115:41 Sichtbarkeit der
+115:44 
+
+115:44 des Lichts ein bisschen erhöhen in
+115:46 
+
+115:46 bestimmten Bereichen.
+115:48 
+
+115:48 gleiche Technik, die man auch per
+115:49 
+
+115:49 Farbfotos anbendet, aber besonders
+115:51 
+
+115:51 effektiv in der Schwarz-Weiß Fotografie
+115:53 
+
+115:53 oder Schwarz-weißbildereitung.
+115:57 
+
+115:57 Und auch hier, wenn ich jetzt
+115:58 
+
+115:58 sicherstellen möchte, dass diese Maske
+115:59 
+
+115:59 z.B., wo ich jetzt hier so gemalt habe,
+116:01 
+
+116:01 ähm über diese Person drüber
+116:05 
+
+116:05 hier, diese Helligkeitsmaske, wenn ich
+116:07 
+
+116:07 jetzt sicherstellen möchte, weil das
+116:08 
+
+116:08 Licht ja vielleicht von hinten kommt so
+116:09 
+
+116:09 ein bisschen, ist die Person ja nicht
+116:11 
+
+116:11 unbedingt her geworden. Kann ich jetzt
+116:13 
+
+116:13 subtrahieren mit einer
+116:16 
+
+116:16 äh
+116:18 
+
+116:18 Objektmaske
+116:20 
+
+116:20 und mache jetzt hier so ein Rechteck und
+116:22 
+
+116:22 dann wählt er hoffentlich genau die
+116:24 
+
+116:24 Person aus. Genau. Seht ihr, hier ist
+116:25 
+
+116:25 die Person ausgewählt worden. Das heißt,
+116:27 
+
+116:27 die Berechnung, also die Maske, die ich
+116:28 
+
+116:28 habe, die das Licht zeichnet,
+116:30 
+
+116:30 inkludiert, also exklodiert exklusive
+116:33 
+
+116:33 ihm und so ist er nicht, also ist er
+116:36 
+
+116:36 weiterhin im Schatten, weil das Licht
+116:37 
+
+116:37 das Licht weiter von hinten kommt.
+116:42 
+
+116:42 Super.
+116:44 
+
+116:44 Damit würde ich machen für heute. Vielen
+116:47 
+
+116:47 Dank.
+116:54 
+
+116:54 Weiter auch. Wenn ihr noch Fragen habt,
+116:55 
+
+116:55 kommt ihr dann direkt zu mir, bitte.

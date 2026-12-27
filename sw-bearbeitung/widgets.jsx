@@ -27,7 +27,7 @@ function findColorAtLuminance(hue, targetLum) {
     const [r,g,b] = hslToRgb(hue, 85, mid);
     if (luminance(r,g,b) < targetLum) lo = mid; else hi = mid;
   }
-  return hslToRgb(hue, 85, (lo+hi)/2);
+  return hslToRgb(hue, 85, hi);
 }
 
 const ZONES = [
@@ -95,7 +95,7 @@ function LuminanzPicker() {
         </div>
       </div>
       <div style={{display:'flex', flexDirection:'column', gap:18}}>
-        <div className="mono" style={{fontSize:18, letterSpacing:'0.1em', color:'var(--muted)', textTransform:'uppercase'}}>Gleiche Helligkeit · 8 Farbtöne</div>
+        <div className="mono" style={{fontSize:18, letterSpacing:'0.1em', color:'var(--muted)', textTransform:'uppercase'}}>Gleiche Grau-Helligkeit · 8 Farbtöne</div>
         <div style={{flex:1, display:'grid', gridTemplateColumns:'repeat(8,1fr)', gap:8, alignContent:'start'}}>
           {items.map((it,i) => (
             <div key={i} style={{display:'flex', flexDirection:'column', gap:4}}>
@@ -797,7 +797,26 @@ const HLK_ZONES = [
 
 function HighLowKey() {
   const [tone, setTone] = useState(0);
+  const [hovered, setHovered] = useState(null);
+  const [focused, setFocused] = useState(null);
+  const [photoHistograms, setPhotoHistograms] = useState({});
   const bins = 40;
+
+  function measurePhoto(id, image) {
+    const canvas = document.createElement('canvas');
+    canvas.width = image.naturalWidth;
+    canvas.height = image.naturalHeight;
+    const context = canvas.getContext('2d');
+    context.drawImage(image, 0, 0);
+    const { data } = context.getImageData(0, 0, canvas.width, canvas.height);
+    const counts = Array(bins).fill(0);
+    for (let i = 0; i < data.length; i += 4) {
+      const value = luminance(data[i], data[i + 1], data[i + 2]);
+      counts[Math.floor(value * bins / 256)]++;
+    }
+    const peak = Math.max(...counts);
+    setPhotoHistograms(previous => ({ ...previous, [id]: counts.map(count => count / peak) }));
+  }
   const hist = useMemo(() => {
     const h = new Array(bins).fill(0);
     const shift = tone * 0.9;
@@ -822,6 +841,8 @@ function HighLowKey() {
   // Zone: ≤-60 → 0, -60..-20 → 1, -20..20 → 2, 20..60 → 3, ≥60 → 4
   const zoneIdx = tone <= -60 ? 0 : tone <= -20 ? 1 : tone < 20 ? 2 : tone < 60 ? 3 : 4;
   const zone = HLK_ZONES[zoneIdx];
+  const activeIdx = zone.photos.findIndex(p => p.id === (hovered ?? focused));
+  const measured = activeIdx >= 0 ? photoHistograms[zone.photos[activeIdx].id] : null;
 
   return (
     <div style={{display:'flex', flexDirection:'column', gap:20, width:'100%'}}>
@@ -837,11 +858,11 @@ function HighLowKey() {
         {/* left: histogram + gradient */}
         <div style={{display:'flex', flexDirection:'column', gap:16}}>
           <div>
-            <div className="mono" style={{fontSize:14, letterSpacing:'0.08em', color:'var(--muted)', textTransform:'uppercase', marginBottom:8}}>Histogramm</div>
+            <div className="mono" style={{fontSize:14, letterSpacing:'0.08em', color:'var(--muted)', textTransform:'uppercase', marginBottom:8}} aria-live="polite">{measured ? `Histogramm · Beispiel ${activeIdx + 1}` : 'Histogramm'}</div>
             <div style={{display:'flex', alignItems:'flex-end', height:240, border:'1px solid currentColor', padding:'10px 8px', gap:1.5}}>
-              {hist.map((v,i) => {
+              {(measured || hist).map((v,i) => {
                 const g = Math.round((i/(bins-1))*255);
-                return <div key={i} style={{flex:1, height:`${v*100}%`, background:`rgb(${g},${g},${g})`, minHeight:2, border:g>200?'1px solid rgba(0,0,0,0.2)':'none'}}/>;
+                return <div key={i} style={{flex:1, height:`${v*100}%`, background:`rgb(${g},${g},${g})`, minHeight:measured ? 0 : 2, border:v > 0 && g>200?'1px solid rgba(0,0,0,0.2)':'none'}}/>;
               })}
             </div>
             <div style={{display:'flex', justifyContent:'space-between', marginTop:5}}>
@@ -863,13 +884,18 @@ function HighLowKey() {
         <div>
           <div className="mono" style={{fontSize:14, letterSpacing:'0.08em', color:'var(--muted)', textTransform:'uppercase', marginBottom:8}}>Beispiele</div>
           <div style={{display:'grid', gridTemplateColumns:'repeat(3,1fr)', gap:8}}>
-            {zone.photos.map(p => (
+            {zone.photos.map((p, i) => (
               <a key={p.short} href={`https://unsplash.com/photos/${p.short}`} target="_blank" rel="noopener noreferrer"
-                style={{display:'block', aspectRatio:'1/1', overflow:'hidden', borderRadius:4, position:'relative'}}>
+                aria-label={`Beispiel ${i + 1} · ${zone.label} · Foto öffnen`}
+                onMouseEnter={()=>setHovered(p.id)} onMouseLeave={()=>setHovered(null)}
+                onFocus={()=>setFocused(p.id)} onBlur={()=>setFocused(null)}
+                style={{display:'block', aspectRatio:'1/1', overflow:'hidden', borderRadius:4, position:'relative', outline:activeIdx===i ? '3px solid var(--ink)' : undefined, outlineOffset:2}}>
                 <img
                   src={`https://images.unsplash.com/${p.id}?w=400&h=400&fit=crop&crop=entropy&q=80&fm=jpg`}
                   alt=""
                   loading="lazy"
+                  crossOrigin="anonymous"
+                  onLoad={event=>measurePhoto(p.id, event.currentTarget)}
                   style={{width:'100%', height:'100%', objectFit:'cover', display:'block', transition:'transform 0.2s'}}
                   onMouseEnter={e=>e.currentTarget.style.transform='scale(1.05)'}
                   onMouseLeave={e=>e.currentTarget.style.transform='scale(1)'}
