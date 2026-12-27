@@ -14,47 +14,57 @@
 
     <script type="application/json" id="speaker-notes">
 [
-  "Willkommen! Schön dass ihr alle da seid. Heute Abend geht's um Schwarz-Weiß-Bearbeitung — warum, wie, und mit welchen Werkzeugen. Ich zeige euch Theorie, wir schauen zusammen rein in Lightroom und Photoshop, und am Ende editieren wir gemeinsam. Plant circa eine Stunde ein, in der Mitte machen wir eine kurze Pause.",
-  "Hier seht ihr grob, was uns erwartet. Drei Blöcke: ein bisschen Theorie, damit wir alle dieselbe Sprache sprechen. Dann Praxis — zusammen editieren in Lightroom und Photoshop. Am Schluss noch Export und Bittiefe, das wird kurz, aber wichtig.",
+  "Heute probieren wir an konkreten Bildern aus, was bei der Umwandlung verloren geht und wie wir in Lightroom die Helligkeiten selbst verteilen. In der ersten Hälfte schauen wir uns auch Bearbeitungen aus der Community an. Nach der Pause entwickeln wir selbst. Photoshop und Ausgabe sind Ergänzungen zum Clubabend.",
+  "Der Clubabend hatte zwei Teile. Erst geht es um Wahrnehmung und die Community in Lightroom. Dann wechseln wir ins Entwickeln-Modul von Lightroom Classic. Für die Beispiele können wir uns an den Fragen aus dem Publikum orientieren.",
   "Kapitel Eins: Theorie. Keine Angst, ich halte das kurz und wir arbeiten viel mit Beispielen.",
   "Ganz kurz zum Ausgangspunkt: warum überhaupt Schwarz-Weiß? Farbe kann ablenken, kann aber auch tragen. Schwarz-Weiß reduziert, zwingt euch auf Licht und Form. Lasst uns mal ein Bild anschauen und sehen was passiert wenn wir die Farbe wegnehmen.",
-  "Schaut euch das Bild kurz an. Was denkt ihr, was passiert wenn ich jetzt einfach die Sättigung auf null ziehe? Probiert's in Gedanken. ... Und jetzt schaut. Rot und Grün sehen im Bild völlig verschieden aus — in klassischer Graustufen-Umwandlung sind sie fast identisch. Deshalb ist der S/W-Mix — wie wir welche Farbe in welchen Grauton umrechnen — der wichtigste Regler. Merkt euch das.",
+  "[00:21–01:20] Erst die Gruppe raten lassen. Rot und Grün können beim Umrechnen fast denselben Grauwert ergeben. Nicht jedes Blatt ist gleich hell. Sucht die Stelle, an der der Farbkontrast wegfällt. Wir kommen bei der Schwarzweiß-Einstellungsebene auf die Blüte zurück.",
   "Technisch: Wenn wir von Farbe zu Schwarz-Weiß gehen, reduzieren wir drei Kanäle — Rot, Grün, Blau — auf einen einzigen Kanal: Luminanz, also Helligkeit. Das ist Informationsreduktion. Das klingt erst mal negativ, ist aber genau der Punkt. Weniger Information heißt klarere Lesbarkeit.",
   "Die Folie zeigt die BT.709-Gewichte für linearisiertes RGB. Grün trägt am meisten bei. Für den kreativen Mix dürfen wir andere Gewichte setzen.",
   "Und genau deshalb gibt's den Kanal-Mixer. Schiebt an den Reglern, seht wie sich der Grauton jeder Farbe ändert. Das ist die wichtigste Erkenntnis des Abends: ein rotes Hemd und ein grünes Blatt können denselben Grauton ergeben — oder völlig unterschiedliche. Ihr entscheidet.",
   "Probiert die Gewichtung am Foto aus und zieht den Teiler über das Motiv.",
   "Noch ein Punkt zur Wahrnehmung, bevor wir weitergehen. Wir sehen Grautöne nicht absolut. Unser Gehirn vergleicht immer mit der Umgebung. Das hat echte Konsequenzen für die Bearbeitung — eine lokale Aufhellung wirkt viel stärker als eine globale mit gleichem Wert.",
   "Klassische optische Täuschung. Das Feld A und das Feld B haben exakt denselben Grauton. Glaubt ihr nicht, ist aber so. Ich decke den Rest ab und schon seht ihr's. Warum zeige ich euch das? Weil es euch klarmachen soll: beim Bearbeiten geht's nie um den absoluten Wert, sondern immer um den Kontext. Deshalb sind lokale Masken so mächtig.",
-  "Das ist die Arbeitsfläche im deutschen Entwickeln-Modul von Lightroom Classic. Für die Hintergrundfarbe klicke ich mit der rechten Maustaste neben das Foto. Schaut auf die helle Wand links neben der Treppe. Vergleicht Schwarz, Mittelgrau und Weiß. Die Folie simuliert den Wechsel direkt im Screenshot. Das Foto und die Entwicklungsregler bleiben dabei identisch.",
+  "[90:00–92:50] Auf Schwarz wirkt die Wand fast weiß. Was passiert auf Weiß? Wenn ich auf weißes Papier drucke und ein weißes Passepartout verwende, möchte ich sehen, ob sich die hellste Stelle noch vom Papier absetzt. In Lightroom Classic klicke ich mit rechts außerhalb des Fotos. Mittelgrau ist ein guter Ausgangspunkt. Hier simulieren wir die Umgebung im Screenshot am Treppenhaus.",
   "Sucht zwei unterschiedliche Farben mit gleicher Helligkeit. Welche würden in Schwarz-Weiß verschmelzen?",
   "Zonentheorie — kurz Ansel Adams. Er hat das Grauspektrum in elf Zonen geteilt, von Null — reines Schwarz — bis Zehn — reines Weiß. Zone Fünf ist mittleres Grau, das ist eure Referenz. Für uns heißt das: wenn ihr editiert, denkt in Zonen. Wo liegt der Himmel? Zone sieben, acht. Hauttöne? Zone sechs. Schatten mit Zeichnung? Zone zwei, drei.",
-  "Hier könnt ihr das selbst verschieben. Zieht einen Tonbereich hoch oder runter und seht wie sich der Zonenwert ändert. Das ist übrigens nichts anderes als eine Gradationskurve — in der Praxis macht ihr das ständig, nur nennt es niemand so.",
+  "[11:00–12:05] Klickt ins Foto und vergleicht den gemessenen Tonwert mit der Zone. Beobachtet, was mit den Schatten und Lichtern passiert, wenn wir den Kontrast erhöhen. Bleiben die Details erkennbar?",
   "Probiert einen Rotfilter. Beobachtet, was mit blauem Himmel und warmen Bildteilen passiert.",
-  "Verschiebt den Regler und verfolgt die Tonwerte im Histogramm. Fahrt dann mit der Maus über die Beispielbilder und vergleicht ihre tatsächlichen Tonwertverteilungen.",
+  "[12:00–13:55] Wo liegt der Großteil der Pixel? Ein heller Akzent in einem dunklen Bild macht daraus noch kein High Key. Fahrt über die Beispiele und schaut, ob die tatsächliche Verteilung zu eurem Eindruck passt. Der Regler zeigt eine vereinfachte Verteilung.",
   "Jetzt zum Warum. Wir haben über Technik geredet, aber warum macht ihr überhaupt Schwarz-Weiß? Ich habe drei Prinzipien für mich, die euch vielleicht auch helfen.",
   "Erstens: wenn's um Struktur und Emotion geht. Zweitens: wenn Farbe keine Rolle spielt. Drittens: wenn Farbe ablenkt. Schauen wir uns jedes einzeln an.",
   "Prinzip Eins. Struktur und Emotion. Das klassische Beispiel bei mir: Hochzeitsfotos. Farbe lenkt ab vom Gesichtsausdruck, vom Moment. In Schwarz-Weiß seht ihr die Emotion pur. Gleiches gilt für Porträt generell — wenn's um den Menschen geht, nicht um sein Outfit.",
   "Prinzip Zwei. Farbe spielt keine Rolle. Mein Beispiel ist immer Architektur, besonders Treppenhäuser. Da geht's um Form, Licht, Geometrie. Die Wandfarbe ist egal. In Schwarz-Weiß wird der Raum zum Subjekt.",
-  "Prinzip Drei. Farbe lenkt ab. Konzertfotografie ist das klassische Beispiel — knallige Bühnenlichter in Magenta und Grün, das Publikum in zehn verschiedenen Farben. Kein Fokus möglich. In Schwarz-Weiß bleibt der Sänger übrig, der Moment. Auch stark für Serien: eine Galerie in einheitlichem Schwarz-Weiß hat einen Rhythmus den Farbe kaum erreicht.",
-  "Bevor wir in die Praxis gehen, eine Runde Community Edits. Ich zeige euch ein paar Schwarz-Weiß-Bilder aus der Community — wir schauen jeweils Vorher und Nachher, und ich spreche kurz über die Technik dahinter. Das gibt euch ein Gefühl dafür was möglich ist, bevor wir die Regler selbst anfassen.",
-  "Wählt eines der sechs Beispiele. Vergleicht in Discover das Original und die Bearbeitung. Danach können wir kurz pausieren.",
-  "Kapitel Zwei: Praxis. Jetzt fassen wir die Regler an. Ich zeige euch fünf Wege nach Schwarz-Weiß in Lightroom, vom schlechtesten zum besten, und dann die Werkzeuge die wirklich was bringen.",
-  "Fünf Wege, ein Bild in Schwarz-Weiß zu bringen. Weg eins: Sättigung minus hundert. Macht bitte nicht. Weg zwei: der S/W-Knopf. Besser, aber generisch. Weg drei: die Schwarz-Weiß-Profile mit Farbfiltern — Rotfilter, Gelbfilter, wie in der analogen Fotografie. Weg vier: adaptive Profile, die schauen sich euer Bild an und rechnen intelligent. Weg fünf: Presets, wenn ihr einen eigenen Look habt. Ich arbeite meistens mit Profil plus eigenen Anpassungen.",
-  "Die Regler die ich bei fast jedem Schwarz-Weiß-Edit anfasse: Weißabgleich — ja, auch in Schwarz-Weiß, weil's den Luminanz-Mix beeinflusst. Schwarz- und Weißpunkt setzen — das ist die Basis für Kontrast. Struktur, Klarheit, Dehaze für die Mikrokontraste. Und dann der Farbmischer — gezielt, nicht mit der Gießkanne.",
-  "Schaut auf Himmel und Wasser. Beide waren blau. Blau −45 dunkelt deshalb beides ab. Grün +23 hebt den Inselwald an. Für den Himmel allein brauchen wir eine Maske.",
-  "Beide Bilder stammen von derselben Farbaufnahme. Links mischen wir Rot und Grün moderat, rechts wird Rot stark abgezogen und Grün verstärkt. Schaut auf die feinen Adern am Blütenrand. Wo der Tonwert ins Schwarz fällt, verschwindet die Zeichnung. Die Illustration berechnet beide Mischungen direkt im Browser.",
+  "[23:05–24:35] Bei Veranstaltungen beleuchten oft mehrere Lichtquellen dieselbe Person. Ein globaler Weißabgleich kann eine Seite verbessern und die andere verschlechtern. Vergleicht die farbige Aufnahme mit dem in Lightroom entwickelten Bild. Das Rauschen bleibt eine eigene Entscheidung.",
+  "[25:00–28:59] Jetzt wechsle ich aus Classic in die Lightroom-App. Öffnet eine Community-Bearbeitung, beginnt beim unbeschnittenen Bild und geht die Schritte einzeln durch. Beim Porträt im Vortrag kamen erst der Beschnitt, dann S/W 05 und später eine eigene Maske für die Haare. Was bewirkt schon die Belichtung der Haare allein?",
+  "[29:00–59:59] Die sechs Links sind Beispiele zum Ausprobieren. Achtet auf die Stelle, an der die Farbe verschwindet. Im Vortrag gab es sowohl Sättigung −100 als auch Adobe Monochrom. Bei einer Aufnahme blieb das helle Motiv stehen, während Grün −67 die Umgebung abdunkelte. Beim Studio-Beispiel wurde erst die Belichtung auf −5 gesetzt und anschließend Licht über Masken zurückgeholt. Vergleicht auch die Remixe desselben Originals.",
+  "[52:00–56:55] Im Rennwagen-Beispiel war der Hintergrund orange und gelb. Der Fotograf hat im Farbmischer die Sättigung dieser Bereiche reduziert und Rot betont. Wir übertragen das auf ein anderes Motiv. Wenn nur ein Objekt farbig bleiben soll, müssen wir die Auswahl räumlich eingrenzen. Danach Pause.",
+  "[60:00] Nach der Pause arbeiten wir in Lightroom Classic. Wir gehen von der einfachen Entsättigung bis zu einer Maske, aus der wir eine Person wieder herausnehmen.",
+  "[61:30–64:15] Die erste Methode ist für eine schnelle Graufassung brauchbar. Bei der zweiten wechsle ich die Behandlung. Die Folie illustriert die beiden Umrechnungen. In Lightroom vergleichen wir die Profile und schauen, welche Regler verfügbar sind. Der Farbmodus der ausgegebenen Datei hängt vom Export ab.",
+  "[64:20–69:50] Beim RAW im Vortrag wechselte das Profil von Adobe Farbe zu Adobe Monochrom. Je nach Datei und Kamera sind andere Profile verfügbar. Im Profil-Browser waren 17 S/W-Varianten. Geht langsam über die Miniaturen und beobachtet, wie sich die Trennung im Bild verändert. Bei Profilen mit Stärkeregler testen wir auch eine geringere Intensität. Ein Preset kann zusätzlich Reglerstellungen mitbringen.",
+  "[69:40–72:20] Ich kann zuerst die Farbe korrigieren oder gleich mit S/W beginnen. Beides lässt sich später verändern. Hier verwende ich das Porträt als Illustration für den Einfluss der Farbgewichtung. In Classic probieren wir zusätzlich die Tönung aus. Entscheidend ist der Verlauf der Haut, auch wenn die Farbversion dabei seltsam aussähe.",
+  "[72:30–77:00] Bei der Belichtung verschiebt sich ein großer Teil des Bildes. Weiß und Schwarz greifen vor allem an den Enden an. Eine sehr helle Fläche kann noch Zeichnung haben. Auf dem Beamer ist das schwer einzuschätzen. Darum kontrolliere ich die Warnungen im Histogramm und danach mit der Alt-Taste.",
+  "[74:00–76:55] Die Schwellen in dieser Illustration sind zur Demonstration überzeichnet. In Lightroom mit gedrückter Alt-Taste ziehen. Beim Weiß gehe ich zurück, bevor wichtige Stellen ausreißen. Beim Schwarz lasse ich manchmal ein kleines Stück stehen. Auf dem Papier ist die hellste unbedruckte Stelle das Papierweiß.",
+  "[39:00–43:15 und 77:00] Struktur wirkt besonders auf feine Oberflächen, Klarheit verändert den lokalen Kontrast, Dunst entfernen trennt hier die fernen Hügel stärker. Wechselt zur zweiten Fassung und sucht an den Dachkanten nach hellen Säumen. Kontrolliert die Kante auch in der späteren Ausgabegröße. Alle drei Regler sind hier gemeinsam verändert.",
+  "[78:00–81:50] Der See ist ein zusätzliches Beispiel für die acht Regler im S/W-Mix. Im Bedienfeld links oben sitzt das Zielwerkzeug. Himmel und Wasser enthalten beide Blau. Wenn ich eine Fläche dunkler ziehe, ändert sich auch die andere. Im nächsten Bild zeige ich, wie zwei Regler gemeinsam reagieren.",
+  "[78:00–83:20] Ich schaue beim Ziehen auf den Wagen, nicht auf die Regler. Nach oben wird die getroffene Farbe heller, nach unten dunkler. Die beteiligten Farben verändern sich im ganzen Bild. Zwischenstände sind illustrativ. Bei 82 Minuten zeige ich Abrisse. Bei 83 Minuten steht Blau bei −54, später beim Vergleich ziehe ich es auf −95. Der letzte Zustand ist die Katalogvorschau.",
+  "[83:20–88:15] In der Maske fehlen die acht Regler aus dem globalen S/W-Mix. Die Pipette der Punktfarbe hat bei diesem S/W-Bild im Vortrag keine geeignete Probe gefunden. Die Farbbereichsmaske konnte auf die ursprünglichen Brauntöne zugreifen. In der Luminanzmaske habe ich es kurz übertrieben. Die helle Staubwolke wurde dunkler als die Umgebung. Testet auch, ob der Lichterregler allein ausreicht.",
+  "[93:00–96:55] Im Vortrag bin ich für diesen Vergleich zum Wagen zurückgekehrt. Hier haben wir zwei echte, aufeinanderfolgende S/W-Stände des Sees. In Lightroom kann man den früheren Protokollschritt als Vorher wählen, ohne die aktuelle Bearbeitung zu verlieren. Die geteilte Ansicht ist für die Kante am Wasser hilfreich.",
+  "[97:00–99:50] Auf der Diagonalen bleibt jeder Tonwert gleich. Für eine S-Kurve ziehe ich einen dunklen Ton nach unten und einen hellen nach oben. Der Kontrast steigt. Mit den Grundreglern kann ich etwas Ähnliches erreichen. Bei der Punktkurve kann ich die Position der Punkte selbst bestimmen.",
+  "[100:00–109:55] Frage aus dem Publikum: Was ist der Unterschied zu Weiß und Schwarz oben? Die Regler beeinflussen zusammenhängende Tonwertbereiche. Die Punktkurve ordnet einem Eingangswert einen Ausgangswert zu. Ich kann die Enden unabhängig verschieben und die Mitte mit Kontrollpunkten festhalten. Ein angehobener Schwarzpunkt macht abgeschnittene Details nicht wieder sichtbar. Die Folie zeigt den Effekt mit einer vereinfachten Kurve.",
   "Masken sind die zweite Säule. Aufmerksamkeit steuern — heller heißt Blickfang. Wenn ihr den Hintergrund minimal abdunkelt und das Subjekt einen Hauch aufhellt, lenkt ihr den Blick. Das Auge geht immer zum hellsten Punkt im Bild. Immer.",
-  "Die Insel soll den Blick halten. Ich zeige zuerst die rote Pinselmaske: Im Zentrum wirkt der Auftrag am stärksten, zum Rand läuft er weich aus. Dann blende ich die Maske aus und erhöhe die Belichtung lokal um eine Drittelstufe. Schaut zwischen den Bäumen und dem Ufer hin und her. Der restliche See behält seinen Tonwert.",
-  "Gradationskurven. Damit macht ihr Kontrast gezielt. Die klassische S-Kurve hellt Lichter auf und senkt Schatten. Aber der Trick: hebt den Schwarzpunkt minimal an, damit eure Schatten nicht komplett zulaufen. Senkt den Weißpunkt ein ganz kleines bisschen — dann bekommt ihr diesen matten, filmischen Look. Viele Hollywood-Blockbuster arbeiten genau so.",
-  "Erst alle drei Regler auf null. Achtet auf die Fugen am Turm, dann auf die Hügel hinten. Jetzt blende ich die zweite Fassung ein. Die Regler wirken auf unterschiedliche Größen von Details. Auf dem Beamer besonders auf helle Säume an den Dachkanten achten.",
+  "[110:00–113:15] Abwedeln hellt auf, Nachbelichten dunkelt ab. Zuerst trenne ich das Paar vom hellen Fenster. Für die Akzente lege ich eine eigene Maske an. Die Belichtung kann ich schon vor dem ersten Pinselstrich einstellen. Anschließend schalte ich nur diese Maske aus und wieder ein. Die roten Pinselspuren sind aus den gespeicherten Positionen rekonstruiert. Die Hintergrundauswahl ist vereinfacht dargestellt.",
+  "[113:15–114:30] Im Vortrag musste ich die Richtung einmal umdrehen. Schaut auf die rote Überlagerung. Die stärkste Auswahl soll oben liegen. Abstand und Richtung der Linien bestimmen den Übergang. Der Baum wird durch die ursprüngliche Himmelsauswahl geschützt. Die rote Vorschau ist schematisch.",
+  "[114:30–115:20] Zuerst entscheide ich über die Komposition. Hier soll der freie Vordergrund bleiben. Ich kann ihm Gewicht nehmen, indem ich das Licht dort reduziere. Achtet darauf, dass keine sichtbare Linie durch die Wiese läuft.",
+  "[115:20–116:37] Letztes Beispiel des Abends. Ich male zuerst großzügig über die Straße und ziehe dann das erkannte Objekt ab. Die Pinselpositionen stammen aus dem Katalog. Die Kontur der ausgesparten Person ist auf der Folie angenähert. Der letzte Stand zeigt die Lightroom-Bearbeitung.",
+  "Ich zeige das Ausgangsbild. Was soll zuerst ins Auge fallen, die Wolken oder die Insel? Lasst die Gruppe entscheiden, welcher Schritt als Nächstes kommt. Die vier Bildstände lassen sich auch rückwärts vergleichen.",
   "In Photoshop wähle ich Ebene → Neue Einstellungsebene → Schwarzweiß. Der Standardmix bringt die Blüte kaum vom Laub weg. Im eigenen Mix setze ich Rot auf 85 und Grün auf 15. Jetzt stehen die Blüten deutlich vor den Blättern.",
   "Gradient Map — mein Geheimtipp. Ihr mappt die Helligkeiten des Bildes auf einen Farbverlauf. Wenn der Verlauf von Schwarz zu Weiß geht, ist das ein sehr starker Schwarz-Weiß-Konverter. Wenn ihr einen Zwischenton einfügt — zum Beispiel ein warmes Mittelgrau — bekommt ihr sofort einen Split-Tone-Look. Die Gradient-Stops sind eure Zonen.",
   "Die Rotmaske entsteht noch im Farbbild. Die Auswahl wird beim Anlegen der Kurvenebene zur Maske. In diesem Beispiel hellt der Ebenenmodus Negativ multiplizieren die gewählten Blüten auf. Darüber liegt die Schwarzweiß-Verlaufsumsetzung.",
   "Calculations. Das ist advanced. Ihr geht in den Kanäle-Tab, schaut welcher Farbkanal das schönste Schwarz-Weiß liefert — oft der Rotkanal für Haut, der Blaukanal für dramatische Himmel — und kopiert den Kanal direkt als Schwarz-Weiß-Bild raus. Calculations ist dasselbe mit Blend-Modi zwischen zwei Kanälen. Altes Photoshop-Handwerk, funktioniert immer noch.",
-  "Ich zeige das Ausgangsbild. Was soll zuerst ins Auge fallen, die Wolken oder die Insel? Lasst die Gruppe entscheiden, welcher Schritt als Nächstes kommt. Die vier Bildstände lassen sich auch rückwärts vergleichen.",
   "Letztes Kapitel, ganz kurz: Exportieren. Weil's beim Schwarz-Weiß-Drucken ein paar Fallstricke gibt.",
-  "Bittiefe. JPEG und PNG sind Acht-Bit — das sind 256 Helligkeitsstufen pro Kanal. Für Schwarz-Weiß heißt das: 256 Stufen insgesamt. Klingt viel, ist's aber nicht wenn ihr stark mit Kurven arbeitet. TIFF und PSD können 16 Bit — das sind 65536 Stufen. Für Print, für Gradationskurven, für harte Edits: immer 16 Bit. Speicher ist billig.",
-  "Kurzer Exkurs zum Farbmodell. Wenn ihr in Photoshop auf Graustufen konvertiert, arbeitet ihr wirklich nur mit einem Kanal. Wenn ihr im RGB-Modus bleibt und das Bild einfach entsättigt, sind's drei Kanäle mit gleichem Wert. Für Print relevant — der Drucker druckt Grau mit CMY plus K, und CMY ist nie neutral. Deshalb sieht ein RGB-Graustufen-Bild im Druck oft schmutzig aus. Pro-Tipp: in Lightroom als 16-Bit-TIFF in Graustufen exportieren, dann zum Drucker.",
+  "Bei 8 Bit gibt es 256 Stufen pro Kanal, bei 16 Bit rechnerisch 65 536. Für weitere starke Korrekturen behalte ich eine Fassung mit hoher Bittiefe. PNG unterstützt auch 16 Bit. Achtet beim Speichern auf die tatsächlich gewählte Einstellung.",
+  "[62:30–65:55] Im Vortrag ging es um einen möglichen Farbstich im Druck. Die S/W-Behandlung in Lightroom legt allein weder die Kanalzahl der exportierten Datei noch die Tintenauswahl fest. Ein RGB-Bild kann neutral gedruckt werden. Entscheidend sind Papier, Profil, Treibereinstellungen und der Prozess im Labor.",
   "Und eine letzte Sache: HDR-Monitore. Die sehen in Schwarz-Weiß unglaublich aus. Lightroom hat jetzt HDR-Modus, ihr könnt die Lichter in echter Überhelligkeit rendern. Für Web noch Nische, aber wenn ihr einen HDR-Screen habt — probiert's aus. Glänzendes Wasser, Sonnenstrahlen, Highlights — in HDR eine andere Welt.",
   "Das war's von mir. Fragen? Anmerkungen? Und wenn jemand ein Bild hat das er gern zusammen edititieren möchte — gerne her damit."
 ]
@@ -441,7 +451,7 @@
       integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y"
       crossorigin="anonymous"
     ></script>
-  <link rel="stylesheet" href="praxis.css">
+  <link rel="stylesheet" href="praxis.css?v=3">
   </head>
   <body>
     <deck-stage width="1920" height="1080">
@@ -496,16 +506,15 @@
                 color: rgba(242, 239, 230, 0.45);
               "
             >
-              № 01 / 43
+              № 01 / 53
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 02 Agenda -->
       <section class="slide" data-label="Agenda">
         <div class="frame">
-          <div class="eyebrow">Ablauf · ~60 min</div>
+          <div class="eyebrow">Ablauf · Clubabend und Ergänzungen</div>
           <h2 class="head" style="margin-top: 24px">Agenda.</h2>
           <div style="flex: 1; display: flex; align-items: center">
             <ol class="num" style="width: 100%">
@@ -513,27 +522,27 @@
                 <div>
                   <div class="body" style="font-weight: 500">Theorie</div>
                   <div class="small">
-                    Farbe vs. Helligkeit · Zonen · Wahrnehmung · 15 min
+                    Grauwerte · Wahrnehmung · Lightroom-Community
                   </div>
                 </div>
               </li>
               <li>
                 <div>
                   <div class="body" style="font-weight: 500">
-                    Praxis — Lightroom und Photoshop
+                    Praxis in Lightroom Classic
                   </div>
                   <div class="small">
-                    Live-Edits · Werkzeuge · Tricks · 30 min
+                    Profile · S/W-Mix · Punktkurve · Masken
                   </div>
                 </div>
               </li>
               <li>
                 <div>
                   <div class="body" style="font-weight: 500">
-                    Export und Bittiefe
+                    Ergänzungen und gemeinsame Bearbeitung
                   </div>
                   <div class="small">
-                    Formate · RGB vs. Graustufen · HDR · 10 min
+                    Photoshop · Bildvergleich · Druck und HDR
                   </div>
                 </div>
               </li>
@@ -543,7 +552,6 @@
         </div>
       </section>
 
-      <!-- 05 § 1 Theorie divider -->
       <section class="slide dark" data-label="§ 1 Theorie">
         <div class="section-big">
           <div class="section-num">1</div>
@@ -560,17 +568,15 @@
                 color: rgba(242, 239, 230, 0.6);
               "
             >
-              Farbe vs. Helligkeit. Zonen. Wahrnehmung.<br />15 Minuten, keine
-              Mathematik-Klausur.
+              Was passiert mit Rot und Grün,<br />wenn die Farbe verschwindet?
             </div>
           </div>
         </div>
         <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-          <span>§ 1 — Theorie</span><span>№ 03 / 43</span>
+          <span>§ 1 — Theorie</span><span>№ 03 / 53</span>
         </div>
       </section>
 
-      <!-- 06 Farbe vs. S/W -->
       <section class="slide" data-label="Farbe vs. S/W">
         <div class="frame">
           <div class="eyebrow">1.1 · Farbe und Schwarz-Weiß</div>
@@ -591,77 +597,35 @@
             </h2>
           </div>
           <div class="foot">
-            <span>§ 1.1 — Farbe vs. S/W</span><span>№ 04 / 43</span>
+            <span>§ 1.1 — Farbe vs. S/W</span><span>№ 04 / 53</span>
           </div>
         </div>
       </section>
 
-      <!-- 07 Was wird gleich passieren (vorher/nachher) -->
-      <section class="slide" data-label="Was passiert">
-        <div class="frame">
-          <div class="eyebrow">1.1 · Eine kleine Vorhersage</div>
-          <h2 class="head" style="margin-top: 24px">
-            Was gleich passieren wird.
-          </h2>
-
-          <div
-            style="
-              flex: 1;
-              display: grid;
-              grid-template-columns: 1fr 1fr;
-              gap: 40px;
-              margin-top: 56px;
-            "
-          >
-            <div class="col" style="gap: 20px">
-              <div class="img" style="flex: 1; filter: none">
-                <img
-                  src="../slides/img/example/muri.jpeg"
-                  style="filter: none"
-                />
+      <section class="slide" data-label="Was passiert mit Rot und Grün?">
+        <div class="practice lesson">
+          <div class="eyebrow">Farbe und Helligkeit · 00:21–01:20</div>
+          <h2>Was passiert mit Rot und Grün?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/bluete.webp" alt="Rote Blüten vor grünem Laub">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Rote Blüten vor grünem Laub</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="gray" aria-pressed="false">Graustufen</button>
+                <button type="button" data-view="red" aria-pressed="false">Rot heller</button>
               </div>
-              <div
-                class="mono"
-                style="
-                  font-size: 22px;
-                  letter-spacing: 0.06em;
-                  color: var(--muted);
-                "
-              >
-                In Farbe — Rot und Grün
-              </div>
-            </div>
-            <div class="col" style="gap: 20px">
-              <div class="img" style="flex: 1">
-                <img
-                  src="../slides/img/example/muri.jpeg"
-                  style="filter: grayscale(1) contrast(1.02)"
-                />
-              </div>
-              <div
-                class="mono"
-                style="
-                  font-size: 22px;
-                  letter-spacing: 0.06em;
-                  color: var(--muted);
-                "
-              >
-                Entsättigt — fast der gleiche Grauton
-              </div>
+              <p>Schaut auf die Blüten und die Blätter dahinter. Wo bleibt euer Blick hängen? Was passiert mit dieser Trennung, wenn wir auf <strong>S/W</strong> klicken?</p>
+              <p hidden>Vergleicht eine Blüte mit dem Blatt direkt daneben. Wo Rot und Grün ähnlich hell sind, verschwimmt die Grenze. Wie könnten wir sie wieder sichtbar machen?</p>
+              <p hidden>Wir geben den Rottönen mehr Gewicht. Jetzt hebt sich die Blüte wieder ab. In Lightroom können wir das Verhältnis auch nach der Umwandlung ändern.</p>
             </div>
           </div>
-
-          <div style="margin-top: 32px; max-width: 1400px">
-            <div class="body" style="font-size: 30px">
-              → Deshalb ist der <strong>S/W-Mix</strong> der wichtigste Regler
-              beim Konvertieren.
-            </div>
-          </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 05 / 43</span></div>
         </div>
       </section>
 
-      <!-- 08 Von RGB zu L -->
       <section class="slide" data-label="RGB zu Luminanz">
         <div class="frame">
           <div class="eyebrow">1.1 · Informationsreduktion</div>
@@ -747,11 +711,10 @@
               gewollt.
             </div>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 06 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 06 / 53</span></div>
         </div>
       </section>
 
-      <!-- 09 Luminanz-Formel -->
       <section class="slide dark" data-label="Luminanz-Formel">
         <div class="frame">
           <div class="eyebrow" style="color: rgba(242, 239, 230, 0.55)">
@@ -913,12 +876,11 @@
             </div>
           </div>
           <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-            <span>§ 1.1 · BT.709</span><span>№ 07 / 43</span>
+            <span>§ 1.1 · BT.709</span><span>№ 07 / 53</span>
           </div>
         </div>
       </section>
 
-      <!-- 10 Interaktiv: Kanal-Mixer -->
       <section class="slide" data-label="Kanal-Mixer interaktiv">
         <div class="frame">
           <div class="eyebrow">
@@ -943,11 +905,10 @@
             <div data-widget="ChannelMixer" style="width: 100%"></div>
           </div>
 
-          <div class="foot"><span>§ 1.1</span><span>№ 08 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 08 / 53</span></div>
         </div>
       </section>
 
-      <!-- Kanal-Mixer mit Bildvorschau -->
       <section class="slide" data-label="Kanal-Mixer Vorschau">
         <div class="frame">
           <div class="eyebrow">1.1 · Begleitendes Tool · S/W-Mix mit Vorschau</div>
@@ -958,11 +919,10 @@
           <div style="flex:1; display:flex; flex-direction:column; margin-top:20px; min-height:0;">
             <div data-widget="BwMixer" style="width:100%;"></div>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 09 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 09 / 53</span></div>
         </div>
       </section>
 
-      <!-- 11 Grauton-Wahrnehmung -->
       <section class="slide" data-label="Wahrnehmung">
         <div class="frame">
           <div class="eyebrow">1.1 · Wahrnehmung</div>
@@ -982,17 +942,16 @@
               Nur <em style="font-style: italic">relativ</em> zur Umgebung.
             </h2>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 10 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 10 / 53</span></div>
         </div>
       </section>
 
-      <!-- Grauwerte Illusion -->
       <section class="slide" data-label="Grauwerte Illusion">
         <div class="frame">
           <div class="eyebrow">1.1 · Wahrnehmung · Optische Täuschung</div>
           <h2 class="head" style="margin-top:16px;">Gleiche Grautöne, andere Wirkung.</h2>
           <div class="body" style="color:var(--muted); margin-top:10px;">
-            Fährt mit der Maus über die Flächen — der angezeigte Wert verrät euch die Wahrheit.
+            Fahrt mit der Maus über die Flächen — der angezeigte Wert verrät euch die Wahrheit.
           </div>
           <div style="flex:1; display:flex; align-items:center; justify-content:center; min-height:0; margin-top:20px;">
             <div data-widget="GrauwertInspector" style="max-height:100%; display:flex; align-items:center; justify-content:center;"></div>
@@ -1001,10 +960,9 @@
         </div>
       </section>
 
-      <!-- Lightroom Classic: Hintergrundfarbe -->
       <section class="slide" data-label="Pasteboard Farbe">
         <div class="practice workspace-demo" data-background="schwarz">
-          <header><span class="eyebrow">Lightroom Classic · Entwickeln</span><h2>Wie hell wirkt die Wand?</h2></header>
+          <header><span class="eyebrow">Lightroom Classic · Entwickeln</span><h2>Wie wirkt das Bild auf weißem Papier?</h2></header>
           <div class="workspace-screen">
             <svg viewBox="0 0 3360 1632" role="img" aria-labelledby="workspace-description">
               <title id="workspace-description">Deutsches Entwickeln-Modul in Lightroom Classic mit dem Treppenhaus und seiner Arbeitsfläche</title>
@@ -1023,12 +981,11 @@
               <button type="button" aria-pressed="true" data-workspace="schwarz">Schwarz</button>
               <button type="button" aria-pressed="false" data-workspace="mittelgrau">Mittelgrau</button>
               <button type="button" aria-pressed="false" data-workspace="weiss">Weiß</button>
-            <span>Rechtsklick auf die Fläche neben dem Foto.</span>
+            <span>Rechtsklick neben das Foto · Hintergrund wählen</span>
           </div>
         </div>
       </section>
 
-      <!-- 12 Gleiche Helligkeit -->
       <section class="slide" data-label="Gleiche Helligkeit">
         <div class="frame">
           <div class="eyebrow">1.1 · Begleitendes Tool · Luminanz</div>
@@ -1050,11 +1007,10 @@
           >
             <div data-widget="LuminanzPicker" style="width: 100%"></div>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 13 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 13 / 53</span></div>
         </div>
       </section>
 
-      <!-- 13 Zonentheorie -->
       <section class="slide dark" data-label="Zonentheorie">
         <div class="frame">
           <div class="eyebrow" style="color: rgba(242, 239, 230, 0.55)">
@@ -1302,7 +1258,7 @@
           </div>
 
           <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-            <span>§ 1.1 · Ansel Adams</span><span>№ 14 / 43</span>
+            <span>§ 1.1 · Ansel Adams</span><span>№ 14 / 53</span>
           </div>
         </div>
         <script>
@@ -1379,14 +1335,12 @@
         </script>
       </section>
 
-      <!-- 14 Zonenskala interaktiv -->
       <section class="slide" data-label="Zonenskala interaktiv">
         <div class="frame">
           <div class="eyebrow">1.1 · Begleitendes Tool · Zonenanalyse</div>
           <h2 class="head" style="margin-top: 20px">Zonen lesen.</h2>
           <div class="body" style="color: var(--muted); margin-top: 12px">
-            Nachher zuhause: Klickt ins Bild, der Tonwert wird einer Zone
-            zugeordnet. (Auf dem Beamer manchmal zickig — zuhause entspannter.)
+            Klickt auf einen Schatten und dann auf eine helle Stelle. In welchen Zonen liegt noch Zeichnung?
           </div>
 
           <div
@@ -1401,11 +1355,10 @@
             <div data-widget="ZonenAnalyse" style="width: 100%"></div>
           </div>
 
-          <div class="foot"><span>§ 1.1</span><span>№ 15 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 15 / 53</span></div>
         </div>
       </section>
 
-      <!-- 14b Farbfilter Tool (interactive) -->
       <section class="slide" data-label="Farbfilter Tool">
         <div class="frame">
           <div class="eyebrow">1.1 · Begleitendes Tool · Analogfilter</div>
@@ -1425,17 +1378,16 @@
           >
             <div data-widget="FarbfilterSplit" style="width: 100%"></div>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 16 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 16 / 53</span></div>
         </div>
       </section>
 
-      <!-- 14c Highkey Lowkey (interactive) -->
       <section class="slide" data-label="Highkey Lowkey">
         <div class="frame">
           <div class="eyebrow">1.1 · Begleitendes Tool · Histogramm</div>
           <h2 class="head" style="margin-top: 20px">High Key &amp; Low Key.</h2>
           <div class="body" style="color: var(--muted); margin-top: 12px">
-            Mit dem Regler verschiebt ihr die Tonwertverteilung.
+            Low Key hat vor allem dunkle Tonwerte, High Key vor allem helle. Verschiebt den Regler.
             <strong>Fahrt mit der Maus über ein Beispielbild, um links sein Histogramm zu sehen.</strong>
           </div>
           <div
@@ -1449,11 +1401,10 @@
           >
             <div data-widget="HighLowKey" style="width: 100%"></div>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 17 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 17 / 53</span></div>
         </div>
       </section>
 
-      <!-- 15 Warum S/W -->
       <section class="slide" data-label="Warum S/W">
         <div class="frame">
           <div class="eyebrow">1.1 · Das Warum</div>
@@ -1469,11 +1420,10 @@
               Warum überhaupt<br />Schwarz-Weiß?
             </h2>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 18 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 18 / 53</span></div>
         </div>
       </section>
 
-      <!-- 16 Meine drei Prinzipien -->
       <section class="slide" data-label="Drei Prinzipien">
         <div class="frame">
           <div class="eyebrow">1.1 · Meine Faustregeln</div>
@@ -1499,15 +1449,14 @@
               </li>
             </ol>
           </div>
-          <div class="foot"><span>§ 1.1</span><span>№ 19 / 43</span></div>
+          <div class="foot"><span>§ 1.1</span><span>№ 19 / 53</span></div>
         </div>
       </section>
 
-      <!-- 17 Prinzip 1 — Struktur/Emotion (Hochzeit) -->
       <section class="slide fullbleed" data-label="Prinzip 1 Emotion">
         <div style="position: absolute; inset: 0; background: #000">
           <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85"
+            src="img/umarmung.webp"
             style="
               width: 100%;
               height: 100%;
@@ -1564,11 +1513,10 @@
           </div>
         </div>
         <div class="foot" style="color: rgba(255, 255, 255, 0.7)">
-          <span>§ 1.1 Prinzip 1</span><span>№ 20 / 43</span>
+          <span>§ 1.1 Prinzip 1</span><span>№ 20 / 53</span>
         </div>
       </section>
 
-      <!-- 18 Prinzip 2 — Farbe egal (Treppenhaus) -->
       <section class="slide fullbleed" data-label="Prinzip 2 Form">
         <div style="position: absolute; inset: 0; background: #000">
           <img
@@ -1630,77 +1578,32 @@
           </div>
         </div>
         <div class="foot" style="color: rgba(255, 255, 255, 0.7)">
-          <span>§ 1.1 Prinzip 2</span><span>№ 21 / 43</span>
+          <span>§ 1.1 Prinzip 2</span><span>№ 21 / 53</span>
         </div>
       </section>
 
-      <!-- 19 Prinzip 3 — Ablenkung (Konzert) -->
-      <section class="slide fullbleed" data-label="Prinzip 3 Ablenkung">
-        <div style="position: absolute; inset: 0; background: #000">
-          <img
-            src="https://images.unsplash.com/photo-1501612780327-45045538702b?w=1920&q=85"
-            style="
-              width: 100%;
-              height: 100%;
-              object-fit: cover;
-              filter: grayscale(1) contrast(1.1);
-            "
-          />
-          <div
-            style="
-              position: absolute;
-              inset: 0;
-              background: linear-gradient(
-                0deg,
-                rgba(0, 0, 0, 0.85) 0%,
-                rgba(0, 0, 0, 0.3) 40%,
-                transparent 60%
-              );
-            "
-          ></div>
-          <div
-            style="
-              position: absolute;
-              left: 120px;
-              bottom: 120px;
-              right: 120px;
-              color: #fff;
-            "
-          >
-            <div class="eyebrow" style="color: rgba(255, 255, 255, 0.6)">
-              Prinzip № 3
-            </div>
-            <h2
-              class="head"
-              style="
-                margin-top: 24px;
-                font-size: 96px;
-                color: #fff;
-                line-height: 0.98;
-              "
-            >
-              Farbe würde<br />ablenken.
-            </h2>
-            <div
-              class="body"
-              style="
-                margin-top: 32px;
-                color: rgba(255, 255, 255, 0.85);
-                font-size: 32px;
-                max-width: 900px;
-              "
-            >
-              Konzert, Straße, Serien. In S/W verschwindet das Chaos — und der
-              Rhythmus bleibt.
+      <section class="slide" data-label="Wenn warmes und kaltes Licht aufeinandertreffen">
+        <div class="practice lesson">
+          <div class="eyebrow">Prinzip 3 · Ablenkung · 23:05–24:35</div>
+          <h2>Wenn warmes und kaltes Licht aufeinandertreffen</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/band.webp" alt="Bühnenlicht beim Konzert">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Bühnenlicht beim Konzert</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="photo-buehne" aria-pressed="false">S/W-Bearbeitung</button>
+              </div>
+              <p>Das Gesicht liegt im roten Licht, das Hemd wirkt violett. Hinter dem Sänger leuchten grüne LEDs. Wohin würdet ihr den Weißabgleich setzen?</p>
+              <p hidden>In Schwarz-Weiß fällt der Farbstich weg. Schaut auf das Gesicht und die hellen Leuchten. Welche Fläche zieht den Blick zuerst an?</p>
             </div>
           </div>
         </div>
-        <div class="foot" style="color: rgba(255, 255, 255, 0.7)">
-          <span>§ 1.1 Prinzip 3</span><span>№ 22 / 43</span>
-        </div>
       </section>
 
-      <!-- 20 Community Edits Intro -->
       <section class="slide" data-label="Community Edits Intro">
         <div class="frame">
           <div class="eyebrow">1.2 · Community · Lightroom Discover</div>
@@ -1718,18 +1621,16 @@
                 >
               </div>
               <div class="small" style="font-size: 28px; margin-top: 32px">
-                Bevor wir selbst an die Regler gehen, ein Gefühl dafür was
-                möglich ist.
+                Öffnet in Lightroom die Community. Geht Schritt für Schritt durch eine Bearbeitung. Wann ändert sich euer Blick auf das Motiv?
               </div>
             </div>
           </div>
           <div class="foot">
-            <span>§ 1.2 Community</span><span>№ 23 / 43</span>
+            <span>§ 1.2 Community</span><span>№ 23 / 53</span>
           </div>
         </div>
       </section>
 
-      <!-- 21 Community Edits Grid -->
       <section class="slide" data-label="Community Edits Grid">
         <div class="frame">
           <div class="eyebrow">1.2 · Community · Lightroom Discover</div>
@@ -2106,13 +2007,35 @@
           </div>
 
           <div class="foot">
-            <span>1.2 Community</span><span>№ 24 / 43</span>
+            <span>1.2 Community</span><span>№ 24 / 53</span>
           </div>
         </div>
       </section>
 
+      <section class="slide" data-label="Was bleibt von der Farbe?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom · Community · 52:00–56:55</div>
+          <h2>Was bleibt von der Farbe?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/tuer.webp" alt="Roter Rahmen vor einer grünen Wand">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Roter Rahmen vor einer grünen Wand</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="sepia" aria-pressed="false">Monochrom</button>
+                <button type="button" data-view="select" aria-pressed="false">Nur Rot</button>
+              </div>
+              <p>Wo wandert euer Blick entlang? Achtet auf den Türrahmen und die kleinen roten Kugeln.</p>
+              <p hidden>Ein einziger warmer Farbton trägt alle Helligkeitsstufen. Auch ein sepiagetöntes Bild ist monochrom.</p>
+              <p hidden>Beim Rennwagen aus der Community blieben die Rottöne erhalten. Hier seht ihr denselben Effekt am Türrahmen. Auch die roten Kugeln bleiben farbig. Wie ließe sich der Effekt auf die Tür begrenzen?</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <!-- 22 § 2 Praxis divider -->
       <section class="slide dark" data-label="§ 2 Praxis">
         <div class="section-big">
           <div class="section-num">2</div>
@@ -2129,20 +2052,43 @@
                 color: rgba(242, 239, 230, 0.6);
               "
             >
-              Lightroom. Photoshop. Live.<br />Jetzt fassen wir die Regler an.
+              Wir starten mit einem Profil und enden beim Licht auf einer einzelnen Person.
             </div>
           </div>
         </div>
         <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-          <span>§ 2 — Praxis</span><span>№ 25 / 43</span>
+          <span>§ 2 — Praxis</span><span>№ 26 / 53</span>
         </div>
       </section>
 
-      <!-- P1 · Fünf Wege ins S/W -->
+      <section class="slide" data-label="Was passiert bei Sättigung −100?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 61:30–64:15</div>
+          <h2>Was passiert bei Sättigung −100?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/skyline.webp" alt="Himmel, Häuser und Spiegelungen">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Himmel, Häuser und Spiegelungen</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="desaturate" aria-pressed="false">Sättigung −100</button>
+                <button type="button" data-view="gray" aria-pressed="false">S/W-Behandlung</button>
+              </div>
+              <p>Sucht euch zuerst eine Stelle aus, an der die Farbe zwei Flächen trennt. Wie gut heben sich die Häuser vom blauen Himmel ab?</p>
+              <p hidden>Zieht in den <strong>Grundeinstellungen</strong> die Sättigung ganz nach links. Das Bild wirkt grau. Die Behandlung steht weiter auf Farbe.</p>
+              <p hidden>Setzt die Sättigung zurück und klickt auf <strong>S/W</strong>. Achtet auf den Profilnamen. Im S/W-Mix lässt sich jetzt gezielt einstellen, wie hell der blaue Himmel wird.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="slide" data-label="Fünf Wege">
         <div class="practice">
           <div class="eyebrow">Praxis · Lightroom Classic</div>
-          <h2>Fünf Wege ins S/W</h2>
+          <h2>Welches Profil trennt Wolken und Himmel?</h2>
           <div class="samples">
             <figure class="sample">
               <img src="img/see-farbe.webp" alt="Crater Lake · Ausgangsfarben">
@@ -2153,15 +2099,40 @@
               <figcaption>Profil-Browser · vier S/W-Vorschauen</figcaption>
             </figure>
           </div>
-          <p>Entsättigen · S/W-Behandlung · S/W-Profil · adaptives Profil bei unterstützten RAWs · eigenes Preset</p>
+          <p>Öffnet das Raster neben „Profil“. Fahrt in der Gruppe S/W über die Vorschauen. Beobachtet die Wolken und vergleicht dann die Zeichnung im Wald.</p>
         </div>
       </section>
 
-      <!-- P2 · Grundregler -->
+      <section class="slide" data-label="Warum wirkt der Weißabgleich noch?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 69:40–72:20</div>
+          <h2>Warum wirkt der Weißabgleich noch?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/portrait.webp" alt="Porträt mit dunklem Jackett">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Porträt mit dunklem Jackett</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="gray" aria-pressed="false">S/W</button>
+                <button type="button" data-view="cool" aria-pressed="false">Kühler</button>
+                <button type="button" data-view="warm" aria-pressed="false">Wärmer</button>
+              </div>
+              <p>Schaut auf die Stirn, die Wange und den Hintergrund. Welche dieser Flächen enthalten ähnliche warme Farbtöne?</p>
+              <p hidden>Nach dem Wechsel auf S/W bleiben Temperatur und Tönung verfügbar. Die ursprünglichen Farben bestimmen weiter, wie hell einzelne Bildteile werden.</p>
+              <p hidden>Zieht die Temperatur nach links und achtet auf die Stirn. Wie verändert sich der Abstand zum Hintergrund?</p>
+              <p hidden>Zieht in die Gegenrichtung. Wenn an der Stirn ein harter Übergang entsteht, nehmt die Änderung ein Stück zurück.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="slide" data-label="Grundregler">
         <div class="practice">
           <div class="eyebrow">Praxis · Lightroom Classic</div>
-          <h2>Zeichnung in Schnee und Wald</h2>
+          <h2>Wie weit darf ich Weiß und Schwarz ziehen?</h2>
           <div class="samples">
             <figure class="sample">
               <img src="img/see-monochrom.webp" alt="Monochrom · die Schneeflächen behalten Struktur">
@@ -2172,107 +2143,36 @@
               <figcaption>Lichter −65 · Tiefen +25 · Weiß +16 · Schwarz −21</figcaption>
             </figure>
           </div>
-          <p>Lichter und Tiefen formen die Flächen. Weiß und Schwarz legen die Endpunkte fest.</p>
+          <p>Aktiviert die beiden Dreiecke im Histogramm. Rot warnt vor ausgefressenen Lichtern im Schnee, Blau vor zugelaufenen Schatten im Wald.</p>
         </div>
       </section>
 
-      <!-- P3 · Farbmischer / Canvas-Tool -->
-      <section class="slide" data-label="Farbmischer">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Lightroom Classic</div>
-          <h2>Was der Blauregler mit dem See macht</h2>
-          <div class="samples">
-            <figure class="sample">
-              <img src="img/see-monochrom.webp" alt="Monochromes Ausgangsbild">
-              <figcaption>Monochromes Ausgangsbild</figcaption>
+      <section class="slide" data-label="Wo verschwindet die letzte Zeichnung?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 74:00–76:55</div>
+          <h2>Wo verschwindet die letzte Zeichnung?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/jackett.webp" alt="Helles Fenster und dunkles Jackett">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Helles Fenster und dunkles Jackett</figcaption>
             </figure>
-            <figure class="sample">
-              <img src="img/lr-mix.webp" alt="Einstellung für den zweiten Zustand">
-              <figcaption>Einstellung für den zweiten Zustand</figcaption>
-            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Bild</button>
+                <button type="button" data-view="clip" aria-pressed="false">Warnungen</button>
+                <button type="button" data-view="white" aria-pressed="false">⌥ Weiß</button>
+                <button type="button" data-view="black" aria-pressed="false">⌥ Schwarz</button>
+              </div>
+              <p>Schaut auf das Fenster links und auf den Stoff am Ärmel. Wo ist Zeichnung wichtig, wo darf eine kleine Fläche ganz weiß oder schwarz sein?</p>
+              <p hidden>Die Farben zeigen hier beispielhaft eine zu starke Korrektur. Rot markiert die hellsten Stellen, Blau die dunkelsten.</p>
+              <p hidden>Haltet <strong>Alt bzw. ⌥</strong> und zieht Weiß nach rechts. Auf der schwarzen Vorschau erscheinen zuerst die hellsten Stellen. Geht knapp zurück, wenn dort Zeichnung bleiben soll.</p>
+              <p hidden>Haltet die Taste weiter und zieht Schwarz nach links. Auf Weiß erscheinen die tiefsten Schatten. Darf der Anzug an einzelnen Stellen ganz schwarz werden?</p>
+            </div>
           </div>
-          <div class="controls">
-            <button type="button" aria-pressed="true" data-image="see-monochrom" data-caption="Monochromes Ausgangsbild">Monochrom</button>
-            <button type="button" aria-pressed="false" data-image="see-mix" data-caption="Himmel und Wasser dunkler, Wald heller">Mit S/W-Mix</button>
-            <span>Wechselt zwischen den beiden Mischungen.</span>
-          </div>
         </div>
       </section>
 
-      <!-- P4 · Vorsicht harte Kanten -->
-      <section class="slide" data-label="Harte Kanten">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Kanalmischung</div>
-          <h2>Wann kippt eine Kante ins Schwarz?</h2>
-          <div class="samples"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="weich" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.4 0.48 0.12 0 0 0.4 0.48 0.12 0 0 0.4 0.48 0.12 0 0 0 0 0 1 0"/></filter><filter id="steil" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="-0.7 1.8 -0.1 0 0 -0.7 1.8 -0.1 0 0 -0.7 1.8 -0.1 0 0 0 0 0 1 0"/></filter></defs></svg>
-          <figure class="sample">
-            <img src="img/bluete.webp" alt="Moderater Mix · die Blütenblätter behalten Zeichnung" style="filter:url(#weich)">
-            <figcaption>Moderater Mix · die Blütenblätter behalten Zeichnung</figcaption>
-          </figure>
-          <figure class="sample">
-            <img src="img/bluete.webp" alt="Extremer Mix · dunkle Blüten vor hellem Laub" style="filter:url(#steil)">
-            <figcaption>Extremer Mix · dunkle Blüten vor hellem Laub</figcaption>
-          </figure>
-        </div>
-        <p>Verfolgt den Rand eines Blütenblatts. Welche Details verschwinden, wenn Rot stark abgedunkelt und Grün aufgehellt wird?</p>
-      </div>
-      </section>
-
-      <!-- P5 · Masken -->
-      <section class="slide" data-label="Masken">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Lightroom Classic</div>
-          <h2>Den Himmel am Kraterrand auswählen</h2>
-          <div class="samples">
-            <figure class="sample">
-              <img src="img/see-maske.webp" alt="Rot zeigt die ausgewählte Fläche">
-              <figcaption>Rot zeigt die ausgewählte Fläche</figcaption>
-            </figure>
-            <figure class="sample">
-              <img src="img/lr-masken.webp" alt="Maskieren → Himmel">
-              <figcaption>Maskieren → Himmel</figcaption>
-            </figure>
-          </div>
-          <p>An der Bergkante sieht man, ob die Auswahl passt. See und Insel bleiben außerhalb der Maske.</p>
-        </div>
-      </section>
-
-      <!-- P6 · Light Painting -->
-      <section class="slide" data-label="Light Painting">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Maskieren · Illustration</div>
-          <h2>Mit einem weichen Pinsel Licht setzen</h2>
-          <div class="brush-study" data-mode="before"><svg viewBox="0 0 1450 1350" role="img" aria-label="Weiche Pinselmaske über dem dunklen Inselwald am Crater Lake"><defs><radialGradient id="brush-tip"><stop offset="0" stop-color="white"/><stop offset=".4" stop-color="white" stop-opacity=".85"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="island-brush"><ellipse cx="820" cy="956" rx="340" ry="78" fill="url(#brush-tip)"/></mask><filter id="brush-exposure" color-interpolation-filters="linearRGB"><feComponentTransfer><feFuncR type="linear" slope="1.26"/><feFuncG type="linear" slope="1.26"/><feFuncB type="linear" slope="1.26"/></feComponentTransfer></filter></defs><image href="img/see-mix.webp" width="1450" height="1350"/><g mask="url(#island-brush)"><image class="lift" href="img/see-mix.webp" width="1450" height="1350" filter="url(#brush-exposure)"/><rect class="mask-preview" width="100%" height="100%" fill="#ff3838" opacity=".8"/></g></svg>
-        </div>
-        <div class="controls">
-          <button type="button" aria-pressed="true" data-brush="before">Vorher</button>
-          <button type="button" aria-pressed="false" data-brush="mask">Pinselmaske</button>
-          <button type="button" aria-pressed="false" data-brush="after">Aufgehellt</button>
-          <span>Achtet auf die Bäume vorn auf der Insel.</span>
-        </div>
-      </div>
-      </section>
-
-      <!-- P7 · Gradationskurve -->
-      <section class="slide" data-label="Gradationskurve">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Lightroom Classic</div>
-          <h2>Zwei Punkte für mehr Kontrast</h2>
-          <div class="samples">
-            <figure class="sample">
-              <img src="img/see-kurve.webp" alt="Crater Lake · nach S/W-Mix und Kurve">
-              <figcaption>Crater Lake · nach S/W-Mix und Kurve</figcaption>
-            </figure>
-            <figure class="sample">
-              <img src="img/lr-kurve.webp" alt="Schattenpunkt unter, Lichterpunkt über der Diagonalen">
-              <figcaption>Schattenpunkt unter, Lichterpunkt über der Diagonalen</figcaption>
-            </figure>
-          </div>
-          <p>Der helle Kontrollpunkt verschiebt den Eingabewert 190 auf 205. Die Wolken heben sich stärker vom Himmel ab.</p>
-        </div>
-      </section>
-
-      <!-- P8 · Struktur / Klarheit / Dunst -->
       <section class="slide" data-label="Struktur Klarheit Dunst">
         <div class="practice">
           <div class="eyebrow">Praxis · Lightroom Classic</div>
@@ -2295,93 +2195,272 @@
         </div>
       </section>
 
-      <!-- P9 · Live-Edit -->
-      <section class="slide" data-label="Photoshop Schwarzweiß">
+      <section class="slide" data-label="Farbmischer">
         <div class="practice">
-          <div class="eyebrow">Praxis · Photoshop 2027</div>
-          <h2>Rot wird zum Blickfang</h2>
+          <div class="eyebrow">Praxis · Lightroom Classic</div>
+          <h2>Was der Blauregler mit dem See macht</h2>
           <div class="samples">
             <figure class="sample">
-              <img src="img/bluete.webp" alt="Rote Blüten vor grünem Laub">
-              <figcaption>Rote Blüten vor grünem Laub</figcaption>
+              <img src="img/see-monochrom.webp" alt="Monochromes Ausgangsbild">
+              <figcaption>Monochromes Ausgangsbild</figcaption>
             </figure>
             <figure class="sample">
-              <img src="img/ps-regler.webp" alt="Schwarzweiß · eigene Mischung">
-              <figcaption>Schwarzweiß · eigene Mischung</figcaption>
+              <img src="img/lr-mix.webp" alt="Einstellung für den zweiten Zustand">
+              <figcaption>Einstellung für den zweiten Zustand</figcaption>
             </figure>
           </div>
           <div class="controls">
-            <button type="button" aria-pressed="true" data-image="bluete" data-caption="Rote Blüten vor grünem Laub">Farbe</button>
-            <button type="button" aria-pressed="false" data-image="ps-start" data-caption="Schwarzweiß · Standardmischung">Standard</button>
-            <button type="button" aria-pressed="false" data-image="ps-hell" data-caption="Rottöne 85 % · Grüntöne 15 %">Eigener Mix</button>
-            <span>Vergleicht die Blüten mit dem Laub.</span>
+            <button type="button" aria-pressed="true" data-image="see-monochrom" data-caption="Monochromes Ausgangsbild">Monochrom</button>
+            <button type="button" aria-pressed="false" data-image="see-mix" data-caption="Himmel und Wasser dunkler, Wald heller">Mit S/W-Mix</button>
+            <span>Zielwerkzeug links oben im S/W-Mix.</span>
           </div>
         </div>
       </section>
-<section class="slide" data-label="Photoshop Verlauf">
+
+      <section class="slide" data-label="Wie hebt sich der Wagen von der Wand ab?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 78:00–83:20</div>
+          <h2>Wie hebt sich der Wagen von der Wand ab?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/wagen.webp" alt="Blauer Wagen vor einer warmen Hauswand">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Blauer Wagen vor einer warmen Hauswand</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="gray" aria-pressed="false">Graustufen</button>
+                <button type="button" data-view="blue" aria-pressed="false">Wagen</button>
+                <button type="button" data-view="wall" aria-pressed="false">Wand</button>
+                <button type="button" data-view="photo-wagen-mix" aria-pressed="false">Lightroom</button>
+              </div>
+              <p>Merkt euch zwei Stellen für den Vergleich. Im Wagen steckt neben Blau auch Lila. Die Wand enthält Orange und Gelb.</p>
+              <p hidden>Wählt in Lightroom <strong>S/W</strong>. Aktiviert das kleine Zielwerkzeug links oben im S/W-Mix. Fahrt über die Seitenwand des Wagens. Welcher Regler leuchtet auf?</p>
+              <p hidden>Zieht direkt auf der blauen Fläche nach unten. Blau wird dunkler, Lila bewegt sich etwas mit. Achtet darauf, dass im Blech noch Details bleiben.</p>
+              <p hidden>Zieht jetzt auf der Wand nach oben. Gelb und Orange werden heller. Prüft die Kante am Dach des Wagens und nehmt die Mischung bei harten Übergängen zurück.</p>
+              <p hidden>Im gespeicherten Stand stehen <strong>Orange auf +90, Gelb auf +27, Blau auf −95 und Lila auf −5</strong>. Wo würdet ihr für mehr Zeichnung wieder etwas zurückgehen?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Wie wähle ich das Braun des Elefanten aus?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 83:20–88:15</div>
+          <h2>Wie wähle ich das Braun des Elefanten aus?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/elefant.webp" alt="Elefant im aufgewirbelten Staub">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Elefant im aufgewirbelten Staub</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbvorlage</button>
+                <button type="button" data-view="brown" aria-pressed="false">Farbbereich</button>
+                <button type="button" data-view="luma" aria-pressed="false">Luminanz</button>
+                <button type="button" data-view="photo-elefant-sw" aria-pressed="false">Lightroom</button>
+              </div>
+              <p>Die Frage aus dem Publikum war, ob der S/W-Mix auch in einer Maske funktioniert. Schaut zunächst, wo das Braun des Elefanten sonst noch vorkommt.</p>
+              <p hidden>Wählt <strong>Maskieren → Farbbereich</strong>. Zieht ein kleines Rechteck über die Haut. Die Auswahl erfasst auch ähnliche Töne am Boden. Grenzt den Bereich ein oder subtrahiert störende Flächen.</p>
+              <p hidden>Wählt stattdessen <strong>Luminanzbereich</strong> und zieht über die helle Staubwolke. Mit den Übergängen bestimmt ihr, wie weich die Auswahl in die dunkleren Töne ausläuft.</p>
+              <p hidden>Hier sind die Lichter zurückgenommen. Bleibt der Staub heller als die Umgebung? Für den Elefanten allein bietet sich eine Objektmaske an.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Was hat der S/W-Mix tatsächlich verändert?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 93:00–96:55</div>
+          <h2>Was hat der S/W-Mix tatsächlich verändert?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/see-farbe.webp" alt="Crater Lake · Vergleich aus derselben Bearbeitung">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Crater Lake · Vergleich aus derselben Bearbeitung</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Farbe</button>
+                <button type="button" data-view="photo-see-monochrom" aria-pressed="false">Vor dem Mix</button>
+                <button type="button" data-view="photo-see-mix" aria-pressed="false">Nach dem Mix</button>
+              </div>
+              <p>Wenn links die Farbaufnahme steht, vergleicht ihr die ganze Entwicklung auf einmal. Welcher Anteil davon geht allein auf den S/W-Mix zurück?</p>
+              <p hidden>Öffnet links das <strong>Protokoll</strong>. Klickt mit rechts auf den letzten Schritt vor dem S/W-Mix und legt ihn als Vorher-Zustand fest.</p>
+              <p hidden>Schaltet in der Werkzeugleiste auf <strong>Vorher/Nachher</strong>. Links steht jetzt die erste S/W-Fassung, rechts die aktuelle. Wechselt hier zwischen den beiden Ständen und beobachtet die Insel.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Gradationskurve">
         <div class="practice">
-          <div class="eyebrow">Praxis · Photoshop 2027</div>
-          <h2>Helligkeit auf einen Verlauf abbilden</h2>
+          <div class="eyebrow">Praxis · Lightroom Classic</div>
+          <h2>Zwei Punkte für mehr Kontrast</h2>
           <div class="samples">
             <figure class="sample">
-              <img src="img/bluete.webp" alt="Farbvorlage">
-              <figcaption>Farbvorlage</figcaption>
+              <img src="img/see-kurve.webp" alt="Crater Lake · nach S/W-Mix und Kurve">
+              <figcaption>Crater Lake · nach S/W-Mix und Kurve</figcaption>
             </figure>
             <figure class="sample">
-              <img src="img/ps-verlauf.webp" alt="Verlaufsumsetzung · Schwarz nach Weiß">
-              <figcaption>Verlaufsumsetzung · Schwarz nach Weiß</figcaption>
-            </figure>
-            <figure class="sample">
-              <img src="img/ps-verlauf-panel.webp" alt="Eigenschaften der Einstellungsebene">
-              <figcaption>Eigenschaften der Einstellungsebene</figcaption>
+              <img src="img/lr-kurve.webp" alt="Schattenpunkt unter, Lichterpunkt über der Diagonalen">
+              <figcaption>Schattenpunkt unter, Lichterpunkt über der Diagonalen</figcaption>
             </figure>
           </div>
-          <p>Links im Verlauf liegen die Schatten, rechts die Lichter. Ein warmer Zwischenstopp tönt die Mitteltöne.</p>
+          <p>Unten lest ihr den Eingangswert, links den Ausgangswert. Hier wird aus 190 der hellere Wert 205. Was geschieht unterhalb der Diagonalen?</p>
         </div>
       </section>
-<section class="slide" data-label="Photoshop Maske">
+
+      <section class="slide" data-label="Wie schwarz soll das Jackett sein?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 100:00–109:55</div>
+          <h2>Wie schwarz soll das Jackett sein?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/jackett.webp" alt="Punktkurve · Jackett, Gesicht und Fenster">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Punktkurve · Jackett, Gesicht und Fenster</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Diagonal</button>
+                <button type="button" data-view="lift" aria-pressed="false">Schwarz anheben</button>
+                <button type="button" data-view="lower" aria-pressed="false">Weiß absenken</button>
+                <button type="button" data-view="both" aria-pressed="false">Beide Enden</button>
+              </div>
+              <canvas class="point-curve" width="360" height="360" aria-label="Punktkurve mit Eingangswert unten und Ausgangswert links"></canvas>
+              <p>Vergleicht den Ärmel mit dem schwarzen Bildrand. Setzt auf der Diagonalen zuerst Punkte in den Mitteltönen, damit sich das Gesicht möglichst wenig verändert.</p>
+              <p hidden>Zieht die linke untere Ecke nach oben. Selbst der dunkelste Stoff wird dunkelgrau. Der tiefste Ausgabewert liegt jetzt über null.</p>
+              <p hidden>Zieht die rechte obere Ecke nach unten. Das helle Fenster hebt sich jetzt vom weißen Rand ab. Der Tonwertumfang wird kleiner.</p>
+              <p hidden>Die Mitteltöne bleiben weitgehend stehen. Speichert die Punktkurve als Vorgabe, wenn mehrere Bilder einer Serie die gleichen Schwarz- und Weißwerte bekommen sollen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Masken">
         <div class="practice">
-          <div class="eyebrow">Praxis · Photoshop 2027</div>
-          <h2>Nur die Blüten aufhellen</h2>
+          <div class="eyebrow">Praxis · Lightroom Classic</div>
+          <h2>Den Himmel am Kraterrand auswählen</h2>
           <div class="samples">
             <figure class="sample">
-              <img src="img/ps-verlauf.webp" alt="S/W-Verlauf ohne lokale Aufhellung">
-              <figcaption>S/W-Verlauf ohne lokale Aufhellung</figcaption>
+              <img src="img/see-maske.webp" alt="Rot zeigt die ausgewählte Fläche">
+              <figcaption>Rot zeigt die ausgewählte Fläche</figcaption>
             </figure>
             <figure class="sample">
-              <img src="img/ps-maske.webp" alt="Auswahl → Farbbereich → Rottöne · Maskenvorschau">
-              <figcaption>Auswahl → Farbbereich → Rottöne · Maskenvorschau</figcaption>
+              <img src="img/lr-masken.webp" alt="Maskieren → Himmel">
+              <figcaption>Maskieren → Himmel</figcaption>
             </figure>
           </div>
-          <div class="controls">
-            <button type="button" aria-pressed="true" data-image="ps-verlauf" data-caption="S/W-Verlauf ohne lokale Aufhellung">Vorher</button>
-            <button type="button" aria-pressed="false" data-image="ps-lokal" data-caption="Mit maskierter Aufhellung unter dem S/W-Verlauf">Nachher</button>
-            <span>Weiß gibt die Korrektur frei.</span>
+          <p>An der Bergkante sieht man, ob die Auswahl passt. See und Insel bleiben außerhalb der Maske.</p>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Wo würdet ihr bei diesem Porträt Licht setzen?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 110:00–113:15</div>
+          <h2>Wo würdet ihr bei diesem Porträt Licht setzen?</h2>
+          <div class="study">
+            <figure class="study-photo" data-strokes='[[0.529,0.729],[0.547,0.66],[0.505,0.742],[0.521,0.674],[0.545,0.609],[0.57,0.545],[0.504,0.686],[0.543,0.641],[0.579,0.59],[0.615,0.54],[0.508,0.684],[0.535,0.623],[0.568,0.568],[0.605,0.519],[0.453,0.159],[0.453,0.233],[0.455,0.158],[0.455,0.232],[0.461,0.306],[0.475,0.377],[0.452,0.13],[0.454,0.203],[0.469,0.274],[0.639,0.449],[0.623,0.38],[0.608,0.478],[0.606,0.404],[0.608,0.447],[0.61,0.373],[0.619,0.413],[0.618,0.339],[0.628,0.417],[0.609,0.349]]'>
+              <img src="img/umarmung.webp" alt="Hochzeit · Motiv, Hintergrund und Pinsel">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Hochzeit · Motiv, Hintergrund und Pinsel</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Bearbeitung</button>
+                <button type="button" data-view="background" aria-pressed="false">Hintergrund</button>
+                <button type="button" data-view="paint" aria-pressed="false">Pinsel</button>
+                <button type="button" data-view="original" aria-pressed="false">Ergebnis</button>
+              </div>
+              <p>Folgt eurem Blick vom hellen Fenster zu den Gesichtern. Welche Fläche zieht zu viel Aufmerksamkeit auf sich?</p>
+              <p hidden>Legt je eine Maske für <strong>Motiv</strong> und <strong>Hintergrund</strong> an. Hellt das Paar leicht auf. Senkt hinten die Belichtung und nehmt dort auch Weiß zurück.</p>
+              <p hidden>Wählt einen weichen Pinsel und passt die Größe mit dem Mausrad an. Die roten Stellen zeigen die Pinselzüge aus dem Vortrag. Achtet auf Gesicht, Hand und Ärmel.</p>
+              <p hidden>Für die Pinselmaske habe ich die Belichtung um etwa <strong>+0,26 EV</strong> erhöht und Weiß angehoben. Seht ihr noch, wo der einzelne Pinselstrich endet?</p>
+            </div>
           </div>
         </div>
       </section>
-<section class="slide" data-label="Photoshop Kanäle">
-        <div class="practice">
-          <div class="eyebrow">Praxis · Photoshop 2027</div>
-          <h2>Welcher Kanal zeichnet die Blüte?</h2>
-          <div class="samples">
-            <figure class="sample">
-              <img src="img/bluete.webp" alt="RGB · Ausgangsbild">
-              <figcaption>RGB · Ausgangsbild</figcaption>
+
+      <section class="slide" data-label="Wie bleibt der Himmel am Horizont hell?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 113:15–114:30</div>
+          <h2>Wie bleibt der Himmel am Horizont hell?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/feld.webp" alt="Baum über einem Getreidefeld">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Baum über einem Getreidefeld</figcaption>
             </figure>
-            <figure class="sample">
-              <img src="img/ps-rot.webp" alt="Rotkanal · helle Blüten">
-              <figcaption>Rotkanal · helle Blüten</figcaption>
-            </figure>
-            <figure class="sample">
-              <img src="img/ps-gruen.webp" alt="Grünkanal · mehr Zeichnung in den Blättern">
-              <figcaption>Grünkanal · mehr Zeichnung in den Blättern</figcaption>
-            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Bild</button>
+                <button type="button" data-view="sky" aria-pressed="false">Himmel</button>
+                <button type="button" data-view="skyfade" aria-pressed="false">Verlauf abziehen</button>
+                <button type="button" data-view="original" aria-pressed="false">Ergebnis</button>
+              </div>
+              <p>Stellt euch einen Grauverlaufsfilter vor. Oben soll der Himmel dunkler werden, unten soll das Licht über dem Feld stehen bleiben. Was geschieht mit der Baumkrone?</p>
+              <p hidden>Wählt <strong>Maskieren → Himmel</strong>. Prüft die Zwischenräume in der Krone. Reduziert die Belichtung des Himmels.</p>
+              <p hidden>Wählt in derselben Maske <strong>Subtrahieren → Linearer Verlauf</strong>. Zieht vom Horizont nach oben. Wo ihr den Verlauf abzieht, nimmt die Abdunklung ab.</p>
+              <p hidden>Der obere Himmel ist dichter, der schmale Streifen über dem Feld bleibt hell. Im Vortrag lag die Belichtung der Himmelsmaske bei rund −0,47 EV.</p>
+            </div>
           </div>
-          <p>Fenster → Kanäle. Für eine Mischung zweier Kanäle öffnet ihr Bild → Kanalberechnungen.</p>
         </div>
       </section>
-<section class="slide" data-label="Live-Edit">
+
+      <section class="slide" data-label="Muss der Vordergrund weg?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 114:30–115:20</div>
+          <h2>Muss der Vordergrund weg?</h2>
+          <div class="study">
+            <figure class="study-photo">
+              <img src="img/hochzeitsauto.webp" alt="Hochzeitspaar und Auto · linearer Verlauf">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Hochzeitspaar und Auto · linearer Verlauf</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Bild</button>
+                <button type="button" data-view="ground" aria-pressed="false">Verlauf</button>
+                <button type="button" data-view="original" aria-pressed="false">Ergebnis</button>
+              </div>
+              <p>Unten nimmt die Wiese viel Platz ein. Was ginge vom Bildaufbau verloren, wenn wir sie abschneiden?</p>
+              <p hidden>Zieht einen <strong>linearen Verlauf</strong> vom unteren Bildrand nach oben. Lasst die Korrektur weich auslaufen, bevor sie das Paar erreicht.</p>
+              <p hidden>Die Wiese bleibt im Bild. Mit rund <strong>−0,59 EV</strong> im Verlauf bekommt das Paar vor dem hellen Auto mehr Aufmerksamkeit.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Wie bleibt die Person im Schatten?">
+        <div class="practice lesson">
+          <div class="eyebrow">Lightroom Classic · 115:20–116:37</div>
+          <h2>Wie bleibt die Person im Schatten?</h2>
+          <div class="study">
+            <figure class="study-photo" data-strokes='[[0.747,0.641],[0.738,0.571],[0.787,0.627],[0.752,0.56],[0.84,0.678],[0.811,0.609],[0.802,0.537],[0.851,0.659],[0.866,0.588],[0.812,0.664],[0.886,0.612],[0.98,0.576],[0.772,0.689],[0.866,0.654],[0.959,0.616],[0.189,0.624],[0.091,0.654],[0.214,0.618],[0.106,0.623],[0.193,0.612],[0.086,0.62],[0.518,0.627],[0.519,0.699],[0.525,0.602],[0.534,0.673],[0.5,0.559],[0.506,0.631],[0.528,0.701],[0.508,0.587],[0.526,0.657],[0.496,0.626],[0.504,0.697],[0.477,0.57],[0.482,0.641],[0.483,0.713],[0.482,0.587],[0.494,0.658],[0.511,0.729],[0.509,0.589],[0.518,0.66],[0.535,0.731],[0.525,0.726],[0.508,0.798],[0.454,0.628],[0.392,0.687],[0.334,0.747],[0.479,0.589],[0.428,0.651],[0.375,0.714],[0.43,0.593],[0.419,0.663],[0.395,0.733],[0.35,0.799],[0.277,0.853],[0.496,0.721],[0.559,0.779],[0.623,0.838],[0.686,0.898],[0.77,0.947],[0.87,0.98],[0.412,0.741],[0.374,0.808],[0.313,0.869],[0.235,0.921],[0.153,0.973],[0.369,0.816],[0.313,0.879],[0.246,0.938],[0.622,0.804],[0.674,0.868],[0.752,0.921],[0.652,0.787],[0.734,0.836],[0.824,0.879],[0.921,0.917],[0.508,0.695],[0.539,0.764],[0.592,0.825],[0.501,0.75],[0.509,0.822],[0.483,0.891]]'>
+              <img src="img/weg.webp" alt="Bergstraße im Gegenlicht · Foto von Ryan Breitkreutz">
+              <canvas hidden aria-label="Illustration der gewählten Bearbeitung"></canvas>
+              <figcaption>Bergstraße im Gegenlicht · Foto von Ryan Breitkreutz</figcaption>
+            </figure>
+            <div class="study-text">
+              <div class="controls" role="group" aria-label="Bearbeitungsschritt">
+                <button type="button" data-view="original" aria-pressed="true">Bild</button>
+                <button type="button" data-view="paint" aria-pressed="false">Pinsel</button>
+                <button type="button" data-view="exclude" aria-pressed="false">Person abziehen</button>
+                <button type="button" data-view="original" aria-pressed="false">Ergebnis</button>
+              </div>
+              <p>Das Licht kommt von hinten. Ich möchte die Straße aufhellen. Was passiert, wenn ich einfach mit einem großen Pinsel über den Weg fahre?</p>
+              <p hidden>Die weiche Pinselmaske trifft auch die Person. Die rote Überlagerung folgt den gespeicherten Pinselpositionen.</p>
+              <p hidden>Wählt <strong>Subtrahieren → Objekte</strong>. Zieht ein Rechteck um die Person. Kontrolliert, ob die Aussparung an Armen und Beinen passt.</p>
+              <p hidden>Jetzt fällt das Licht auf den Weg. Die Person bleibt als dunkle Silhouette vor dem hellen Hintergrund lesbar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Live-Edit">
         <div class="practice">
           <div class="eyebrow">Praxis · Gemeinsamer Live-Edit</div>
           <h2>Wie würdet ihr den See bearbeiten?</h2>
@@ -2401,7 +2480,95 @@
         </div>
       </section>
 
-      <!-- § 3 Export divider -->
+      <section class="slide" data-label="Photoshop Schwarzweiß">
+        <div class="practice">
+          <div class="eyebrow">Ergänzung · Photoshop 2027</div>
+          <h2>Rot wird zum Blickfang</h2>
+          <div class="samples">
+            <figure class="sample">
+              <img src="img/bluete.webp" alt="Rote Blüten vor grünem Laub">
+              <figcaption>Rote Blüten vor grünem Laub</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-regler.webp" alt="Schwarzweiß · eigene Mischung">
+              <figcaption>Schwarzweiß · eigene Mischung</figcaption>
+            </figure>
+          </div>
+          <div class="controls">
+            <button type="button" aria-pressed="true" data-image="bluete" data-caption="Rote Blüten vor grünem Laub">Farbe</button>
+            <button type="button" aria-pressed="false" data-image="ps-start" data-caption="Schwarzweiß · Standardmischung">Standard</button>
+            <button type="button" aria-pressed="false" data-image="ps-hell" data-caption="Rottöne 85 % · Grüntöne 15 %">Eigener Mix</button>
+            <span>Vergleicht die Blüten mit dem Laub.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Photoshop Verlauf">
+        <div class="practice">
+          <div class="eyebrow">Ergänzung · Photoshop 2027</div>
+          <h2>Helligkeit auf einen Verlauf abbilden</h2>
+          <div class="samples">
+            <figure class="sample">
+              <img src="img/bluete.webp" alt="Farbvorlage">
+              <figcaption>Farbvorlage</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-verlauf.webp" alt="Verlaufsumsetzung · Schwarz nach Weiß">
+              <figcaption>Verlaufsumsetzung · Schwarz nach Weiß</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-verlauf-panel.webp" alt="Eigenschaften der Einstellungsebene">
+              <figcaption>Eigenschaften der Einstellungsebene</figcaption>
+            </figure>
+          </div>
+          <p>Links im Verlauf liegen die Schatten, rechts die Lichter. Ein warmer Zwischenstopp tönt die Mitteltöne.</p>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Photoshop Maske">
+        <div class="practice">
+          <div class="eyebrow">Ergänzung · Photoshop 2027</div>
+          <h2>Nur die Blüten aufhellen</h2>
+          <div class="samples">
+            <figure class="sample">
+              <img src="img/ps-verlauf.webp" alt="S/W-Verlauf ohne lokale Aufhellung">
+              <figcaption>S/W-Verlauf ohne lokale Aufhellung</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-maske.webp" alt="Auswahl → Farbbereich → Rottöne · Maskenvorschau">
+              <figcaption>Auswahl → Farbbereich → Rottöne · Maskenvorschau</figcaption>
+            </figure>
+          </div>
+          <div class="controls">
+            <button type="button" aria-pressed="true" data-image="ps-verlauf" data-caption="S/W-Verlauf ohne lokale Aufhellung">Vorher</button>
+            <button type="button" aria-pressed="false" data-image="ps-lokal" data-caption="Mit maskierter Aufhellung unter dem S/W-Verlauf">Nachher</button>
+            <span>Weiß gibt die Korrektur frei.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" data-label="Photoshop Kanäle">
+        <div class="practice">
+          <div class="eyebrow">Ergänzung · Photoshop 2027</div>
+          <h2>Welcher Kanal zeichnet die Blüte?</h2>
+          <div class="samples">
+            <figure class="sample">
+              <img src="img/bluete.webp" alt="RGB · Ausgangsbild">
+              <figcaption>RGB · Ausgangsbild</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-rot.webp" alt="Rotkanal · helle Blüten">
+              <figcaption>Rotkanal · helle Blüten</figcaption>
+            </figure>
+            <figure class="sample">
+              <img src="img/ps-gruen.webp" alt="Grünkanal · mehr Zeichnung in den Blättern">
+              <figcaption>Grünkanal · mehr Zeichnung in den Blättern</figcaption>
+            </figure>
+          </div>
+          <p>Fenster → Kanäle. Für eine Mischung zweier Kanäle öffnet ihr Bild → Kanalberechnungen.</p>
+        </div>
+      </section>
+
       <section class="slide dark" data-label="§ 3 Export">
         <div class="section-big">
           <div class="section-num">3</div>
@@ -2423,11 +2590,10 @@
           </div>
         </div>
         <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-          <span>§ 3 — Export</span><span>№ 39 / 43</span>
+          <span>§ 3 — Export</span><span>№ 49 / 53</span>
         </div>
       </section>
 
-      <!-- 38 Bittiefe -->
       <section class="slide" data-label="Bittiefe">
         <div class="frame">
           <div class="eyebrow">3.1 · Bittiefe</div>
@@ -2452,7 +2618,7 @@
                   letter-spacing: 0.1em;
                 "
               >
-                JPEG · PNG
+                JPEG · PNG mit 8 Bit
               </div>
               <div
                 style="
@@ -2493,7 +2659,7 @@
                   letter-spacing: 0.1em;
                 "
               >
-                TIFF · PSD
+                TIFF · PSD mit 16 Bit
               </div>
               <div
                 style="
@@ -2516,22 +2682,20 @@
                 class="body"
                 style="font-size: 28px; margin-top: 24px; line-height: 1.4"
               >
-                Für jeden Edit der noch kommt.
-                <strong>Speicher ist billig.</strong>
+                Für weitere Bearbeitungen mit starken Tonwertänderungen.
               </div>
             </div>
           </div>
-          <div class="foot"><span>§ 3.1</span><span>№ 40 / 43</span></div>
+          <div class="foot"><span>§ 3.1</span><span>№ 50 / 53</span></div>
         </div>
       </section>
 
-      <!-- 39 RGB vs. Graustufen — Schmutziges Grau -->
       <section class="slide" data-label="Schmutziges Grau">
         <div class="frame">
           <div class="eyebrow">3.2 · Dateiformat</div>
-          <h2 class="head" style="margin-top: 24px">„Schmutziges Grau."</h2>
+          <h2 class="head" style="margin-top: 24px">„Schmutziges Grau“</h2>
           <div class="body" style="color: var(--muted); margin-top: 16px">
-            Warum ein RGB-S/W im Druck oft nicht neutral aussieht.
+            Was beeinflusst den Grauton auf Papier?
           </div>
 
           <div
@@ -2577,8 +2741,7 @@
                 ></div>
               </div>
               <div class="small" style="margin-top: 16px; font-size: 24px">
-                Drei gleiche Kanäle. Drucker mischt CMY+K —
-                <em>nie</em> neutral.
+                Gleiche RGB-Werte ergeben im üblichen RGB-Arbeitsfarbraum einen neutralen Grauton.
               </div>
             </div>
             <div>
@@ -2602,18 +2765,17 @@
                 ></div>
               </div>
               <div class="small" style="margin-top: 16px; font-size: 24px">
-                Ein Kanal. Drucker nimmt nur K. Sauber.
+                Ein Kanal beschreibt die Helligkeit. Welche Tinten zum Einsatz kommen, entscheidet der Druckprozess.
               </div>
             </div>
           </div>
           <div class="mono" style="font-size: 24px; margin-top: 32px">
-            Pro-Tipp: 16-Bit-TIFF in Graustufen → zum Drucker.
+            Prüft die Vorgaben des Labors und beurteilt einen Probedruck auf dem gewählten Papier.
           </div>
-          <div class="foot"><span>§ 3.2</span><span>№ 41 / 43</span></div>
+          <div class="foot"><span>§ 3.2</span><span>№ 51 / 53</span></div>
         </div>
       </section>
 
-      <!-- 40 HDR -->
       <section class="slide dark" data-label="HDR">
         <div class="frame">
           <div class="eyebrow" style="color: rgba(242, 239, 230, 0.55)">
@@ -2663,12 +2825,11 @@
             </div>
           </div>
           <div class="foot" style="color: rgba(242, 239, 230, 0.45)">
-            <span>§ 3.3</span><span>№ 42 / 43</span>
+            <span>§ 3.3</span><span>№ 52 / 53</span>
           </div>
         </div>
       </section>
 
-      <!-- 41 Danke / Fragen -->
       <section class="slide" data-label="Danke">
         <div class="frame">
           <div class="eyebrow">Ende</div>
@@ -2702,7 +2863,7 @@
             </div>
           </div>
           <div class="foot">
-            <span>Photoclub Reutlingen</span><span>№ 43 / 43</span>
+            <span>Photoclub Reutlingen</span><span>№ 53 / 53</span>
           </div>
         </div>
       </section>
@@ -2780,6 +2941,6 @@
 
     <!-- Interactive widgets -->
     <script type="text/babel" src="widgets.jsx?v=2"></script>
-  <script src="praxis.js"></script>
+  <script src="praxis.js?v=3"></script>
   </body>
 </html>
