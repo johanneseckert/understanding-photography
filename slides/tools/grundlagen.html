@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Schwarz-Weiß Fotografie — Interaktive Grundlagen</title>
+<title>S/W-Bildbearbeitung — Interaktive Grundlagen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Mono:wght@300;400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
@@ -701,6 +701,26 @@
     flex-shrink: 0;
   }
 
+  /* ─── BIT DEPTH SELECTOR ─────────────────── */
+  .bit-depth-row {
+    display: flex; align-items: center; gap: 0.6rem;
+    margin-top: 0.85rem; flex-wrap: wrap;
+  }
+  .bit-depth-label {
+    font-family: var(--mono); font-size: 0.58rem;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--text-muted); white-space: nowrap;
+  }
+  .bit-depth-btns { display: flex; gap: 0; border: 1px solid var(--border); border-radius: 3px; overflow: hidden; }
+  .bd-btn {
+    background: var(--bg3); border: none; border-right: 1px solid var(--border);
+    color: var(--text-muted); font-family: var(--mono); font-size: 0.6rem;
+    letter-spacing: 0.04em; padding: 0.3rem 0.55rem; cursor: pointer; transition: all 0.15s;
+  }
+  .bd-btn:last-child { border-right: none; }
+  .bd-btn:hover { color: var(--accent); background: var(--bg2); }
+  .bd-btn.active { background: var(--accent-dim); color: var(--accent); border-right-color: var(--border); }
+
   /* ─── SCROLLBAR ──────────────────────────── */
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: var(--bg); }
@@ -711,7 +731,7 @@
 
 <header>
   <a class="back-link" href="../index.html">← Übersicht</a>
-  <div class="header-title">Photoclub Reutlingen — <span>Schwarz-Weiß Fotografie</span></div>
+  <div class="header-title">Photoclub Reutlingen — <span>S/W-Bildbearbeitung</span></div>
   <nav>
     <button class="active" onclick="showSection('lum')">
       <span class="nav-num">01</span>
@@ -733,7 +753,7 @@
 ════════════════════════════════════════════════════ -->
 <section id="lum" class="active">
   <div class="section-eyebrow">01 — Informationsgehalt</div>
-  <h2>Von 16 Millionen Farben<br>zu 256 Graustufen</h2>
+  <h2 id="bitH2">Farbbild zu<br>16.384 Graustufen</h2>
   <p class="section-intro">
     Wenn ein Farbbild in Schwarz-Weiß umgewandelt wird, werden alle Farbinformationen 
     auf einen einzigen Wert reduziert: die Helligkeit. Dabei können sehr verschiedene 
@@ -760,7 +780,7 @@
             <span class="label">Nach S/W-Umwandlung</span>
             <div class="swatch-large" id="graySwatch" style="background:#6a6a6a;"></div>
             <div class="value-display" id="lumVal">107</div>
-            <div class="value-sub">Luminanzwert (0–255)</div>
+            <div class="value-sub" id="lumRange">Luminanzwert (0–16.383)</div>
           </div>
         </div>
       </div>
@@ -786,12 +806,22 @@
         <div class="reduction-demo">
           <div class="reduction-side">
             <div class="color-spectrum"></div>
-            <div class="spectrum-label">~16.7 Millionen Farben (24 bit)</div>
+            <div class="spectrum-label">Farbbild</div>
           </div>
           <div class="reduction-arrow">→</div>
           <div class="reduction-side">
             <div class="gray-spectrum"></div>
-            <div class="spectrum-label">256 Graustufen (8 bit)</div>
+            <div class="spectrum-label" id="graySpecLabel">16.384 Graustufen (14-bit)</div>
+          </div>
+        </div>
+        <div class="bit-depth-row">
+          <span class="bit-depth-label">Bit-Tiefe</span>
+          <div class="bit-depth-btns">
+            <button class="bd-btn" onclick="setBitDepth(8)">8-bit</button>
+            <button class="bd-btn" onclick="setBitDepth(10)">10-bit</button>
+            <button class="bd-btn" onclick="setBitDepth(12)">12-bit</button>
+            <button class="bd-btn active" id="bd14" onclick="setBitDepth(14)">14-bit</button>
+            <button class="bd-btn" onclick="setBitDepth(16)">16-bit</button>
           </div>
         </div>
       </div>
@@ -999,6 +1029,34 @@ function luminance(r,g,b) {
   return Math.round(0.2126*r + 0.7152*g + 0.0722*b);
 }
 
+// ─── BIT DEPTH ────────────────────────────────────
+const BIT_DEPTHS = {
+   8: { max: 255,   steps: 256,    label: '256 Graustufen (8-bit)',       shortH2: '256 Graustufen' },
+  10: { max: 1023,  steps: 1024,   label: '1.024 Graustufen (10-bit)',   shortH2: '1.024 Graustufen' },
+  12: { max: 4095,  steps: 4096,   label: '4.096 Graustufen (12-bit)',   shortH2: '4.096 Graustufen' },
+  14: { max: 16383, steps: 16384,  label: '16.384 Graustufen (14-bit)',  shortH2: '16.384 Graustufen' },
+  16: { max: 65535, steps: 65536,  label: '65.536 Graustufen (16-bit)',  shortH2: '65.536 Graustufen' },
+};
+let currentBits = 14;
+
+function scaleLum(lum8) {
+  return Math.round(lum8 / 255 * BIT_DEPTHS[currentBits].max);
+}
+
+function setBitDepth(bits) {
+  currentBits = bits;
+  document.querySelectorAll('.bd-btn').forEach(b => b.classList.remove('active'));
+  // find the button by its onclick text
+  document.querySelectorAll('.bd-btn').forEach(b => {
+    if (b.getAttribute('onclick') === `setBitDepth(${bits})`) b.classList.add('active');
+  });
+  const cfg = BIT_DEPTHS[bits];
+  document.getElementById('graySpecLabel').textContent = cfg.label;
+  document.getElementById('lumRange').textContent = `Luminanzwert (0–${cfg.max.toLocaleString('de-DE')})`;
+  document.getElementById('bitH2').innerHTML = `Farbbild zu<br>${cfg.shortH2}`;
+  updateLuminance();
+}
+
 function toHex(r,g,b) {
   return '#'+[r,g,b].map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');
 }
@@ -1034,13 +1092,19 @@ function updateLuminance() {
   const lum = luminance(r,g,b);
   const gray = toHex(lum,lum,lum);
 
+  const lumScaled = scaleLum(lum);
+  const maxVal = BIT_DEPTHS[currentBits].max;
+
   document.getElementById('colorSwatch').style.background = hex;
   document.getElementById('graySwatch').style.background = gray;
   document.getElementById('rgbVal').textContent = `${r} · ${g} · ${b}`;
   document.getElementById('hexVal').textContent = hex.toUpperCase();
-  document.getElementById('lumVal').textContent = lum;
-  document.getElementById('formulaLive').textContent =
-    `L = 0.2126×${r} + 0.7152×${g} + 0.0722×${b} = ${lum}`;
+  const lumPct = Math.round(lum / 255 * 100);
+  document.getElementById('lumVal').textContent = `${lumScaled.toLocaleString('de-DE')} · ${lumPct} %`;
+  document.getElementById('formulaLive').innerHTML =
+    `L = <span class="f-r">0.2126×${r}</span> + <span class="f-g">0.7152×${g}</span> + <span class="f-b">0.0722×${b}</span>`
+    + ` = <span class="f-result">${lum}</span>`
+    + (currentBits !== 8 ? ` <span style="color:var(--text-muted);font-size:0.85em;">→ ${lumScaled.toLocaleString('de-DE')} / ${maxVal.toLocaleString('de-DE')}</span>` : '');
 
   // Same luminance grid
   const hues = [0, 30, 60, 100, 140, 180, 210, 270];
@@ -1056,7 +1120,7 @@ function updateLuminance() {
         <div class="lum-item-label">${cr} · ${cg} · ${cb}</div>
         <div class="lum-color-swatch" style="background:${cHex};"></div>
         <div class="lum-gray-swatch" style="background:${gHex};"></div>
-        <div class="lum-item-label">L&thinsp;${clum}</div>
+        <div class="lum-item-label">L&thinsp;${clum} · ${Math.round(clum/255*100)}&thinsp;%</div>
       </div>`;
   });
 }

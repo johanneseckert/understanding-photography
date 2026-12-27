@@ -216,9 +216,9 @@
         <div class="ctrl-group">
           <span class="label">Foto</span>
           <div class="btn-row">
-            <button class="img-btn active" onclick="loadPreset(0,this)">Stadtpanorama</button>
+            <button class="img-btn active" onclick="loadPreset(0,this)">Stadtszene</button>
             <button class="img-btn" onclick="loadPreset(1,this)">Portrait</button>
-            <button class="img-btn" onclick="loadPreset(2,this)">Landschaft</button>
+            <button class="img-btn" onclick="loadPreset(2,this)">Berglandschaft</button>
             <label class="img-btn" style="cursor:pointer">Eigenes Bild<input type="file" accept="image/*" onchange="loadUserFile(this)"></label>
           </div>
         </div>
@@ -229,7 +229,7 @@
             <button class="mode-btn" id="btn-bw" onclick="setMode('bw',this)">S/W</button>
             <button class="mode-btn active" id="btn-heat" onclick="setMode('heat',this)">Zonen-Heatmap</button>
           </div>
-          <div class="contrast-row" id="contrastRow" style="display:none">
+          <div class="contrast-row" id="contrastRow" style="display:flex">
             <span class="bl">Kontrast</span>
             <span class="bl">−100</span>
             <input type="range" id="contrastSlider" min="-100" max="100" value="0" oninput="updateContrast()">
@@ -296,9 +296,9 @@ const ZONE_HEAT = [
 ];
 
 const IMAGES = [
-  'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&q=80&fit=crop',
-  'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&q=80&fit=crop',
-  'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80&fit=crop',
+  '../img/analogfilter/city.jpeg',
+  '../img/analogfilter/people.jpg',
+  '../img/analogfilter/mountains.jpg',
 ];
 
 function getLuminance(r,g,b){ return 0.2126*r + 0.7152*g + 0.0722*b; }
@@ -336,7 +336,7 @@ const sketch = function(p) {
     const cnv = p.createCanvas(canvasDisplayW, canvasDisplayH);
     cnv.parent('p5-canvas-holder');
     p.noLoop();
-    p.pixelDensity(1); // manual pixel loop requires 1:1 buffer — retina handled via CSS scaling
+    p.pixelDensity(window.devicePixelRatio || 1);
     p.noStroke();
     loadImageURL(IMAGES[0]);
   };
@@ -360,14 +360,20 @@ const sketch = function(p) {
     offsetX = Math.round((canvasDisplayW-scaledImgW)/2);
     offsetY = Math.round((canvasDisplayH-scaledImgH)/2);
 
+    const dpr = p.pixelDensity();
+    const physW = Math.round(canvasDisplayW * dpr);
+    const physH = Math.round(canvasDisplayH * dpr);
+
     p.loadPixels();
     const d = p.pixels;
 
-    for (let sy=0; sy<canvasDisplayH; sy++) {
-      for (let sx=0; sx<canvasDisplayW; sx++) {
-        const ix = Math.floor((sx-offsetX)/scale);
-        const iy = Math.floor((sy-offsetY)/scale);
-        const pi = (sy*canvasDisplayW+sx)*4;
+    for (let sy=0; sy<physH; sy++) {
+      for (let sx=0; sx<physW; sx++) {
+        const cssx = sx / dpr;
+        const cssy = sy / dpr;
+        const ix = Math.floor((cssx-offsetX)/scale);
+        const iy = Math.floor((cssy-offsetY)/scale);
+        const pi = (sy*physW+sx)*4;
 
         if (ix<0||iy<0||ix>=imgW||iy>=imgH) {
           d[pi]=20;d[pi+1]=20;d[pi+2]=20;d[pi+3]=255;
@@ -377,15 +383,18 @@ const sketch = function(p) {
         const si=(iy*imgW+ix)*4;
         const r=imgPixels[si], g=imgPixels[si+1], b=imgPixels[si+2];
         const lum=getLuminance(r,g,b);
-        const zone=getZone(lum);
 
         if (renderMode==='color') {
-          d[pi]=r;d[pi+1]=g;d[pi+2]=b;d[pi+3]=255;
+          const cr=Math.round(applyContrast(r, contrastValue));
+          const cg=Math.round(applyContrast(g, contrastValue));
+          const cb=Math.round(applyContrast(b, contrastValue));
+          d[pi]=cr;d[pi+1]=cg;d[pi+2]=cb;d[pi+3]=255;
         } else if (renderMode==='bw') {
           const l=Math.round(applyContrast(lum, contrastValue));
           d[pi]=l;d[pi+1]=l;d[pi+2]=l;d[pi+3]=255;
         } else {
-          const hc=ZONE_HEAT[zone];
+          const clum=applyContrast(lum, contrastValue);
+          const hc=ZONE_HEAT[getZone(clum)];
           d[pi]=hc[0];d[pi+1]=hc[1];d[pi+2]=hc[2];d[pi+3]=255;
         }
       }
@@ -470,6 +479,7 @@ function resizeCanvas() {
   if (w < 10 || h < 10) return;
   canvasDisplayW = w;
   canvasDisplayH = h;
+  p5inst.pixelDensity(window.devicePixelRatio || 1);
   p5inst.resizeCanvas(w, h);
   needsRedraw = true;
   p5inst.redraw();
@@ -481,7 +491,7 @@ function loadImageURL(url) {
   const img=new Image();
   img.crossOrigin='anonymous';
   img.onload=()=>{
-    const maxD=900;
+    const maxD=2400;
     const scale=Math.min(1,maxD/Math.max(img.width,img.height));
     imgW=Math.round(img.width*scale);
     imgH=Math.round(img.height*scale);
@@ -522,7 +532,7 @@ function computeStats() {
   for(let i=0;i<imgPixels.length;i+=4){
     const r=imgPixels[i],g=imgPixels[i+1],b=imgPixels[i+2];
     const rawLum=getLuminance(r,g,b);
-    const lum=renderMode==='bw' ? applyContrast(rawLum, contrastValue) : rawLum;
+    const lum=applyContrast(rawLum, contrastValue);
     const li=Math.min(255,Math.round(lum));
     histogram[li]++;
     zoneCounts[getZone(lum)]++;
@@ -536,6 +546,19 @@ function computeStats() {
 
 // ─── HISTOGRAM ───────────────────────────────────────────────────────────
 let compensate = false;
+
+function visibleHistColor(zone, alpha) {
+  const hc = ZONE_HEAT[zone];
+  const lum = 0.2126*hc[0] + 0.7152*hc[1] + 0.0722*hc[2];
+  if (lum < 55) {
+    const boost = 55 / Math.max(lum, 1);
+    const r = Math.min(255, Math.round(hc[0] * boost));
+    const g = Math.min(255, Math.round(hc[1] * boost));
+    const b = Math.min(255, Math.round(hc[2] * boost));
+    return `rgba(${r},${g},${b},${alpha})`;
+  }
+  return `rgba(${hc[0]},${hc[1]},${hc[2]},${alpha})`;
+}
 
 function toggleCompensate(){
   compensate = document.getElementById('compensateCheck').checked;
@@ -579,11 +602,11 @@ function drawHistogram(){
     const isExtreme=compensate&&(i===0||i===255);
 
     if(isExtreme){
-      ctx.fillStyle=`rgba(${hc[0]},${hc[1]},${hc[2]},0.35)`;
+      ctx.fillStyle=visibleHistColor(zone,0.35);
       ctx.fillRect(x,0,barW,chartH);
       ctx.save();
       ctx.beginPath();ctx.rect(x,0,barW,chartH);ctx.clip();
-      ctx.strokeStyle=`rgba(${hc[0]},${hc[1]},${hc[2]},0.6)`;
+      ctx.strokeStyle=visibleHistColor(zone,0.6);
       ctx.lineWidth=1;
       for(let y=-chartH;y<chartH+barW;y+=5){
         ctx.beginPath();ctx.moveTo(x+y,0);ctx.lineTo(x+y+chartH,chartH);ctx.stroke();
@@ -591,7 +614,7 @@ function drawHistogram(){
       ctx.restore();
     } else {
       const bh=Math.min(chartH,(cnt/max)*chartH);
-      ctx.fillStyle=`rgba(${hc[0]},${hc[1]},${hc[2]},0.85)`;
+      ctx.fillStyle=visibleHistColor(zone,0.88);
       ctx.fillRect(x,chartH-bh,barW,bh);
     }
   }
@@ -648,14 +671,20 @@ function buildZoneLegend(){
     const pct=(zoneCounts[i]/total*100).toFixed(1);
     const gv=Math.round(i/10*255);
     const hc=ZONE_HEAT[i];
+    // boost perceived brightness so dark zones are visible on dark background
+    const lum=0.2126*hc[0]+0.7152*hc[1]+0.0722*hc[2];
+    const boost=lum<55?55/Math.max(lum,1):1;
+    const rc=Math.min(255,Math.round(hc[0]*boost));
+    const gc=Math.min(255,Math.round(hc[1]*boost));
+    const bc=Math.min(255,Math.round(hc[2]*boost));
     legend.innerHTML+=`
       <div class="zl-item">
-        <div class="zl-swatch" style="background:rgb(${hc[0]},${hc[1]},${hc[2]})"></div>
+        <div class="zl-swatch" style="background:rgb(${rc},${gc},${bc})"></div>
         <div class="zl-gray" style="background:rgb(${gv},${gv},${gv})"></div>
         <span class="zl-num">${rom}</span>
         <div style="flex:1">
           <div class="zl-name">${ZONE_NAMES[i]}</div>
-          <div class="zone-stat-bar" style="width:${(zoneCounts[i]/maxCount*100).toFixed(1)}%;background:rgb(${hc[0]},${hc[1]},${hc[2]})"></div>
+          <div class="zone-stat-bar" style="width:${(zoneCounts[i]/maxCount*100).toFixed(1)}%;background:rgb(${rc},${gc},${bc})"></div>
         </div>
         <span class="zl-pct">${pct}%</span>
       </div>`;
@@ -669,7 +698,6 @@ function setMode(mode,btn){
   btn.classList.add('active');
   const labels={color:'FARBE',bw:'SCHWARZ-WEISS',heat:'ZONEN-HEATMAP'};
   document.getElementById('modeBadge').textContent=labels[mode];
-  document.getElementById('contrastRow').style.display=mode==='bw'?'flex':'none';
   needsRedraw=true;
   computeStats();
   p5inst.redraw();
